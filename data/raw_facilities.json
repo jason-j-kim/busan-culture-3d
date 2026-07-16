@@ -1,0 +1,5970 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-16T11:47:59Z",
+    "timestamp_areas_base": "2026-07-16T09:48:58Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 368604117,
+  "lat": 35.0658898,
+  "lon": 129.0832408,
+  "tags": {
+    "height": "46",
+    "historic": "memorial",
+    "memorial": "memorial",
+    "name": "순직선원위령탑",
+    "name:ko": "순직선원위령탑",
+    "religion": "shinto",
+    "tower:construction": "tower"
+  }
+},
+{
+  "type": "node",
+  "id": 368632936,
+  "lat": 35.1935404,
+  "lon": 129.2240199,
+  "tags": {
+    "fee": "no",
+    "name": "국립수산과학관",
+    "name:en": "National Institute of Fisheries Science",
+    "name:ja": "国立水産科学館",
+    "name:ko": "국립수산과학관",
+    "name:ko-Latn": "Gulibsusangwahakgwan",
+    "name:zh": "國立水產科學館",
+    "tourism": "museum",
+    "website": "http://www.fsm.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 368633840,
+  "lat": 35.0983472,
+  "lon": 129.0273151,
+  "tags": {
+    "amenity": "cinema",
+    "name": "CGV 남포",
+    "name:en": "CGV Nampo",
+    "name:ja": "CGV 南浦",
+    "name:ko": "CGV 남포",
+    "name:ko-Latn": "CGV Nampo"
+  }
+},
+{
+  "type": "node",
+  "id": 368633991,
+  "lat": 35.1369666,
+  "lon": 129.0562701,
+  "tags": {
+    "amenity": "cinema",
+    "name": "삼일극장",
+    "name:en": "Samil Cinema",
+    "name:ko": "삼일극장",
+    "name:ko-Latn": "Samilgeukjang"
+  }
+},
+{
+  "type": "node",
+  "id": 368634091,
+  "lat": 35.0986839,
+  "lon": 129.0287540,
+  "tags": {
+    "amenity": "cinema",
+    "name": "부산극장",
+    "name:en": "Busan Cinema",
+    "name:ja": "釜山劇場",
+    "name:ko": "부산극장",
+    "name:ko-Latn": "Busangeukjang"
+  }
+},
+{
+  "type": "node",
+  "id": 368634111,
+  "lat": 35.2280590,
+  "lon": 129.0899080,
+  "tags": {
+    "amenity": "cinema",
+    "name": "롯데시네마 오투부산대점",
+    "name:en": "Lotte Cinema Otu",
+    "name:ko": "롯데시네마 오투점"
+  }
+},
+{
+  "type": "node",
+  "id": 368634170,
+  "lat": 35.1495533,
+  "lon": 129.0643511,
+  "tags": {
+    "amenity": "cinema",
+    "brand": "씨제이 씨지브이)㈜",
+    "brand:en": "CGV Cinema",
+    "brand:ko": "씨제이 씨지브이)㈜",
+    "brand:kr": "씨제이 씨지브이)㈜",
+    "brand:wikidata": "Q5012261",
+    "name": "CGV 서면",
+    "name:en": "CGV Seomyeon",
+    "name:ko": "CGV 서면",
+    "name:ko-Latn": "CGV Seomyeon",
+    "name:kr": "씨제이 씨지브이)㈜"
+  }
+},
+{
+  "type": "node",
+  "id": 368634246,
+  "lat": 35.1543010,
+  "lon": 129.0601368,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:floor": "4",
+    "addr:housenumber": "16",
+    "addr:postcode": "47296",
+    "addr:street": "중앙대로692번길",
+    "addr:subdistrict": "부전동",
+    "amenity": "cinema",
+    "level": "3",
+    "name": "CGV 대한점",
+    "name:en": "CGV Daehan"
+  }
+},
+{
+  "type": "node",
+  "id": 368634288,
+  "lat": 35.0986590,
+  "lon": 129.0293921,
+  "tags": {
+    "amenity": "cinema",
+    "name": "대영시네마",
+    "name:en": "Daeyeong Cinema",
+    "name:ko": "대영시네마",
+    "name:ko-Latn": "Daeyeongsinema"
+  }
+},
+{
+  "type": "node",
+  "id": 368634290,
+  "lat": 35.1542949,
+  "lon": 129.0572043,
+  "tags": {
+    "amenity": "cinema",
+    "name": "메가박스 서면점",
+    "name:en": "Megabox Seomyeonjeom",
+    "name:ja": "メガボックス 西面店",
+    "name:ko": "메가박스 서면점",
+    "name:ko-Latn": "Megabakseu Seomyeonjeom"
+  }
+},
+{
+  "type": "node",
+  "id": 368634412,
+  "lat": 35.1567337,
+  "lon": 129.0628163,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:housenumber": "92",
+    "addr:street": "동천로",
+    "addr:subdistrict": "전포동",
+    "amenity": "cinema",
+    "name": "롯데시네마 서면점",
+    "name:en": "Lotte Cinema Seomyeon",
+    "name:ja": "ロッテシネマ 西面店"
+  }
+},
+{
+  "type": "node",
+  "id": 368634578,
+  "lat": 35.0975044,
+  "lon": 129.0296017,
+  "tags": {
+    "amenity": "cinema",
+    "name": "부산극장",
+    "name:en": "Busan Cinema",
+    "name:ko": "부산극장",
+    "name:ko-Latn": "Busangeukjang"
+  }
+},
+{
+  "type": "node",
+  "id": 368634583,
+  "lat": 35.1568650,
+  "lon": 129.0565620,
+  "tags": {
+    "amenity": "cinema",
+    "name": "롯데극장 부산본점",
+    "name:en": "Lotte Cinema",
+    "name:ja": "ロッテシネマ(釜山本店)",
+    "name:ko": "롯데극장 부산본점",
+    "name:ko-Latn": "Rotdegeukjang"
+  }
+},
+{
+  "type": "node",
+  "id": 368634592,
+  "lat": 35.1410330,
+  "lon": 129.0560740,
+  "tags": {
+    "amenity": "cinema",
+    "name": "보림극장",
+    "name:en": "Borim Cinema",
+    "name:ko": "보림극장",
+    "name:ko-Latn": "Borimgeukjang"
+  }
+},
+{
+  "type": "node",
+  "id": 368634801,
+  "lat": 35.1606351,
+  "lon": 129.0609721,
+  "tags": {
+    "amenity": "cinema",
+    "name": "서면현대극장",
+    "name:en": "Seomyeonhyeondae Cinema",
+    "name:ko": "서면현대극장",
+    "name:ko-Latn": "Seomyeonhyeondaegeukjang"
+  }
+},
+{
+  "type": "node",
+  "id": 368635381,
+  "lat": 35.1381405,
+  "lon": 129.1082353,
+  "tags": {
+    "amenity": "cinema",
+    "name": "SH공간소극장",
+    "name:en": "SH Gongganso Cinema",
+    "name:ko": "SH공간소극장",
+    "name:ko-Latn": "SH Gonggansogeukjang"
+  }
+},
+{
+  "type": "node",
+  "id": 368635721,
+  "lat": 35.1016420,
+  "lon": 129.0346460,
+  "tags": {
+    "historic": "monument",
+    "name": "백산기념관",
+    "name:en": "Baeksan Memorial Hall",
+    "name:ja": "白山記念館",
+    "name:ko": "백산기념관",
+    "name:ko-Latn": "Baeksanginyeomgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368635738,
+  "lat": 35.1799009,
+  "lon": 129.0745549,
+  "tags": {
+    "fee": "no",
+    "historic": "monument",
+    "name": "광복기념관",
+    "name:en": "Gwangbok Memorial Hall",
+    "name:ja": "光復記念館",
+    "name:ko": "광복기념관",
+    "name:ko-Hani": "光復記念館",
+    "name:ko-Latn": "Gwangbokginyeomgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368635964,
+  "lat": 35.2134373,
+  "lon": 129.0720469,
+  "tags": {
+    "historic": "monument",
+    "name": "우장춘기념관",
+    "name:en": "Ujangchun Memorial Hall",
+    "name:ko": "우장춘기념관",
+    "name:ko-Latn": "Ujangchunginyeomgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368636004,
+  "lat": 35.1110420,
+  "lon": 129.0276450,
+  "tags": {
+    "historic": "monument",
+    "name": "광복기념관",
+    "name:en": "Gwangbok Memorial Hall",
+    "name:ja": "光復記念館",
+    "name:ko": "광복기념관",
+    "name:ko-Latn": "Gwangbokginyeomgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368655432,
+  "lat": 35.0633847,
+  "lon": 128.9822889,
+  "tags": {
+    "amenity": "library",
+    "name": "다대2동작은도서관",
+    "name:en": "Dadae 2 Dong Jakeun Library",
+    "name:ko": "다대2동작은도서관",
+    "name:ko-Latn": "Dadae 2 Dong Jakeundoseogwan"
+  }
+},
+{
+  "type": "node",
+  "id": 368655437,
+  "lat": 35.1380187,
+  "lon": 129.0524148,
+  "tags": {
+    "amenity": "library",
+    "name": "부산광역시동구도서관",
+    "name:en": "Busandonggu Library",
+    "name:ko": "부산광역시동구도서관",
+    "name:ko-Latn": "Busangwangyeoksidonggudoseogwan"
+  }
+},
+{
+  "type": "node",
+  "id": 368655450,
+  "lat": 35.1141861,
+  "lon": 128.9664218,
+  "tags": {
+    "amenity": "library",
+    "name": "동아대학교도서관",
+    "name:en": "Donga University Library",
+    "name:ko": "동아대학교도서관",
+    "name:ko-Latn": "Dongadaehakgyo Doseogwan"
+  }
+},
+{
+  "type": "node",
+  "id": 368655452,
+  "lat": 35.0903220,
+  "lon": 129.0076320,
+  "tags": {
+    "amenity": "library",
+    "name": "새마을문고사하구지부문고",
+    "name:en": "Sae Village Mungo Sahagujibu Library",
+    "name:ko": "새마을문고사하구지부문고",
+    "name:ko-Latn": "Saemaeulmungo Sahagujibumungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655462,
+  "lat": 35.0946380,
+  "lon": 128.9904200,
+  "tags": {
+    "amenity": "library",
+    "name": "사하독서문화원괴정문고",
+    "name:en": "Sahadokseo Cultural Center Goejeong Library",
+    "name:ko": "사하독서문화원괴정문고",
+    "name:ko-Latn": "Sahadokseomunhwawon Goejeongmungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655464,
+  "lat": 35.0951280,
+  "lon": 128.9933660,
+  "tags": {
+    "amenity": "library",
+    "name": "새사랑문고",
+    "name:en": "Saesarang Library",
+    "name:ko": "새사랑문고",
+    "name:ko-Latn": "Saesarangmungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655472,
+  "lat": 35.1045830,
+  "lon": 128.9724950,
+  "tags": {
+    "amenity": "library",
+    "name": "성신열린문고",
+    "name:en": "Seongsinyeollin Library",
+    "name:ko": "성신열린문고",
+    "name:ko-Latn": "Seongsinyeollin Mungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655478,
+  "lat": 35.0500940,
+  "lon": 128.9659060,
+  "tags": {
+    "amenity": "library",
+    "name": "꽃동산어린이문고",
+    "name:en": "Ggoctongsan Children Library",
+    "name:ko": "꽃동산어린이문고",
+    "name:ko-Latn": "Ggoctongsan Eorini Mungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655484,
+  "lat": 35.0980345,
+  "lon": 129.0209726,
+  "tags": {
+    "amenity": "library",
+    "name": "21c열린문고",
+    "name:en": "21c Yeollin Library",
+    "name:ko": "21c열린문고",
+    "name:ko-Latn": "21c Yeollinmungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655500,
+  "lat": 35.0858980,
+  "lon": 129.0663290,
+  "tags": {
+    "amenity": "library",
+    "name": "고려독서문화원문고",
+    "name:en": "Goryeodokseo Cultural Center Library",
+    "name:ko": "고려독서문화원문고",
+    "name:ko-Latn": "Goryeodokseomunhwawonmungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655506,
+  "lat": 35.1521260,
+  "lon": 129.0346380,
+  "tags": {
+    "amenity": "library",
+    "name": "종로문고",
+    "name:en": "Jongno Library",
+    "name:ko": "종로문고",
+    "name:ko-Latn": "Jongnomungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655508,
+  "lat": 35.1537490,
+  "lon": 129.0176230,
+  "tags": {
+    "amenity": "library",
+    "name": "파랑새문고",
+    "name:en": "Parangsae Library",
+    "name:ko": "파랑새문고",
+    "name:ko-Latn": "Parangsaemungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655515,
+  "lat": 35.1645120,
+  "lon": 129.0347290,
+  "tags": {
+    "amenity": "library",
+    "name": "한울독서문화원문고",
+    "name:en": "Hanuldokseo Cultural Center Library",
+    "name:ko": "한울독서문화원문고",
+    "name:ko-Latn": "Hanuldokseomunhwawonmungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655519,
+  "lat": 35.1671820,
+  "lon": 129.0365970,
+  "tags": {
+    "amenity": "library",
+    "name": "훈민정음독서문고",
+    "name:en": "Hunminjeongeumdokseo Library",
+    "name:ko": "훈민정음독서문고",
+    "name:ko-Latn": "Hunminjeongeumdokseomungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655525,
+  "lat": 35.1654080,
+  "lon": 129.0478810,
+  "tags": {
+    "amenity": "library",
+    "name": "한국독서대학문고",
+    "name:en": "Korea Dokseo University Library",
+    "name:ko": "한국독서대학문고",
+    "name:ko-Latn": "Hangukdokseodaehangmungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655530,
+  "lat": 35.1637968,
+  "lon": 129.0680163,
+  "tags": {
+    "amenity": "library",
+    "name": "열린문고",
+    "name:en": "Yeollin Library",
+    "name:ko": "열린문고",
+    "name:ko-Latn": "Yeollinmungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655538,
+  "lat": 35.2009910,
+  "lon": 129.1191000,
+  "tags": {
+    "amenity": "library",
+    "name": "반여1동새마을문고",
+    "name:en": "Banyeo 1 Dongsae Village Library",
+    "name:ko": "반여1동새마을문고",
+    "name:ko-Latn": "Banyeo 1 Dongsaemaeulmungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655545,
+  "lat": 35.1948940,
+  "lon": 129.1301190,
+  "tags": {
+    "amenity": "library",
+    "name": "장산푸른초장문고",
+    "name:en": "Jangsanpureunchojang Library",
+    "name:ko": "장산푸른초장문고",
+    "name:ko-Latn": "Jangsanpureunchojangmungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655547,
+  "lat": 35.2006997,
+  "lon": 129.1336564,
+  "tags": {
+    "amenity": "library",
+    "name": "반여3동새마을문고",
+    "name:en": "Banyeo 3 Dongsae Village Library",
+    "name:ko": "반여3동새마을문고",
+    "name:ko-Latn": "Banyeo 3 Dongsaemaeulmungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655558,
+  "lat": 35.1833930,
+  "lon": 129.2038020,
+  "tags": {
+    "amenity": "library",
+    "name": "송정동새마을문고",
+    "name:en": "Songjeongdongsae Village Library",
+    "name:ko": "송정동새마을문고",
+    "name:ko-Latn": "Songjeongdongsaemaeulmungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655560,
+  "lat": 35.1710881,
+  "lon": 129.1392838,
+  "tags": {
+    "amenity": "library",
+    "name": "우2동새마을문고",
+    "name:en": "U 2 Dongsae Village Library",
+    "name:ko": "우2동새마을문고",
+    "name:ko-Latn": "U 2 Dongsaemaeulmungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655572,
+  "lat": 35.1709783,
+  "lon": 129.1743481,
+  "tags": {
+    "amenity": "library",
+    "name": "좌1동 새마을문고 문고",
+    "name:en": "Jwa 1 Dong Sae Village Mungo Library",
+    "name:ko-Latn": "Jwa 1 Dong Saemaeulmungo Mungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655583,
+  "lat": 35.1688890,
+  "lon": 129.1827290,
+  "tags": {
+    "amenity": "library",
+    "name": "좌2동새마을문고",
+    "name:en": "Jwa 2 Dongsae Village Library",
+    "name:ko": "좌2동새마을문고",
+    "name:ko-Latn": "Jwa 2 Dongsaemaeulmungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655585,
+  "lat": 35.1651680,
+  "lon": 129.1843110,
+  "tags": {
+    "amenity": "library",
+    "name": "나눔터문고",
+    "name:en": "Nanumteo Library",
+    "name:ko": "나눔터문고",
+    "name:ko-Latn": "Nanumteomungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655592,
+  "lat": 35.1778878,
+  "lon": 129.1762011,
+  "tags": {
+    "amenity": "library",
+    "name": "좌4동새마을문고",
+    "name:ja": "佐4洞セマウル文庫",
+    "name:ko": "좌4동새마을문고",
+    "name:ko-Latn": "Jwa 4 Dongsaemaeulmungo",
+    "opening_hours": "Mo-Fr 14:00-17:00; PH off"
+  }
+},
+{
+  "type": "node",
+  "id": 368655593,
+  "lat": 35.1622790,
+  "lon": 129.1643340,
+  "tags": {
+    "amenity": "library",
+    "name": "중1동새마을문고",
+    "name:en": "Jung 1 Dongsae Village Library",
+    "name:ko": "중1동새마을문고",
+    "name:ko-Latn": "Jung 1 Dongsaemaeul Mungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655603,
+  "lat": 35.1615625,
+  "lon": 129.1743088,
+  "tags": {
+    "amenity": "library",
+    "name": "중2동새마을문고",
+    "name:en": "Jung 2 Dongsae Village Library",
+    "name:ko": "중2동새마을문고",
+    "name:ko-Latn": "Jung 2 Dongsaemaeulmungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655604,
+  "lat": 35.1409580,
+  "lon": 129.0533070,
+  "tags": {
+    "amenity": "library",
+    "name": "송탄칠곡문고",
+    "name:en": "Songtanchilgok Library",
+    "name:ko": "송탄칠곡문고",
+    "name:ko-Latn": "Songtanchilgongmungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368655615,
+  "lat": 35.1857618,
+  "lon": 129.1040294,
+  "tags": {
+    "amenity": "library",
+    "name": "부산광역시립연산도서관",
+    "name:en": "Busan Yeonsan Library",
+    "name:ko": "부산광역시립연산도서관",
+    "name:ko-Latn": "Busangwangyeoksirip Yeonsandoseogwan"
+  }
+},
+{
+  "type": "node",
+  "id": 368655640,
+  "lat": 35.0760519,
+  "lon": 129.0872712,
+  "tags": {
+    "amenity": "library",
+    "name": "한국해양대학교도서관",
+    "name:en": "Korea Haeyang University Library",
+    "name:ko": "한국해양대학교도서관",
+    "name:ko-Latn": "Hangukhaeyangdaehakgyo Doseogwan"
+  }
+},
+{
+  "type": "node",
+  "id": 368655657,
+  "lat": 35.0973440,
+  "lon": 129.0355240,
+  "tags": {
+    "amenity": "library",
+    "name": "제일성씨족보도서관",
+    "name:en": "Jeilseongssijokbo Library",
+    "name:ko": "제일성씨족보도서관",
+    "name:ko-Latn": "Jeilseongssijokbodoseogwan"
+  }
+},
+{
+  "type": "node",
+  "id": 368655664,
+  "lat": 35.1634860,
+  "lon": 129.1691490,
+  "tags": {
+    "amenity": "library",
+    "name": "해운대구새마을이동도서관",
+    "name:en": "Haeundaegusae Village Idong Library",
+    "name:ko": "해운대구새마을이동도서관",
+    "name:ko-Latn": "Haeundaegusaemaeulidongdoseogwan"
+  }
+},
+{
+  "type": "node",
+  "id": 368661762,
+  "lat": 35.2366650,
+  "lon": 129.2150280,
+  "tags": {
+    "amenity": "library",
+    "name": "열린문고",
+    "name:en": "Yeollin Library",
+    "name:ko": "열린문고",
+    "name:ko-Latn": "Yeollinmungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368661765,
+  "lat": 35.2472870,
+  "lon": 129.2155820,
+  "tags": {
+    "amenity": "library",
+    "name": "한우리문고",
+    "name:en": "Hanuri Library",
+    "name:ko": "한우리문고",
+    "name:ko-Latn": "Hanurimungo"
+  }
+},
+{
+  "type": "node",
+  "id": 368725475,
+  "lat": 35.1086940,
+  "lon": 129.0375550,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "한광미술관",
+    "name:en": "Hangwang Art Museum",
+    "name:ko": "한광미술관",
+    "name:ko-Latn": "Hangwangmisulgwan"
+  }
+},
+{
+  "type": "node",
+  "id": 368725881,
+  "lat": 35.1592390,
+  "lon": 129.1747740,
+  "tags": {
+    "name": "마린갤러리",
+    "name:en": "Marin Gallery",
+    "name:ko": "마린갤러리",
+    "name:ko-Latn": "Maringaelleori",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 368725971,
+  "lat": 35.1635400,
+  "lon": 129.0511730,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "가야미술관",
+    "name:en": "Gaya Art Museum",
+    "name:ko": "가야미술관",
+    "name:ko-Latn": "Gayamisulgwan"
+  }
+},
+{
+  "type": "node",
+  "id": 368726146,
+  "lat": 35.1568000,
+  "lon": 129.1795846,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "조현화랑",
+    "name:en": "Johyeon Gallery",
+    "name:ko": "조현화랑",
+    "name:ko-Latn": "Johyeonhwarang"
+  }
+},
+{
+  "type": "node",
+  "id": 368726187,
+  "lat": 35.1620738,
+  "lon": 129.1638947,
+  "tags": {
+    "name": "고운사진미술관",
+    "name:en": "Gounsajin Art Museum",
+    "name:ko": "고운사진미술관",
+    "name:ko-Latn": "Gounsajinmisulgwan",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 368726218,
+  "lat": 35.2190660,
+  "lon": 129.0793850,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "이연수불교미술관",
+    "name:en": "Iyeonsu Buddhism Art Museum",
+    "name:ko": "이연수불교미술관",
+    "name:ko-Latn": "Iyeonsubulgyomisulgwan"
+  }
+},
+{
+  "type": "node",
+  "id": 368726275,
+  "lat": 35.1011760,
+  "lon": 129.0279930,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "바스키아갤러리",
+    "name:en": "Basquiat Gallery",
+    "name:ja": "バスキア ギャラリー",
+    "name:ko": "바스키아갤러리",
+    "name:ko-Latn": "Baseukiagaelleori"
+  }
+},
+{
+  "type": "node",
+  "id": 368726533,
+  "lat": 35.2340981,
+  "lon": 129.0129317,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "부산아트갤러리",
+    "name:en": "Busanateu Gallery",
+    "name:ko": "부산아트갤러리",
+    "name:ko-Latn": "Busanateugaelleori"
+  }
+},
+{
+  "type": "node",
+  "id": 368726748,
+  "lat": 35.1498610,
+  "lon": 129.1150290,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "도시갤러리",
+    "name:en": "Dosi Gallery",
+    "name:ko": "도시갤러리",
+    "name:ko-Latn": "Dosigaelleori"
+  }
+},
+{
+  "type": "node",
+  "id": 368726755,
+  "lat": 35.0989270,
+  "lon": 129.0359280,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "정인갤러리",
+    "name:en": "Jeongin Gallery",
+    "name:ko": "정인갤러리",
+    "name:ko-Latn": "Jeongingaelleori"
+  }
+},
+{
+  "type": "node",
+  "id": 368726868,
+  "lat": 35.1595510,
+  "lon": 129.1268740,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "가양갤러리",
+    "name:en": "Gayang Gallery",
+    "name:ko": "가양갤러리",
+    "name:ko-Latn": "Gayanggaelleori"
+  }
+},
+{
+  "type": "node",
+  "id": 368727579,
+  "lat": 35.2753950,
+  "lon": 129.0848600,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "남산화랑",
+    "name:en": "Namsan Gallery",
+    "name:ko": "남산화랑",
+    "name:ko-Latn": "Namsanhwarang"
+  }
+},
+{
+  "type": "node",
+  "id": 368727584,
+  "lat": 35.1041090,
+  "lon": 129.0360810,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "타워갤러리",
+    "name:en": "Tower Gallery",
+    "name:ja": "タワーギャラリー",
+    "name:ko": "타워갤러리",
+    "name:ko-Latn": "Tawogaelleori"
+  }
+},
+{
+  "type": "node",
+  "id": 368727587,
+  "lat": 35.1286587,
+  "lon": 129.0480013,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "김재선갤러리",
+    "name:en": "Gimjaeseon Gallery",
+    "name:ko": "김재선갤러리",
+    "name:ko-Latn": "Gimjaeseongaelleori"
+  }
+},
+{
+  "type": "node",
+  "id": 368727592,
+  "lat": 35.1609750,
+  "lon": 129.1724060,
+  "tags": {
+    "name": "최장호갤러리",
+    "name:en": "Choejangho Gallery",
+    "name:ko": "최장호갤러리",
+    "name:ko-Latn": "Choejanghogaelleori",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 368727594,
+  "lat": 35.1982550,
+  "lon": 129.0950560,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "고궁당화랑",
+    "name:en": "Gogungdang Gallery",
+    "name:ko": "고궁당화랑",
+    "name:ko-Latn": "Gogungdanghwarang"
+  }
+},
+{
+  "type": "node",
+  "id": 368727599,
+  "lat": 35.1016000,
+  "lon": 129.0354460,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "동보당화랑",
+    "name:en": "Dongbodang Gallery",
+    "name:ko": "동보당화랑",
+    "name:ko-Latn": "Dongbodanghwarang"
+  }
+},
+{
+  "type": "node",
+  "id": 368727603,
+  "lat": 35.1004350,
+  "lon": 129.0272050,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "수화랑",
+    "name:en": "Su Gallery",
+    "name:ko": "수화랑",
+    "name:ko-Latn": "Suhwarang"
+  }
+},
+{
+  "type": "node",
+  "id": 368727608,
+  "lat": 35.1617650,
+  "lon": 129.1671040,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "피카소화랑",
+    "name:en": "Pikaso Gallery",
+    "name:ko": "피카소화랑",
+    "name:ko-Latn": "Pikasohwarang"
+  }
+},
+{
+  "type": "node",
+  "id": 368727609,
+  "lat": 35.0999300,
+  "lon": 129.0345920,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "피카소화랑",
+    "name:en": "Picasso Gallery",
+    "name:ja": "ピカソ画廊",
+    "name:ko": "피카소화랑",
+    "name:ko-Latn": "Pikasohwarang"
+  }
+},
+{
+  "type": "node",
+  "id": 368727626,
+  "lat": 35.1497520,
+  "lon": 129.1141280,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "예촌갤러리",
+    "name:en": "Yechon Gallery",
+    "name:ko": "예촌갤러리",
+    "name:ko-Latn": "Yechongaelleori"
+  }
+},
+{
+  "type": "node",
+  "id": 368727631,
+  "lat": 35.1060360,
+  "lon": 129.0236880,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "호산화랑",
+    "name:en": "Hosan Gallery",
+    "name:ko": "호산화랑",
+    "name:ko-Latn": "Hosanhwarang"
+  }
+},
+{
+  "type": "node",
+  "id": 368727634,
+  "lat": 35.1061280,
+  "lon": 129.0256200,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "동방화랑",
+    "name:en": "Dongbang Gallery",
+    "name:ko": "동방화랑",
+    "name:ko-Latn": "Dongbanghwarang"
+  }
+},
+{
+  "type": "node",
+  "id": 368727638,
+  "lat": 35.1618280,
+  "lon": 129.1746570,
+  "tags": {
+    "name": "솔거갤러리",
+    "name:en": "Solgeo Gallery",
+    "name:ko": "솔거갤러리",
+    "name:ko-Latn": "Solgeogaelleori",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 368727641,
+  "lat": 35.0990090,
+  "lon": 129.0358080,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "한성당화랑",
+    "name:en": "Han Catholic Church Gallery",
+    "name:ko": "한성당화랑",
+    "name:ko-Latn": "Hanseongdanghwarang"
+  }
+},
+{
+  "type": "node",
+  "id": 368727647,
+  "lat": 35.0990090,
+  "lon": 129.0358080,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "동광화랑",
+    "name:en": "Donggwang Gallery",
+    "name:ko": "동광화랑",
+    "name:ko-Latn": "Donggwanghwarang"
+  }
+},
+{
+  "type": "node",
+  "id": 368727651,
+  "lat": 35.0990090,
+  "lon": 129.0358080,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "한성화랑",
+    "name:en": "Hanseong Gallery",
+    "name:ko": "한성화랑",
+    "name:ko-Latn": "Hanseonghwarang"
+  }
+},
+{
+  "type": "node",
+  "id": 368727653,
+  "lat": 35.1984960,
+  "lon": 129.0992650,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "고궁당화랑",
+    "name:en": "Gogungdang Gallery",
+    "name:ko": "고궁당화랑",
+    "name:ko-Latn": "Gogungdanghwarang"
+  }
+},
+{
+  "type": "node",
+  "id": 368727656,
+  "lat": 35.1548270,
+  "lon": 129.1171500,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "미광갤러리",
+    "name:en": "Migwang Gallery",
+    "name:ko": "미광갤러리",
+    "name:ko-Latn": "Migwanggaelleori"
+  }
+},
+{
+  "type": "node",
+  "id": 368727658,
+  "lat": 35.1526640,
+  "lon": 129.1161000,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "PS14갤러리",
+    "name:en": "PS14 Gallery",
+    "name:ko": "PS14갤러리",
+    "name:ko-Latn": "PS14 Gaelleori"
+  }
+},
+{
+  "type": "node",
+  "id": 368727660,
+  "lat": 35.1605920,
+  "lon": 129.0564370,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "춘추화랑",
+    "name:en": "Chunchu Gallery",
+    "name:ko": "춘추화랑",
+    "name:ko-Latn": "Chunchuhwarang"
+  }
+},
+{
+  "type": "node",
+  "id": 368727668,
+  "lat": 35.1591170,
+  "lon": 129.1753210,
+  "tags": {
+    "name": "임화랑",
+    "name:en": "Im Gallery",
+    "name:ko": "임화랑",
+    "name:ko-Latn": "Imhwarang",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 368727673,
+  "lat": 35.1628250,
+  "lon": 129.1731790,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "해운대갤러리",
+    "name:en": "Haeundae Gallery",
+    "name:ko": "해운대갤러리",
+    "name:ko-Latn": "Haeundaegaelleori"
+  }
+},
+{
+  "type": "node",
+  "id": 368727675,
+  "lat": 35.2055320,
+  "lon": 129.1242260,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "덕성화랑",
+    "name:en": "Deokseong Gallery",
+    "name:ko": "덕성화랑",
+    "name:ko-Latn": "Deokseonghwarang"
+  }
+},
+{
+  "type": "node",
+  "id": 368727681,
+  "lat": 35.1603700,
+  "lon": 129.1547020,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "원갤러리",
+    "name:en": "Won Gallery",
+    "name:ko": "원갤러리",
+    "name:ko-Latn": "Wongaelleori"
+  }
+},
+{
+  "type": "node",
+  "id": 368734433,
+  "lat": 35.1672024,
+  "lon": 128.9972808,
+  "tags": {
+    "name": "신라대학교박물관",
+    "name:en": "Silla University Museum",
+    "name:ko": "신라대학교박물관",
+    "name:ko-Latn": "Silladaehakgyobangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368734537,
+  "lat": 35.2339841,
+  "lon": 129.0801921,
+  "tags": {
+    "name": "부산대학교박물관",
+    "name:en": "Busan University Museum",
+    "name:ja": "釜山大学校 博物館",
+    "name:ko": "부산대학교박물관",
+    "name:ko-Latn": "Busandaehakgyobangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368734675,
+  "lat": 35.1119670,
+  "lon": 129.0162800,
+  "tags": {
+    "name": "동아대학교 박물관",
+    "name:en": "Donga University Museum",
+    "name:ko": "동아대학교 박물관",
+    "name:ko-Latn": "Dongadaehakgyo Bangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368735540,
+  "lat": 35.1680322,
+  "lon": 129.1664665,
+  "tags": {
+    "name": "주천조각보박물관",
+    "name:en": "Jucheonjogakbo Museum",
+    "name:ko": "주천조각보박물관",
+    "name:ko-Latn": "Jucheonjogakbobangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368735545,
+  "lat": 35.1555602,
+  "lon": 129.0603760,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:housenumber": "21",
+    "addr:postcode": "47292",
+    "addr:street": "중앙대로702번길",
+    "addr:subdistrict": "부전동",
+    "name": "부산포민속박물관",
+    "name:en": "Busanpo Folk Museum",
+    "name:ja": "釜山浦民俗博物館",
+    "name:ko": "부산포민속박물관",
+    "phone": "+82 51 803 4300",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368735685,
+  "lat": 35.2337960,
+  "lon": 129.0085352,
+  "tags": {
+    "name": "부산어촌민속관",
+    "name:en": "Busan Fishing Vilage Folk Museum",
+    "name:ja": "釜山漁村民俗館",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368735899,
+  "lat": 35.1686166,
+  "lon": 129.0716115,
+  "tags": {
+    "name": "사이버 전통 다도 박물관",
+    "name:en": "Cyber Jeontong Dado Museum",
+    "name:ko": "사이버 전통 다도 박물관",
+    "name:ko-Latn": "Saibeo Jeontong Dado Bangmulgwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368871416,
+  "lat": 35.1027497,
+  "lon": 129.0314784,
+  "tags": {
+    "historic": "memorial",
+    "name": "부산근대역사관",
+    "name:en": "Busangeundae History Museum",
+    "name:ja": "釜山近代歴史館",
+    "name:ko": "부산근대역사관",
+    "name:ko-Latn": "Busangeundaeyeoksagwan",
+    "tourism": "museum",
+    "wikidata": "Q11246045"
+  }
+},
+{
+  "type": "node",
+  "id": 368874220,
+  "lat": 35.2138615,
+  "lon": 129.0045563,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "구포상승문화회관",
+    "name:en": "Guposangseung Cultural Center",
+    "name:ko": "구포상승문화회관",
+    "name:ko-Latn": "Guposangseungmunhwahoegwan"
+  }
+},
+{
+  "type": "node",
+  "id": 368898318,
+  "lat": 35.1348988,
+  "lon": 129.0598412,
+  "tags": {
+    "name": "불교서적전시관",
+    "name:en": "Buddhism Seojeok Exhibition Hall",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368898378,
+  "lat": 35.1693160,
+  "lon": 129.1159320,
+  "tags": {
+    "name": "대한불교전시관",
+    "name:en": "Daehan Buddhism Exhibition Hall",
+    "name:ko": "대한불교전시관",
+    "name:ko-Latn": "Daehanbulgyojeonsigwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368898380,
+  "lat": 35.2067250,
+  "lon": 129.0030290,
+  "tags": {
+    "name": "명륜불교전시관",
+    "name:en": "Myeongnyun Buddhism Exhibition Hall",
+    "name:ko": "명륜불교전시관",
+    "name:ko-Latn": "Myeongnyunbulgyojeonsigwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368898383,
+  "lat": 35.1637084,
+  "lon": 129.0615405,
+  "tags": {
+    "name": "해인불교전시관",
+    "name:en": "Haein Buddhism Exhibition Hall",
+    "name:ja": "海印仏教展示館",
+    "name:ko-Latn": "Haeinbulgyojeonsigwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368898386,
+  "lat": 35.1350073,
+  "lon": 129.0871369,
+  "tags": {
+    "name": "해인불교전시관",
+    "name:en": "Haein Buddhism Exhibition Hall",
+    "name:ko": "해인불교전시관",
+    "name:ko-Latn": "Haeinbulgyojeonsigwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368898422,
+  "lat": 35.1714650,
+  "lon": 129.0500450,
+  "tags": {
+    "name": "(주)엘지종합전시관 (Eljijonghap Exhibition Hall)",
+    "name:en": "Eljijonghap Exhibition Hall",
+    "name:ko-Latn": "( Ju ) Eljijonghapjeonsigwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368898457,
+  "lat": 35.1009553,
+  "lon": 129.0325196,
+  "tags": {
+    "name": "용두산미술전시관",
+    "name:en": "Yongdusanmisul Exhibition Hall",
+    "name:ja": "龍頭山美術展示館",
+    "name:ko": "용두산미술전시관",
+    "name:ko-Latn": "Yongdusanmisuljeonsigwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368898523,
+  "lat": 35.1585950,
+  "lon": 129.1441720,
+  "tags": {
+    "name": "대우건설거제동전시관",
+    "name:en": "Daeugeonseolgeojedong Exhibition Hall",
+    "name:ko": "대우건설거제동전시관",
+    "name:ko-Latn": "Daeugeonseolgeojedongjeonsigwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368898684,
+  "lat": 35.1783470,
+  "lon": 129.0723020,
+  "tags": {
+    "name": "로베르또상품전시관",
+    "name:en": "Robereuddosangpum Exhibition Hall",
+    "name:ko": "로베르또상품전시관",
+    "name:ko-Latn": "Robereuddosangpumjeonsigwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 368898716,
+  "lat": 35.1607349,
+  "lon": 129.0616794,
+  "tags": {
+    "name": "신광신발전시관",
+    "name:en": "Singwangsinbal Exhibition Hall",
+    "name:ko": "신광신발전시관",
+    "name:ko-Latn": "Singwangsinbaljeonsigwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 444687561,
+  "lat": 35.1048457,
+  "lon": 129.0194678,
+  "tags": {
+    "name": "동아대학교 석당박물관",
+    "name:en": "Seokdang Museum of Dong-a University",
+    "name:ja": "東亞大學校石堂博物館",
+    "name:ko-Latn": "Seokdang Museum of Dong-a University",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 1332024704,
+  "lat": 35.1853333,
+  "lon": 129.1555934,
+  "tags": {
+    "ele": "370",
+    "historic": "memorial",
+    "name": "옥녀봉",
+    "name:en": "Oknyeo Peak",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 1332024705,
+  "lat": 35.1789647,
+  "lon": 129.1556944,
+  "tags": {
+    "ele": "238",
+    "historic": "memorial",
+    "name": "이산봉",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 1332024706,
+  "lat": 35.1857278,
+  "lon": 129.1509073,
+  "tags": {
+    "ele": "401",
+    "historic": "memorial",
+    "name": "중봉",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 1333164307,
+  "lat": 35.2169161,
+  "lon": 129.1659055,
+  "tags": {
+    "historic": "memorial",
+    "name": "돌탑"
+  }
+},
+{
+  "type": "node",
+  "id": 1333164406,
+  "lat": 35.1702219,
+  "lon": 129.1496701,
+  "tags": {
+    "historic": "memorial",
+    "name": "돌탑"
+  }
+},
+{
+  "type": "node",
+  "id": 1431969739,
+  "lat": 35.2289001,
+  "lon": 129.0444022,
+  "tags": {
+    "ele": "639.8",
+    "historic": "memorial",
+    "name": "상계봉",
+    "name:ko": "상계봉",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 1448048978,
+  "lat": 35.2376461,
+  "lon": 129.0617452,
+  "tags": {
+    "historic": "monument",
+    "name": "대륙봉"
+  }
+},
+{
+  "type": "node",
+  "id": 1763825066,
+  "lat": 35.1694484,
+  "lon": 129.1313930,
+  "tags": {
+    "amenity": "cinema",
+    "name": "롯데시네마",
+    "name:en": "LOTTE Cinema",
+    "name:ja": "ロッテシネマ"
+  }
+},
+{
+  "type": "node",
+  "id": 1763825162,
+  "lat": 35.1690274,
+  "lon": 129.1306098,
+  "tags": {
+    "amenity": "cinema",
+    "name": "CGV 신세계",
+    "name:en": "CGV Starium"
+  }
+},
+{
+  "type": "node",
+  "id": 1855368625,
+  "lat": 35.1693550,
+  "lon": 129.1766679,
+  "tags": {
+    "amenity": "cinema",
+    "name": "롯데시네마 해운대",
+    "name:en": "Lotte Cinema Jangsan",
+    "name:ja": "プリマス シネマ 海雲台店"
+  }
+},
+{
+  "type": "node",
+  "id": 2362916220,
+  "lat": 35.1451260,
+  "lon": 129.1088362,
+  "tags": {
+    "addr:housenumber": "429",
+    "addr:street": "수영로",
+    "amenity": "theatre",
+    "name": "KBS부산홀",
+    "name:en": "KBS Busan Hall",
+    "name:ja": "KBS釜山ホール",
+    "name:ko": "KBS 부산홀",
+    "phone": "82516207181",
+    "website": "http://busan.kbs.co.kr"
+  }
+},
+{
+  "type": "node",
+  "id": 2430740485,
+  "lat": 35.1704494,
+  "lon": 129.1151555,
+  "tags": {
+    "description": "This gate has been relocated from its original location",
+    "entrance": "yes",
+    "historic": "city_gate",
+    "name": "수영성남문",
+    "name:en": "South Gate of the Suyeong Fortress",
+    "source": "survey 2023-04-26",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 2649092018,
+  "lat": 35.2118894,
+  "lon": 129.0771648,
+  "tags": {
+    "amenity": "cinema",
+    "name": "롯데시네마 동래점"
+  }
+},
+{
+  "type": "node",
+  "id": 3817257268,
+  "lat": 35.1525152,
+  "lon": 129.1514074,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:housenumber": "116",
+    "addr:street": "동백로",
+    "addr:subdistrict": "우동",
+    "ele": "5",
+    "information": "office",
+    "opening_hours": "09:00-18:00, closed first monday of every month",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 4008823470,
+  "lat": 35.2438521,
+  "lon": 129.0203035,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "북구",
+    "addr:subdistrict": "화명동",
+    "amenity": "library",
+    "name": "맨발동무 도서관"
+  }
+},
+{
+  "type": "node",
+  "id": 4186705471,
+  "lat": 35.1800394,
+  "lon": 129.0750447,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "연제구",
+    "addr:housenumber": "1000",
+    "addr:postcode": "1001",
+    "addr:street": "중앙대로",
+    "addr:subdistrict": "연산동",
+    "amenity": "library",
+    "name": "미래도서관",
+    "name:en": "busan future libray",
+    "name:ja": "未来図書館",
+    "name:ko": "미래도서관",
+    "name:ko-Hani": "未來圖書館"
+  }
+},
+{
+  "type": "node",
+  "id": 4197447182,
+  "lat": 35.1700931,
+  "lon": 129.1254499,
+  "tags": {
+    "amenity": "theatre",
+    "name": "야외무대"
+  }
+},
+{
+  "type": "node",
+  "id": 4426275339,
+  "lat": 35.1535664,
+  "lon": 129.1520187,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "동백공원",
+    "name:en": "Dongbaek Park",
+    "name:ja": "冬柏公園",
+    "name:ko-Hani": "冬柏公園",
+    "name:zh": "冬柏公園",
+    "name:zh-Hans": "冬柏公园",
+    "name:zh-Hant": "冬柏公園"
+  }
+},
+{
+  "type": "node",
+  "id": 4467443289,
+  "lat": 35.1130703,
+  "lon": 129.0280689,
+  "tags": {
+    "historic": "monument",
+    "name": "대청공원",
+    "name:ko": "대청공원"
+  }
+},
+{
+  "type": "node",
+  "id": 4541383308,
+  "lat": 35.0611033,
+  "lon": 129.0816639,
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 4574628492,
+  "lat": 35.2250871,
+  "lon": 129.1483343,
+  "tags": {
+    "amenity": "library",
+    "name": "부산광역시립 반송도서관",
+    "name:ko": "부산광역시립 반송도서관"
+  }
+},
+{
+  "type": "node",
+  "id": 4574630395,
+  "lat": 35.2504739,
+  "lon": 129.1579433,
+  "tags": {
+    "historic": "memorial",
+    "name": "실로암공원묘원",
+    "name:en": "Siloam memorial park",
+    "name:ko": "실로암공원묘원"
+  }
+},
+{
+  "type": "node",
+  "id": 4631057697,
+  "lat": 35.1097831,
+  "lon": 129.0387439,
+  "tags": {
+    "description": "닻을 표현",
+    "historic": "monument",
+    "name": "마린센터 조형물"
+  }
+},
+{
+  "type": "node",
+  "id": 4631268536,
+  "lat": 35.0895634,
+  "lon": 129.0383656,
+  "tags": {
+    "historic": "monument",
+    "name": "전차종점기념비"
+  }
+},
+{
+  "type": "node",
+  "id": 4634019860,
+  "lat": 35.0777569,
+  "lon": 128.9788489,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "사하구",
+    "addr:housenumber": "271-25",
+    "addr:postcode": "49509",
+    "addr:street": "다대로 (Dadaero)",
+    "addr:subdistrict": "장림동",
+    "amenity": "library",
+    "name": "작은수풀도서관"
+  }
+},
+{
+  "type": "node",
+  "id": 4650592834,
+  "lat": 35.1253015,
+  "lon": 129.0945545,
+  "tags": {
+    "historic": "memorial",
+    "name": "강제동원추모탑"
+  }
+},
+{
+  "type": "node",
+  "id": 4654980490,
+  "lat": 35.2673235,
+  "lon": 129.0778159,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "addr:housenumber": "65",
+    "addr:postcode": "46234",
+    "addr:street": "금샘로 485",
+    "amenity": "library",
+    "internet_access": "wlan",
+    "name": "중앙도서관",
+    "name:en": "Central Library of Busan University of Foreign Studies",
+    "name:ko": "부산외국어대학교 중앙도서관"
+  }
+},
+{
+  "type": "node",
+  "id": 4655135878,
+  "lat": 35.1649241,
+  "lon": 129.0724602,
+  "tags": {
+    "amenity": "library",
+    "name": "도서관"
+  }
+},
+{
+  "type": "node",
+  "id": 4656436519,
+  "lat": 35.0910197,
+  "lon": 129.0678347,
+  "tags": {
+    "historic": "monument",
+    "name": "영도 20주년 타임캡슐",
+    "name:en": "yeongdo 20thTime capsule",
+    "name:ko": "영도 20주년 타임캡슐"
+  }
+},
+{
+  "type": "node",
+  "id": 4657077264,
+  "lat": 35.3378832,
+  "lon": 129.2848343,
+  "tags": {
+    "historic": "monument",
+    "name": "한빛아파트 준공 기념비",
+    "name:ko": "한빛아파트 준공 기념비"
+  }
+},
+{
+  "type": "node",
+  "id": 4657105546,
+  "lat": 35.3394629,
+  "lon": 129.2834023,
+  "tags": {
+    "historic": "monument",
+    "name": "원자력 발전소 기념비",
+    "name:ko": "원자력 발전소 기념비"
+  }
+},
+{
+  "type": "node",
+  "id": 4673862349,
+  "lat": 35.2357847,
+  "lon": 129.0813596,
+  "tags": {
+    "amenity": "library"
+  }
+},
+{
+  "type": "node",
+  "id": 4685228460,
+  "lat": 35.1294787,
+  "lon": 129.0921900,
+  "tags": {
+    "access": "no",
+    "historic": "monument",
+    "name": "유엔 참전기념탑",
+    "name:en": "Monumental Tower for Honoring U.N. Participation in the Korean War",
+    "name:ko": "유엔 참전기념탑",
+    "name:ko-Latn": "Yuen Chanjeon ginyeomtap"
+  }
+},
+{
+  "type": "node",
+  "id": 4687918243,
+  "lat": 35.0705594,
+  "lon": 129.0579474,
+  "tags": {
+    "historic": "monument",
+    "name": "첨성대"
+  }
+},
+{
+  "type": "node",
+  "id": 4687918245,
+  "lat": 35.0707598,
+  "lon": 129.0582794,
+  "tags": {
+    "historic": "monument",
+    "name": "영도찬가"
+  }
+},
+{
+  "type": "node",
+  "id": 4687918246,
+  "lat": 35.0708404,
+  "lon": 129.0577452,
+  "tags": {
+    "historic": "monument",
+    "name": "75광장 건설 기념물",
+    "name:ja": "75広場 建設記念物"
+  }
+},
+{
+  "type": "node",
+  "id": 4690039187,
+  "lat": 35.0703799,
+  "lon": 129.0616732,
+  "tags": {
+    "historic": "monument",
+    "name": "함지그린아파트 건축 기념비"
+  }
+},
+{
+  "type": "node",
+  "id": 4690042540,
+  "lat": 35.0706163,
+  "lon": 129.0604850,
+  "tags": {
+    "historic": "monument",
+    "name": "함지그린 공원 운동기구"
+  }
+},
+{
+  "type": "node",
+  "id": 4725112780,
+  "lat": 35.2129486,
+  "lon": 128.9819612,
+  "tags": {
+    "historic": "monument",
+    "name": "순직기념비"
+  }
+},
+{
+  "type": "node",
+  "id": 4725112781,
+  "lat": 35.2130210,
+  "lon": 128.9817709,
+  "tags": {
+    "historic": "monument",
+    "name": "대저수리조합기념비"
+  }
+},
+{
+  "type": "node",
+  "id": 4725112782,
+  "lat": 35.2130668,
+  "lon": 128.9816997,
+  "tags": {
+    "historic": "monument",
+    "name": "토마토장승"
+  }
+},
+{
+  "type": "node",
+  "id": 4737762219,
+  "lat": 35.2685050,
+  "lon": 129.0783416,
+  "tags": {
+    "description": "width: top 2m + blow 4m = total 6m",
+    "height": "6",
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "plaque",
+    "name": "9인 추모비",
+    "name:ko": "9인 추모비",
+    "start_date": "2015-03-31",
+    "width": "1.2"
+  }
+},
+{
+  "type": "node",
+  "id": 4737762220,
+  "lat": 35.2684755,
+  "lon": 129.0783699,
+  "tags": {
+    "height": "4",
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "plaque",
+    "name": "의인 양성호 비",
+    "name:ko": "의인 양성호 비",
+    "start_date": "2015-06-24",
+    "width": "1.5"
+  }
+},
+{
+  "type": "node",
+  "id": 4821909522,
+  "lat": 35.0926194,
+  "lon": 129.0431705,
+  "tags": {
+    "name": "삼진어묵  체험역사관",
+    "name:ko": "삼진어묵  체험역사관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 4837746323,
+  "lat": 35.0928327,
+  "lon": 128.9959024,
+  "tags": {
+    "historic": "castle",
+    "name": "부산발전소 독신자숙소",
+    "name:ko": "부산발전소 독신자숙소"
+  }
+},
+{
+  "type": "node",
+  "id": 4837746325,
+  "lat": 35.0940882,
+  "lon": 128.9963692,
+  "tags": {
+    "historic": "castle",
+    "name": "부영벽산파라빌",
+    "name:ko": "부영벽산파라빌"
+  }
+},
+{
+  "type": "node",
+  "id": 4837746326,
+  "lat": 35.0905064,
+  "lon": 128.9947482,
+  "tags": {
+    "historic": "castle",
+    "name": "유림아파트",
+    "name:ko": "유림아파트"
+  }
+},
+{
+  "type": "node",
+  "id": 4865549021,
+  "lat": 35.1632203,
+  "lon": 129.1586914,
+  "tags": {
+    "amenity": "cinema",
+    "brand": "씨제이 씨지브이)㈜",
+    "brand:en": "CGV Cinema",
+    "brand:ko": "씨제이 씨지브이)㈜",
+    "brand:wikidata": "Q5012261",
+    "name": "CGV",
+    "name:en": "CGV Haeundae",
+    "name:ko": "씨제이 씨지브이)㈜"
+  }
+},
+{
+  "type": "node",
+  "id": 4865551821,
+  "lat": 35.1373151,
+  "lon": 129.0992640,
+  "tags": {
+    "amenity": "cinema",
+    "name": "CGV 대연",
+    "name:en": "CGV Daeyeon"
+  }
+},
+{
+  "type": "node",
+  "id": 4876205122,
+  "lat": 35.0980891,
+  "lon": 129.0278775,
+  "tags": {
+    "name:en": "Trick Eye Muséum",
+    "name:ja": "トリックアイミュージアム",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 4946312021,
+  "lat": 35.0556323,
+  "lon": 129.0891180,
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 5355830889,
+  "lat": 35.1040121,
+  "lon": 129.0287231,
+  "tags": {
+    "amenity": "cinema",
+    "name": "가톨릭센터 소극장"
+  }
+},
+{
+  "type": "node",
+  "id": 5434585367,
+  "lat": 35.1068016,
+  "lon": 128.9670209,
+  "tags": {
+    "historic": "monument",
+    "name": "쇼핑가는 길"
+  }
+},
+{
+  "type": "node",
+  "id": 5470266348,
+  "lat": 35.1064133,
+  "lon": 128.9664875,
+  "tags": {
+    "historic": "monument",
+    "name": "시계탑"
+  }
+},
+{
+  "type": "node",
+  "id": 5470266349,
+  "lat": 35.1064503,
+  "lon": 128.9665556,
+  "tags": {
+    "historic": "monument",
+    "name": "아트몰링 조형물"
+  }
+},
+{
+  "type": "node",
+  "id": 5470273485,
+  "lat": 35.1067660,
+  "lon": 128.9561111,
+  "tags": {
+    "historic": "monument",
+    "name": "사자상"
+  }
+},
+{
+  "type": "node",
+  "id": 5470273486,
+  "lat": 35.1063912,
+  "lon": 128.9560452,
+  "tags": {
+    "historic": "monument",
+    "name": "사자상"
+  }
+},
+{
+  "type": "node",
+  "id": 5470273487,
+  "lat": 35.1105129,
+  "lon": 128.9350550,
+  "tags": {
+    "historic": "monument",
+    "name": "사자상",
+    "name:ja": "獅子像"
+  }
+},
+{
+  "type": "node",
+  "id": 5470273488,
+  "lat": 35.1100636,
+  "lon": 128.9348772,
+  "tags": {
+    "historic": "monument",
+    "name": "사자상"
+  }
+},
+{
+  "type": "node",
+  "id": 5473302022,
+  "lat": 35.1211081,
+  "lon": 129.0428001,
+  "tags": {
+    "historic": "monument",
+    "name": "위안부 평화비",
+    "name:ja": "慰安婦平和碑",
+    "wikidata": "Q11495094",
+    "wikipedia": "ko:위안부 기림비"
+  }
+},
+{
+  "type": "node",
+  "id": 5474696881,
+  "lat": 35.1082802,
+  "lon": 128.9461034,
+  "tags": {
+    "historic": "monument",
+    "name": "사랑스런 고니 한쌍"
+  }
+},
+{
+  "type": "node",
+  "id": 5478364332,
+  "lat": 35.1712188,
+  "lon": 129.1266587,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:housenumber": "120",
+    "addr:postcode": "48058",
+    "addr:street": "수영강변대로",
+    "addr:subdistrict": "우동",
+    "amenity": "cinema",
+    "name": "영화의전당",
+    "name:ja": "映画の殿堂",
+    "opening_hours": "07:00-24:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5482775491,
+  "lat": 35.1258714,
+  "lon": 129.1018080,
+  "tags": {
+    "historic": "monument",
+    "name": "용비탑"
+  }
+},
+{
+  "type": "node",
+  "id": 5501087751,
+  "lat": 35.1261424,
+  "lon": 129.1024852,
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 5555617821,
+  "lat": 35.2043009,
+  "lon": 129.0859478,
+  "tags": {
+    "historic": "memorial",
+    "name": "송공단"
+  }
+},
+{
+  "type": "node",
+  "id": 5677251124,
+  "lat": 35.2574560,
+  "lon": 129.0683125,
+  "tags": {
+    "historic": "castle",
+    "name:en": "Third watchtower"
+  }
+},
+{
+  "type": "node",
+  "id": 5798285165,
+  "lat": 35.2198683,
+  "lon": 129.0095390,
+  "tags": {
+    "amenity": "theatre"
+  }
+},
+{
+  "type": "node",
+  "id": 5811147183,
+  "lat": 35.2189704,
+  "lon": 129.0102355,
+  "tags": {
+    "historic": "monument",
+    "name": "카이저 조형물"
+  }
+},
+{
+  "type": "node",
+  "id": 5819508063,
+  "lat": 35.2236027,
+  "lon": 129.0079861,
+  "tags": {
+    "historic": "monument",
+    "name": "수정마을성당 마리아상"
+  }
+},
+{
+  "type": "node",
+  "id": 5872596387,
+  "lat": 35.1710381,
+  "lon": 129.1270945,
+  "tags": {
+    "amenity": "cinema",
+    "name:en": "Busan Cinema Center"
+  }
+},
+{
+  "type": "node",
+  "id": 5880830586,
+  "lat": 35.1572672,
+  "lon": 129.0513172,
+  "tags": {
+    "amenity": "library",
+    "name:en": "Busan English Library"
+  }
+},
+{
+  "type": "node",
+  "id": 6038143778,
+  "lat": 35.0867836,
+  "lon": 128.8979205,
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 6038143779,
+  "lat": 35.0865406,
+  "lon": 128.8979403,
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 6054849127,
+  "lat": 35.3708212,
+  "lon": 129.2639980,
+  "tags": {
+    "name": "대룡역사박물관",
+    "name:ko": "대룡역사박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 6137165318,
+  "lat": 35.1970951,
+  "lon": 129.0027986,
+  "tags": {
+    "historic": "monument",
+    "name": "유림아파트머리돌"
+  }
+},
+{
+  "type": "node",
+  "id": 6137165319,
+  "lat": 35.1961105,
+  "lon": 129.0027729,
+  "tags": {
+    "historic": "monument",
+    "name": "등불"
+  }
+},
+{
+  "type": "node",
+  "id": 6139009762,
+  "lat": 35.0898166,
+  "lon": 128.9136519,
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 6139009763,
+  "lat": 35.0900810,
+  "lon": 128.9135499,
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 6145335537,
+  "lat": 35.0779319,
+  "lon": 129.0774018,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "영도구",
+    "addr:housenumber": "367",
+    "addr:postcode": "49111",
+    "addr:street": "해양로",
+    "addr:subdistrict": "동삼동",
+    "amenity": "library",
+    "internet_access": "wired",
+    "internet_access:fee": "no",
+    "name": "도서관",
+    "name:en": "Korea Institute of Maritime and Fisheries Technology Library",
+    "name:ja": "韓国海洋水産研修院 図書館",
+    "name:ko": "한국해양수산연수원 도서관",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "operator": "한국해양수산연수",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6174822794,
+  "lat": 35.0977687,
+  "lon": 129.0364354,
+  "tags": {
+    "amenity": "cinema",
+    "name:ja": "ロッテシネマ光復"
+  }
+},
+{
+  "type": "node",
+  "id": 6194950386,
+  "lat": 35.1717376,
+  "lon": 129.1285940,
+  "tags": {
+    "addr:street": "센텀서로",
+    "amenity": "theatre",
+    "name": "KNN시어터",
+    "name:en": "KNN Theater",
+    "name:ja": "KNNシアター",
+    "opening_hours": "Tu-Fr 00:00-20:30; Sa 00:00-19:30; Su 00:00-17:30",
+    "phone": "051-664-7880"
+  }
+},
+{
+  "type": "node",
+  "id": 6263652290,
+  "lat": 35.1015518,
+  "lon": 129.0339492,
+  "tags": {
+    "name:en": "Busan Museum of Movies",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 6413248619,
+  "lat": 35.1111026,
+  "lon": 129.0284272,
+  "tags": {
+    "description": "Memorial dedicated to heroes of the 1960 April 19th democracy movement",
+    "historic": "memorial",
+    "name": "영령봉안소",
+    "name:en": "Memorial Tablet Enshrinment Hall"
+  }
+},
+{
+  "type": "node",
+  "id": 6413248620,
+  "lat": 35.1111888,
+  "lon": 129.0284952,
+  "tags": {
+    "historic": "memorial",
+    "name": "4월 민주혁명 희생자 위령탑",
+    "name:en": "Monument Commemorating the Revolution of April 19th"
+  }
+},
+{
+  "type": "node",
+  "id": 6429366669,
+  "lat": 35.1443804,
+  "lon": 128.9509445,
+  "tags": {
+    "historic": "monument",
+    "name": "맥도생태공원입구표지판"
+  }
+},
+{
+  "type": "node",
+  "id": 6469072237,
+  "lat": 35.1049519,
+  "lon": 129.0092213,
+  "tags": {
+    "amenity": "library",
+    "name": "까치마을 작은도서관"
+  }
+},
+{
+  "type": "node",
+  "id": 6479942886,
+  "lat": 35.0912570,
+  "lon": 129.0340507,
+  "tags": {
+    "name:en": "Kangkangnee Museum",
+    "name:ru": "Музей Канкани",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 6762965285,
+  "lat": 35.0833887,
+  "lon": 128.8977975,
+  "tags": {
+    "amenity": "library",
+    "name": "두산위브포세이돈도서관"
+  }
+},
+{
+  "type": "node",
+  "id": 6830077085,
+  "lat": 35.1628579,
+  "lon": 129.1407383,
+  "tags": {
+    "name:en": "Art Space - Provided by French Embassy",
+    "name:fr": "Alliance Française - Art Space",
+    "opening_hours": "Tu-Su 10:00-19:00",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 6853094567,
+  "lat": 35.2217534,
+  "lon": 129.0857843,
+  "tags": {
+    "amenity": "cinema",
+    "name": "CGV"
+  }
+},
+{
+  "type": "node",
+  "id": 6945777224,
+  "lat": 35.1113179,
+  "lon": 128.9244991,
+  "tags": {
+    "historic": "monument",
+    "name": "면장문순민공적비"
+  }
+},
+{
+  "type": "node",
+  "id": 6989219085,
+  "lat": 35.1027271,
+  "lon": 129.0350997,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:street": "대청로",
+    "contact:instagram": "galleryplaylist",
+    "name": "Gallery Playlist",
+    "opening_hours": "We-Sa 11:00-18:00",
+    "phone": "+82 070-8287-2259",
+    "tourism": "gallery",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7100822985,
+  "lat": 35.2514917,
+  "lon": 129.0454309,
+  "tags": {
+    "historic": "castle",
+    "name": "금정산서문",
+    "name:en": "West Gate of Geumjeongsanseong"
+  }
+},
+{
+  "type": "node",
+  "id": 7161973519,
+  "lat": 35.1268603,
+  "lon": 129.0044831,
+  "tags": {
+    "name": "민속생활관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 7161973521,
+  "lat": 35.1261603,
+  "lon": 129.0044331,
+  "tags": {
+    "name": "다목적관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 7161973544,
+  "lat": 35.0939606,
+  "lon": 128.9915006,
+  "tags": {
+    "amenity": "library",
+    "name": "회화나무 작은도서관"
+  }
+},
+{
+  "type": "node",
+  "id": 7649272718,
+  "lat": 35.2485220,
+  "lon": 129.0953731,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "고속국도1호 경부선 시점",
+    "material": "granite",
+    "memorial": "stone",
+    "name": "경부선 시점 표지석",
+    "name:ko": "경부선 시점 표지석"
+  }
+},
+{
+  "type": "node",
+  "id": 7649272719,
+  "lat": 35.2485084,
+  "lon": 129.0954963,
+  "tags": {
+    "historic": "memorial",
+    "material": "granite",
+    "memorial": "stone",
+    "name": "경부고속도로 표지석",
+    "name:ko": "경부고속도로 표지석"
+  }
+},
+{
+  "type": "node",
+  "id": 7922981586,
+  "lat": 35.1127281,
+  "lon": 129.0317357,
+  "tags": {
+    "amenity": "library",
+    "name": "글마루작은도서관"
+  }
+},
+{
+  "type": "node",
+  "id": 8067623886,
+  "lat": 35.1031495,
+  "lon": 129.0266732,
+  "tags": {
+    "name": "보수동책방골목문화관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 8287524085,
+  "lat": 35.1923462,
+  "lon": 129.2113502,
+  "tags": {
+    "amenity": "cinema",
+    "name": "롯데시네마 동부산아울렛",
+    "name:en": "LOTTE cinema"
+  }
+},
+{
+  "type": "node",
+  "id": 8451696859,
+  "lat": 35.2372672,
+  "lon": 129.0157655,
+  "tags": {
+    "addr:housenumber": "29",
+    "addr:street": "금곡대로324번길",
+    "amenity": "library",
+    "capacity": "43",
+    "name": "솔밭작은도서관",
+    "opening_hours": "Tu-Sa 09:00-18:00; Mo, PH off",
+    "operator": "부산광역시 북구청",
+    "phone": "+82 51 309 6178",
+    "ref:isil": "KR-726247",
+    "website": "https://www.bsbukgu.go.kr/sblib"
+  }
+},
+{
+  "type": "node",
+  "id": 9306430173,
+  "lat": 35.1730231,
+  "lon": 129.1280761,
+  "tags": {
+    "name": "아트소향",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 9306459885,
+  "lat": 35.1685854,
+  "lon": 129.1295706,
+  "tags": {
+    "name": "신세계갤러리 센텀시티점",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 9542875127,
+  "lat": 35.1570849,
+  "lon": 129.1789879,
+  "tags": {
+    "fee": "no",
+    "name": "숨갤러리",
+    "name:ko": "숨갤러리",
+    "opening_hours": "Tu-Su 10:30-18:30",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 9542967819,
+  "lat": 35.1543229,
+  "lon": 129.0575864,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "KT&G 상상마당"
+  }
+},
+{
+  "type": "node",
+  "id": 9657620201,
+  "lat": 35.0982230,
+  "lon": 129.0148386,
+  "tags": {
+    "name": "최민식 갤러니",
+    "source": "survey",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 9669702347,
+  "lat": 35.1767425,
+  "lon": 129.1148763,
+  "tags": {
+    "amenity": "library",
+    "name": "Art Library",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 9669702540,
+  "lat": 35.1774562,
+  "lon": 129.1146928,
+  "tags": {
+    "name": "국제갤러리부산",
+    "name:en": "Kukje Gallery Busan",
+    "source": "survey",
+    "tourism": "gallery",
+    "website": "https://www.kukjegallery.com/about/busan_gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 9776350808,
+  "lat": 35.2676070,
+  "lon": 129.2348550,
+  "tags": {
+    "amenity": "theatre",
+    "name": "가마골소극장"
+  }
+},
+{
+  "type": "node",
+  "id": 9776350809,
+  "lat": 35.2678203,
+  "lon": 129.2354445,
+  "tags": {
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 9784789498,
+  "lat": 35.2446027,
+  "lon": 129.2225279,
+  "tags": {
+    "amenity": "theatre",
+    "level": "-1",
+    "name": "차성아트홀"
+  }
+},
+{
+  "type": "node",
+  "id": 9803056821,
+  "lat": 35.2552254,
+  "lon": 129.2154414,
+  "tags": {
+    "amenity": "library",
+    "level": "2,3",
+    "name": "교리도서관",
+    "website": "https://dlib.gijang.go.kr/gyori/main.do"
+  }
+},
+{
+  "type": "node",
+  "id": 9811758732,
+  "lat": 35.2434950,
+  "lon": 129.2419023,
+  "tags": {
+    "historic": "memorial",
+    "name": "무명도공 추모비"
+  }
+},
+{
+  "type": "node",
+  "id": 10049084623,
+  "lat": 35.1324981,
+  "lon": 129.1029331,
+  "tags": {
+    "historic": "memorial",
+    "name": "백경탑"
+  }
+},
+{
+  "type": "node",
+  "id": 10049084634,
+  "lat": 35.1344150,
+  "lon": 129.1045392,
+  "tags": {
+    "amenity": "library",
+    "name": "도서관"
+  }
+},
+{
+  "type": "node",
+  "id": 10156134520,
+  "lat": 35.2022492,
+  "lon": 129.1262004,
+  "tags": {
+    "amenity": "library",
+    "name": "해운대인문학도서관"
+  }
+},
+{
+  "type": "node",
+  "id": 10171755725,
+  "lat": 35.1344439,
+  "lon": 129.1049711,
+  "tags": {
+    "name": "부경대학교 박물관",
+    "name:en": "Pukyong National University Museum",
+    "name:ko": "부경대학교 박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 10232817569,
+  "lat": 35.1597218,
+  "lon": 129.1843746,
+  "tags": {
+    "amenity": "theatre",
+    "check_date": "2022-12-02",
+    "lit": "yes",
+    "name": "달맟이어울마당",
+    "theatre:type": "amphi"
+  }
+},
+{
+  "type": "node",
+  "id": 10672944016,
+  "lat": 35.0995312,
+  "lon": 129.0151294,
+  "tags": {
+    "name": "몽포 배상호 문학기념관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 11201338098,
+  "lat": 35.1928439,
+  "lon": 129.1559029,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "아득한 1900여년전 신라 탈해왕 23년경\n이 일대를 장산국이라 하여 거병30명의\n부족 국가가 형성 되었다는 기록이 전해오고 있습니다.\n조선조 중엽부터 봉산으로 지정되어 나라에서\n육림, 벌체하였으며 서기 1714년 이래\n동하면민이 기우제를 지낸 것을 시작으로\n마고 할머니를 모신 제당을 세워 정, 육월에\n제를 모시고 질병예방과 풍농어를 기원하였다는 기록이\n'부산광역시 유형문화재 제 24호'인 동하면 고문서\n(좌동경로당 보관중 1992년 시립박물관에 기탁한",
+    "name": "마고당 안내비"
+  }
+},
+{
+  "type": "node",
+  "id": 11219081137,
+  "lat": 35.1004894,
+  "lon": 129.0327854,
+  "tags": {
+    "historic": "monument",
+    "name": "이순신장군동상",
+    "name:en": "Amiral Yi Sun-sin",
+    "name:fr": "Statue de l’amiral Yi Sun-sin",
+    "name:ko": "이순신장군동상"
+  }
+},
+{
+  "type": "node",
+  "id": 11342719551,
+  "lat": 35.1704775,
+  "lon": 129.1151712,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "stone",
+    "name": "하마비",
+    "name:ko": "하마비",
+    "name:ko-Hani": "下馬碑"
+  }
+},
+{
+  "type": "node",
+  "id": 11345965817,
+  "lat": 35.1359703,
+  "lon": 129.0613219,
+  "tags": {
+    "historic": "memorial",
+    "name": "천장군 기념비"
+  }
+},
+{
+  "type": "node",
+  "id": 11473142641,
+  "lat": 35.1290973,
+  "lon": 129.0954045,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "콜롬비아 기념비",
+    "name:en": "Colombian Memorial",
+    "name:ko": "콜롬비아 기념비",
+    "start_date": "2021",
+    "tower:type": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 11473142642,
+  "lat": 35.1290232,
+  "lon": 129.0955648,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "필리핀 기념비",
+    "name:en": "Philippine Memorial",
+    "name:ko": "필리핀 기념비",
+    "start_date": "2009",
+    "tower:type": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 11473142643,
+  "lat": 35.1287995,
+  "lon": 129.0953925,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "태국 기념비",
+    "name:en": "Thai Memorial",
+    "name:ko": "태국 기념비",
+    "start_date": "2008",
+    "tower:type": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 11473142644,
+  "lat": 35.1286476,
+  "lon": 129.0963225,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "영국 기념비",
+    "name:en": "British Memorial",
+    "name:ko": "영국 기념비",
+    "start_date": "2010",
+    "tower:type": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 11473142645,
+  "lat": 35.1288093,
+  "lon": 129.0963131,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "프랑스 기념비",
+    "name:en": "French Memorial",
+    "name:ko": "프랑스 기념비",
+    "start_date": "2007",
+    "tower:type": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 11473142646,
+  "lat": 35.1282524,
+  "lon": 129.0955262,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "튀르키예 기념비 Ⅰ",
+    "name:en": "Turkish Memorial Ⅰ",
+    "name:ko": "튀르키예 기념비 Ⅰ",
+    "start_date": "1960",
+    "tower:type": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 11473142647,
+  "lat": 35.1283555,
+  "lon": 129.0953029,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "그리스 기념비",
+    "name:en": "Greek Memorial",
+    "name:ko": "그리스 기념비",
+    "start_date": "1961",
+    "tower:type": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 11473142648,
+  "lat": 35.1285143,
+  "lon": 129.0950525,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "튀르키예 기념비 Ⅱ",
+    "name:en": "Turkish Memorial Ⅱ",
+    "name:ko": "튀르키예 기념비 Ⅱ",
+    "start_date": "1962",
+    "tower:type": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 11473142649,
+  "lat": 35.1286711,
+  "lon": 129.0950491,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "노르웨이 기념비",
+    "name:en": "Norwegian Memorial",
+    "name:ko": "노르웨이 기념비",
+    "start_date": "2007",
+    "tower:type": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 11473142650,
+  "lat": 35.1290951,
+  "lon": 129.0956097,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "뉴질랜드 기념비",
+    "name:en": "New Zealand Memorial",
+    "name:ko": "뉴질랜드 기념비",
+    "start_date": "2005-11-19",
+    "tower:type": "monument"
+  }
+},
+{
+  "type": "node",
+  "id": 11861307831,
+  "lat": 35.1363887,
+  "lon": 129.1019652,
+  "tags": {
+    "amenity": "theatre",
+    "contact:instagram": "https://www.instagram.com/the_vinyl_underground",
+    "contact:youtube": "https://www.youtube.com/@bananamusicfriends",
+    "level": "-1",
+    "name": "더바이널언더그라운드",
+    "name:en": "The Vinyl Underground",
+    "name:ko": "더바이널언더그라운드",
+    "theatre:type": "concert_hall",
+    "website": "https://vilyl2018.modoo.at/"
+  }
+},
+{
+  "type": "node",
+  "id": 11985293676,
+  "lat": 35.1930586,
+  "lon": 129.0925587,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "stone",
+    "name": "온천천 시민공원 비석",
+    "name:ko": "온천천 시민공원 비석"
+  }
+},
+{
+  "type": "node",
+  "id": 12000276169,
+  "lat": 35.2288621,
+  "lon": 129.0767779,
+  "tags": {
+    "amenity": "arts_centre",
+    "contact:instagram": "dot_museum",
+    "contact:youtube": "https://www.youtube.com/channel/UCEgtdKIRdDiDG6Nlxd2E8xQ",
+    "name": "디오티미술관",
+    "name:ko": "디오티미술관",
+    "website": "https://www.dotmuseum.co.kr"
+  }
+},
+{
+  "type": "node",
+  "id": 12000738393,
+  "lat": 35.2723867,
+  "lon": 129.0857358,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "요산 김정한 문학관",
+    "name:ko": "요산 김정한 문학관"
+  }
+},
+{
+  "type": "node",
+  "id": 12319218172,
+  "lat": 35.0236217,
+  "lon": 128.8066727,
+  "tags": {
+    "amenity": "exhibition_centre",
+    "name": "거가대교 홍보전시관"
+  }
+},
+{
+  "type": "node",
+  "id": 12407124109,
+  "lat": 35.1509927,
+  "lon": 128.8312620,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "강서구",
+    "addr:floor": "2;3",
+    "addr:housenumber": "5",
+    "addr:postcode": "46743",
+    "addr:street": "과학산단2로20번길",
+    "addr:subdistrict": "지사동",
+    "amenity": "library",
+    "check_date": "2024-12-09",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "level": "1;2",
+    "name": "지사도서관",
+    "opening_hours": "Tu-Sa 09:00-18:00, Su 09:00-17:00",
+    "operator": "강서구청",
+    "operator:type": "public/government",
+    "ref:isil": "KR126161"
+  }
+},
+{
+  "type": "node",
+  "id": 12686934292,
+  "lat": 35.0786868,
+  "lon": 129.0801180,
+  "tags": {
+    "amenity": "library",
+    "name": "국립해양박물관 해양도서관"
+  }
+},
+{
+  "type": "node",
+  "id": 12686934293,
+  "lat": 35.0865249,
+  "lon": 129.0759058,
+  "tags": {
+    "check_date": "2026-04-17",
+    "name": "아르떼뮤지엄 부산",
+    "name:en": "Arte Museum Busan",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 12741503361,
+  "lat": 35.1457219,
+  "lon": 129.0656347,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:floor": "1",
+    "addr:housenumber": "30",
+    "addr:street": "문현금융로",
+    "addr:subdistrict": "문현동",
+    "level": "0",
+    "level:ref": "1",
+    "name": "부산은행 금융역사관",
+    "name:ja": "釜山銀行 金融歴史館",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 12759210154,
+  "lat": 35.1484590,
+  "lon": 129.0652512,
+  "tags": {
+    "amenity": "theatre",
+    "name": "드림씨어터"
+  }
+},
+{
+  "type": "node",
+  "id": 12759210155,
+  "lat": 35.1472262,
+  "lon": 129.0656901,
+  "tags": {
+    "name": "자본시장역사박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 12759210156,
+  "lat": 35.1456375,
+  "lon": 129.0660935,
+  "tags": {
+    "name": "BNK아트갤러리",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 12759210157,
+  "lat": 35.1271132,
+  "lon": 129.0517054,
+  "tags": {
+    "amenity": "community_centre",
+    "community_centre": "cultural_centre",
+    "name": "수남문화센터"
+  }
+},
+{
+  "type": "node",
+  "id": 12767820701,
+  "lat": 35.1718633,
+  "lon": 129.1286373,
+  "tags": {
+    "name": "Museum1",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 12785458254,
+  "lat": 35.1688220,
+  "lon": 129.1556522,
+  "tags": {
+    "amenity": "library",
+    "internet_access": "wlan",
+    "name": "부산광역시립해운대도서관 우동분관",
+    "name:ko": "부산광역시립해운대도서관 우동분관",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "operator": "부산광역시",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "node",
+  "id": 12898725052,
+  "lat": 35.3168230,
+  "lon": 129.2611808,
+  "tags": {
+    "museum": "person",
+    "name": "박태준기념관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 12963541984,
+  "lat": 35.2604280,
+  "lon": 129.2183959,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "기장군",
+    "addr:housenumber": "43",
+    "addr:postcode": "46048",
+    "addr:street": "해빛3로",
+    "addr:town": "일광읍",
+    "amenity": "library",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "해빛 작은도서관",
+    "opening_hours": "Th-Fr 09:00-18:00",
+    "website": "https://www.smalllibrary.org/library/detail/2403190001"
+  }
+},
+{
+  "type": "node",
+  "id": 12963636141,
+  "lat": 35.2630714,
+  "lon": 129.2249959,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "기장군",
+    "addr:housenumber": "61-13",
+    "addr:street": "해빛6로",
+    "addr:town": "일광읍",
+    "addr:unit": "103",
+    "name": "그리고이베뜨",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 12963651117,
+  "lat": 35.1800478,
+  "lon": 129.1782264,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:housenumber": "174",
+    "addr:street": "세실로",
+    "addr:subdistrict": "좌동",
+    "addr:unit": "1701",
+    "amenity": "arts_centre",
+    "name": "신다연 다식문화원"
+  }
+},
+{
+  "type": "node",
+  "id": 12963652262,
+  "lat": 35.1782301,
+  "lon": 129.1748201,
+  "tags": {
+    "amenity": "arts_centre",
+    "name": "선재미술원"
+  }
+},
+{
+  "type": "node",
+  "id": 12963678836,
+  "lat": 35.1752172,
+  "lon": 129.1821431,
+  "tags": {
+    "amenity": "community_centre",
+    "community_centre": "cultural_centre",
+    "name": "아세안문화원"
+  }
+},
+{
+  "type": "node",
+  "id": 13294595053,
+  "lat": 35.1048569,
+  "lon": 129.0192524,
+  "tags": {
+    "name": "동아대학교 석당미술관",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 13294595093,
+  "lat": 35.1056055,
+  "lon": 129.0193559,
+  "tags": {
+    "amenity": "library",
+    "name": "동아대학교 부민도서관"
+  }
+},
+{
+  "type": "node",
+  "id": 13294595094,
+  "lat": 35.1055710,
+  "lon": 129.0195799,
+  "tags": {
+    "amenity": "theatre",
+    "name": "다우홀"
+  }
+},
+{
+  "type": "node",
+  "id": 13773542701,
+  "lat": 35.1148367,
+  "lon": 129.0393038,
+  "tags": {
+    "historic": "city_gate",
+    "name:en": "Chinatown Gate"
+  }
+},
+{
+  "type": "node",
+  "id": 13773553101,
+  "lat": 35.1142020,
+  "lon": 129.0383351,
+  "tags": {
+    "name": "초량 근대역사 갤러리",
+    "name:en": "Choryang Modern History Gallery",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 13773651501,
+  "lat": 35.1050465,
+  "lon": 129.0344631,
+  "tags": {
+    "name:en": "40-Step Memorial Hall",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 13773696401,
+  "lat": 35.1014972,
+  "lon": 129.0323793,
+  "tags": {
+    "historic": "monument",
+    "name:en": "Yongdusan Shinwi Monument"
+  }
+},
+{
+  "type": "node",
+  "id": 13773845201,
+  "lat": 35.1008289,
+  "lon": 129.0327500,
+  "tags": {
+    "historic": "monument",
+    "name": "부산탑찬가",
+    "name:en": "Busan Tower Anthem"
+  }
+},
+{
+  "type": "node",
+  "id": 13773852901,
+  "lat": 35.1008792,
+  "lon": 129.0329232,
+  "tags": {
+    "historic": "monument",
+    "name": "백산 안희제 선생",
+    "name:en": "Teacher Baeksan Ahn Hee-je"
+  }
+},
+{
+  "type": "node",
+  "id": 13774033801,
+  "lat": 35.1134257,
+  "lon": 129.0386656,
+  "tags": {
+    "historic": "city_gate",
+    "name:en": "Chinatown Gate"
+  }
+},
+{
+  "type": "node",
+  "id": 13775704401,
+  "lat": 35.1583305,
+  "lon": 129.1575298,
+  "tags": {
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "stele",
+    "name": "자연보호헌장비"
+  }
+},
+{
+  "type": "node",
+  "id": 13775756001,
+  "lat": 35.1575194,
+  "lon": 129.1557993,
+  "tags": {
+    "historic": "monument",
+    "name": "돌아와요 부산항에",
+    "name:en": "Come Back to Busan Port"
+  }
+},
+{
+  "type": "node",
+  "id": 13860108501,
+  "lat": 35.0351032,
+  "lon": 128.9656359,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "stele",
+    "name": "정운공 순의비"
+  }
+},
+{
+  "type": "node",
+  "id": 13860108530,
+  "lat": 35.0419069,
+  "lon": 128.9686736,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "stele",
+    "name": "몰운대시비"
+  }
+},
+{
+  "type": "node",
+  "id": 13963461172,
+  "lat": 35.0264251,
+  "lon": 128.8341292,
+  "tags": {
+    "historic": "memorial",
+    "name": "연대봉정상석"
+  }
+},
+{
+  "type": "node",
+  "id": 13964027070,
+  "lat": 35.1616748,
+  "lon": 129.1673516,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:housenumber": "47",
+    "addr:postcode": "48099",
+    "addr:street": "해운대해변로298번길",
+    "name": "갤러리토라 Gallery Tora",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "way",
+  "id": 108067566,
+  "center": {
+    "lat": 35.2357512,
+    "lon": 129.0813733
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "amenity": "library",
+    "building": "yes",
+    "name": "새벽벌도서관(제2도서관)",
+    "name:ja": "セビョックボル図書館（第2図書館）"
+  }
+},
+{
+  "type": "way",
+  "id": 108067577,
+  "center": {
+    "lat": 35.2338576,
+    "lon": 129.0801761
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "building": "yes",
+    "name": "박물관 B동",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 108067614,
+  "center": {
+    "lat": 35.2337825,
+    "lon": 129.0803815
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "building": "yes",
+    "name": "박물관 A동",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 108067617,
+  "center": {
+    "lat": 35.2343359,
+    "lon": 129.0785508
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "amenity": "library",
+    "building": "yes",
+    "name": "중앙도서관 (제1도서관)",
+    "name:ja": "中央図書館（第1図書館）"
+  }
+},
+{
+  "type": "way",
+  "id": 108072559,
+  "center": {
+    "lat": 35.2333951,
+    "lon": 129.0790955
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "building": "yes",
+    "name": "박물관별관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 116931683,
+  "center": {
+    "lat": 35.1814006,
+    "lon": 128.9922916
+  },
+  "tags": {
+    "historic": "castle",
+    "name": "용운사"
+  }
+},
+{
+  "type": "way",
+  "id": 164672802,
+  "center": {
+    "lat": 35.1424289,
+    "lon": 129.0348970
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:subdistrict": "가야동",
+    "amenity": "library",
+    "building": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "중앙도서관",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 164786862,
+  "center": {
+    "lat": 35.2006027,
+    "lon": 129.0961477
+  },
+  "tags": {
+    "historic": "memorial",
+    "name": "충렬사",
+    "name:ja": "忠烈祠",
+    "tourism": "theme_park"
+  }
+},
+{
+  "type": "way",
+  "id": 174899298,
+  "center": {
+    "lat": 35.1033564,
+    "lon": 129.0173571
+  },
+  "tags": {
+    "name": "임시수도기념관",
+    "name:en": "Provisional Capital Memorial Hall",
+    "name:ja": "臨時首都記念館",
+    "name:ko": "임시수도기념관",
+    "name:zh": "臨時首都紀念館",
+    "tourism": "museum",
+    "wikidata": "Q18191755"
+  }
+},
+{
+  "type": "way",
+  "id": 221062835,
+  "center": {
+    "lat": 35.1713922,
+    "lon": 129.0540222
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:subdistrict": "연지동",
+    "amenity": "arts_centre",
+    "building": "yes",
+    "designation": "Theater",
+    "name": "국립부산국악원",
+    "name:en": "Busan National Gugak Center",
+    "name:ja": "国立国楽院"
+  }
+},
+{
+  "type": "way",
+  "id": 239280379,
+  "center": {
+    "lat": 35.1523523,
+    "lon": 129.1513691
+  },
+  "tags": {
+    "access": "permissive",
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:subdistrict": "우동",
+    "building": "public",
+    "description": "Conference hall of the 2005 APEC summit in Busan, now used as a memorial of this summit.",
+    "disused:amenity": "conference_hall",
+    "historic": "memorial",
+    "name": "누리마루 APEC 하우스",
+    "name:en": "Nurimaru APEC House",
+    "name:ja": "ヌリマルAPECハウス",
+    "name:ko": "누리마루 APEC 하우스"
+  }
+},
+{
+  "type": "way",
+  "id": 243644910,
+  "center": {
+    "lat": 35.0785635,
+    "lon": 129.0803222
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "영도구",
+    "addr:housenumber": "45",
+    "addr:postcode": "49111",
+    "addr:street": "해양로301번길",
+    "addr:subdistrict": "동삼동",
+    "building": "yes",
+    "name": "국립해양박물관",
+    "name:en": "Korea National Maritime Museum",
+    "name:ja": "国立海洋博物館",
+    "name:ko": "국립해양박물관",
+    "opening_hours": "Tu-Fr 09:00-18:00; Sa 09:00-21:00; Su 09:00-19:00; Mo Closed",
+    "source": "image,2013-09;Bing",
+    "tourism": "museum",
+    "website": "https://www.knmm.or.kr/",
+    "wikidata": "Q1195337",
+    "wikipedia": "ko:국립해양박물관"
+  }
+},
+{
+  "type": "way",
+  "id": 282198340,
+  "center": {
+    "lat": 35.1708337,
+    "lon": 129.0495398
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:housenumber": "165",
+    "addr:postcode": "47109",
+    "addr:street": "새싹로",
+    "addr:subdistrict": "연지동",
+    "building": "yes",
+    "name": "LG사이언스홀",
+    "name:en": "LG Science Hall",
+    "name:ja": "LGサイエンスホール",
+    "name:ko": "LG사이언스홀",
+    "old_name": "LG청소년과학관 (LG Youth Science Museum)",
+    "operator": "LG",
+    "source": "도로명수소",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 333192915,
+  "center": {
+    "lat": 35.1324092,
+    "lon": 129.1037526
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:subdistrict": "대연동",
+    "alt_name": "도서관",
+    "alt_name:en": "Library",
+    "amenity": "library",
+    "building": "university",
+    "building:levels": "4",
+    "building:levels:underground": "1",
+    "building:material": "marble",
+    "name": "학술정보관",
+    "name:en": "Academic Information Hall",
+    "name:ko": "학술정보관 (E14)",
+    "name:ko-Latn": "Bugyeongdaehakgyo Doseogwan",
+    "ref": "E14"
+  }
+},
+{
+  "type": "way",
+  "id": 375867094,
+  "center": {
+    "lat": 35.2454029,
+    "lon": 129.0636905
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "동문",
+    "name:en": "East Gate"
+  }
+},
+{
+  "type": "way",
+  "id": 375867105,
+  "center": {
+    "lat": 35.2300702,
+    "lon": 129.0568247
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "남문",
+    "name:en": "NAMMOON"
+  }
+},
+{
+  "type": "way",
+  "id": 397426200,
+  "center": {
+    "lat": 35.2322977,
+    "lon": 129.0093845
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "북구",
+    "addr:housenumber": "59",
+    "addr:postcode": "46527",
+    "addr:street": "화명대로12번길",
+    "addr:subdistrict": "화명동",
+    "amenity": "library",
+    "building": "yes",
+    "capacity": "311",
+    "name": "부산광역시 화명도서관",
+    "opening_hours": "Tu-Sa 09:00-18:00; Mo, PH off",
+    "operator": "부산광역시 북구청",
+    "phone": "+82 51 309 6481",
+    "ref:isil": "KR-126025",
+    "website": "https://www.bsbukgu.go.kr/hmlib"
+  }
+},
+{
+  "type": "way",
+  "id": 397436800,
+  "center": {
+    "lat": 35.1939990,
+    "lon": 128.9960085
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "북구",
+    "addr:housenumber": "43",
+    "addr:postcode": "46637",
+    "addr:street": "백양대로1016번다길",
+    "addr:subdistrict": "구포동",
+    "amenity": "library",
+    "building": "yes",
+    "name": "구포도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 415939980,
+  "center": {
+    "lat": 35.1100943,
+    "lon": 128.9450203
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "사하구",
+    "addr:subdistrict": "하단동",
+    "amenity": "theatre",
+    "building": "yes",
+    "name": "을숙도 문화회관"
+  }
+},
+{
+  "type": "way",
+  "id": 420019339,
+  "center": {
+    "lat": 35.1386936,
+    "lon": 129.0994917
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:subdistrict": "대연동",
+    "amenity": "theatre",
+    "building": "yes",
+    "name": "예노소극장 · 소강당"
+  }
+},
+{
+  "type": "way",
+  "id": 420470814,
+  "center": {
+    "lat": 35.1375868,
+    "lon": 129.0983753
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:subdistrict": "대연동",
+    "amenity": "theatre",
+    "building": "yes",
+    "name": "콘서트홀"
+  }
+},
+{
+  "type": "way",
+  "id": 421028873,
+  "center": {
+    "lat": 35.1389118,
+    "lon": 129.1006426
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:subdistrict": "대연동",
+    "amenity": "library",
+    "building": "yes",
+    "name": "중앙도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 458097449,
+  "center": {
+    "lat": 35.0712281,
+    "lon": 129.0797017
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "영도구",
+    "building": "yes",
+    "name": "동삼동패총전시관",
+    "name:ko": "동삼동패총전시관",
+    "name:ko-Latn": "Dongsamdong paechong jeonsigwan",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 458811965,
+  "center": {
+    "lat": 35.1667800,
+    "lon": 129.1369715
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:subdistrict": "우동",
+    "building": "yes",
+    "name": "부산시립미술관",
+    "name:en": "Busan City Art Museum",
+    "name:ja": "釜山市立美術館",
+    "name:ko": "부산시립미술관",
+    "name:ko-Latn": "Busansirimmisulgwan",
+    "tourism": "gallery",
+    "wikidata": "Q16096732"
+  }
+},
+{
+  "type": "way",
+  "id": 461099378,
+  "center": {
+    "lat": 35.2631946,
+    "lon": 129.0167027
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "북구",
+    "addr:housenumber": "34",
+    "addr:postcode": "46506",
+    "addr:street": "효열로203번길",
+    "addr:subdistrict": "금곡동",
+    "amenity": "library",
+    "building": "yes",
+    "capacity": "97",
+    "internet_access": "wlan",
+    "name": "금곡도서관",
+    "opening_hours": "Tu-Sa 09:00-18:00; Mo, PH off",
+    "operator": "부산광역시 북구청",
+    "phone": "+82 51 309 6181",
+    "ref:isil": "KR-126152",
+    "source": "공공데이터포털",
+    "source:date": "2021-02-16",
+    "website": "https://www.bsbukgu.go.kr/bglib/"
+  }
+},
+{
+  "type": "way",
+  "id": 468585527,
+  "center": {
+    "lat": 35.2071751,
+    "lon": 129.0378419
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "북구",
+    "addr:housenumber": "26",
+    "addr:postcode": "46612",
+    "addr:street": "은행나무로",
+    "addr:subdistrict": "만덕동",
+    "amenity": "library",
+    "building": "yes",
+    "building:levels": "3",
+    "capacity": "96",
+    "name": "만덕도서관",
+    "name:en": "Mandeok Library",
+    "name:ko": "만덕도서관",
+    "old_name:-2021": "북구디지털도서관",
+    "opening_hours": "Tu-Sa 09:00-18:00; Mo, PH off",
+    "operator": "부산광역시 북구청",
+    "phone": "+82 51 309 2091",
+    "ref:isil": "KR-121023",
+    "source": "공공데이터포털",
+    "source:date": "2021-02-16",
+    "website": "https://www.bsbukgu.go.kr/mdlib"
+  }
+},
+{
+  "type": "way",
+  "id": 468793917,
+  "center": {
+    "lat": 35.2301288,
+    "lon": 129.0880729
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "amenity": "cinema",
+    "building": "yes",
+    "name": "메가박스 부산대점"
+  }
+},
+{
+  "type": "way",
+  "id": 468797721,
+  "center": {
+    "lat": 35.2283269,
+    "lon": 129.0897900
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "amenity": "cinema",
+    "building": "yes",
+    "name": "롯데시네마 오투부산대점"
+  }
+},
+{
+  "type": "way",
+  "id": 468920841,
+  "center": {
+    "lat": 35.1246234,
+    "lon": 129.0920738
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:housenumber": "100",
+    "addr:street": "홍곡로320번길",
+    "addr:subdistrict": "대연동",
+    "building": "yes",
+    "museum": "history",
+    "name": "일제강제동원역사관",
+    "name:en": "National Memorial Museum of Forced Mobilization under Japanese Occupation",
+    "name:ja": "国立日帝強制動員歴史館",
+    "opening_hours": "10:00-18:00",
+    "operator": "일제강제동원피해자지원재단",
+    "tourism": "museum",
+    "website": "https://www.fomo.or.kr/museum/eng/Main.do",
+    "wikidata": "Q55687046",
+    "wikipedia": "en:National Memorial Museum of Forced Mobilization under Japanese Occupation"
+  }
+},
+{
+  "type": "way",
+  "id": 468929624,
+  "center": {
+    "lat": 35.2134192,
+    "lon": 128.9819508
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "강서구",
+    "addr:subdistrict": "대저1동",
+    "amenity": "arts_centre",
+    "building": "yes",
+    "level": "1",
+    "name": "비료창고 전시관"
+  }
+},
+{
+  "type": "way",
+  "id": 468933011,
+  "center": {
+    "lat": 35.1991300,
+    "lon": 129.0019178
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "북구",
+    "addr:housenumber": "737-1",
+    "addr:postcode": "46634",
+    "addr:street": "낙동북로",
+    "addr:subdistrict": "구포동",
+    "amenity": "arts_centre",
+    "name": "부산광역시학생예술문화회관"
+  }
+},
+{
+  "type": "way",
+  "id": 468977707,
+  "center": {
+    "lat": 35.1812005,
+    "lon": 129.0739713
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "등대탑"
+  }
+},
+{
+  "type": "way",
+  "id": 468977721,
+  "center": {
+    "lat": 35.1795534,
+    "lon": 129.0760048
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "돗"
+  }
+},
+{
+  "type": "way",
+  "id": 469043768,
+  "center": {
+    "lat": 35.1841134,
+    "lon": 129.0995088
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "연제구",
+    "addr:subdistrict": "연산동",
+    "amenity": "library",
+    "building": "yes",
+    "name": "도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 470888377,
+  "center": {
+    "lat": 35.0616577,
+    "lon": 128.9793090
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "사하구",
+    "addr:housenumber": "22",
+    "addr:postcode": "49519",
+    "addr:street": "다대로429번길",
+    "addr:subdistrict": "다대동",
+    "amenity": "library",
+    "building": "yes",
+    "name": "낫개도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 474308749,
+  "center": {
+    "lat": 35.2044274,
+    "lon": 129.2127964
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "기장군",
+    "addr:housenumber": "59",
+    "addr:postcode": "40681",
+    "addr:street": "동부산관광6로",
+    "addr:town": "기장읍",
+    "building": "yes",
+    "building:levels": "4",
+    "fee": "no",
+    "layer": "2",
+    "name": "국립부산과학관",
+    "name:ja": "国立釜山科学館",
+    "tourism": "museum",
+    "wikidata": "Q21400278",
+    "wikipedia": "ko:국립부산과학관"
+  }
+},
+{
+  "type": "way",
+  "id": 474948344,
+  "center": {
+    "lat": 35.1862806,
+    "lon": 129.0457809
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:subdistrict": "초읍동",
+    "building": "yes",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 474950835,
+  "center": {
+    "lat": 35.2119852,
+    "lon": 129.0905180
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "동래구",
+    "amenity": "arts_centre",
+    "building": "yes",
+    "check_date": "2023-06-11",
+    "name": "동래문화회관 (Dongnae Cultural Center)"
+  }
+},
+{
+  "type": "way",
+  "id": 474950836,
+  "center": {
+    "lat": 35.2120481,
+    "lon": 129.0901846
+  },
+  "tags": {
+    "amenity": "arts_centre",
+    "check_date": "2023-06-11",
+    "leisure": "park",
+    "name": "동래문화회관",
+    "name:en": "Dongnae Cultural Center",
+    "name:ko": "동래문화회관"
+  }
+},
+{
+  "type": "way",
+  "id": 474954508,
+  "center": {
+    "lat": 35.1239208,
+    "lon": 129.0184974
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "서구",
+    "amenity": "theatre",
+    "building": "yes",
+    "name": "구덕민속예술관"
+  }
+},
+{
+  "type": "way",
+  "id": 474955019,
+  "center": {
+    "lat": 35.1216826,
+    "lon": 129.0168944
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "서구",
+    "amenity": "library",
+    "building": "yes",
+    "name": "부산시립 구덕도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 475087016,
+  "center": {
+    "lat": 35.1655902,
+    "lon": 129.0260040
+  },
+  "tags": {
+    "amenity": "theatre",
+    "check_date": "2024-08-21",
+    "name": "아크로폴리스",
+    "name:en": "Acropolis",
+    "theatre:type": "amphi"
+  }
+},
+{
+  "type": "way",
+  "id": 475756218,
+  "center": {
+    "lat": 35.2086373,
+    "lon": 129.0912141
+  },
+  "tags": {
+    "museum": "history",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 475825256,
+  "center": {
+    "lat": 35.2087537,
+    "lon": 129.0911734
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "동래구",
+    "building": "yes",
+    "name": "복천박물관",
+    "name:en": "Bokcheon Museum",
+    "name:ja": "福泉 博物館",
+    "name:ko": "복천박물관",
+    "name:ko-Latn": "Bokcheonbangmulgwan",
+    "tourism": "museum",
+    "website": "http://bcmuseum.busan.go.kr/",
+    "wikidata": "Q16799646"
+  }
+},
+{
+  "type": "way",
+  "id": 475825257,
+  "center": {
+    "lat": 35.2118917,
+    "lon": 129.0898613
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "동래구",
+    "amenity": "arts_centre",
+    "building": "yes",
+    "check_date": "2023-06-11",
+    "name": "동래문화회관 (Dongnae Cultural Center) 소극장"
+  }
+},
+{
+  "type": "way",
+  "id": 475826971,
+  "center": {
+    "lat": 35.2099132,
+    "lon": 129.0924455
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "동래구",
+    "building": "yes",
+    "historic": "castle",
+    "name": "북장대",
+    "name:en": "Bukjandae Command Post"
+  }
+},
+{
+  "type": "way",
+  "id": 475829815,
+  "center": {
+    "lat": 35.2218437,
+    "lon": 129.0758158
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "동래구",
+    "addr:subdistrict": "온천동",
+    "building": "yes",
+    "name": "부산해양자연사박물관",
+    "name:en": "Busansihaeyangsaengmul Exhibition Hall",
+    "name:ko": "부산해양자연사박물관",
+    "name:ko-Latn": "Busansihaeyangsaengmuljeonsigwan",
+    "tourism": "museum",
+    "wikidata": "Q5001268"
+  }
+},
+{
+  "type": "way",
+  "id": 476626873,
+  "center": {
+    "lat": 35.1282924,
+    "lon": 129.0976246
+  },
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "유엔군전몰장병 추모명비",
+    "name:en": "Wall Of Remembrance",
+    "name:ko": "유엔군전몰장병 추모명비",
+    "start_date": "2006-10-24"
+  }
+},
+{
+  "type": "way",
+  "id": 476626908,
+  "center": {
+    "lat": 35.1273197,
+    "lon": 129.0983920
+  },
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "유엔군위령탑",
+    "name:en": "UN Forces Monument",
+    "name:ko": "유엔군위령탑"
+  }
+},
+{
+  "type": "way",
+  "id": 476626909,
+  "center": {
+    "lat": 35.1277989,
+    "lon": 129.0957199
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:subdistrict": "대연동",
+    "building": "yes",
+    "name": "제2기념관",
+    "name:en": "Memorabilia Hall Ⅱ",
+    "name:ko": "제2기념관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 476626910,
+  "center": {
+    "lat": 35.1276916,
+    "lon": 129.0959201
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:subdistrict": "대연동",
+    "building": "yes",
+    "name": "기념관",
+    "name:en": "Memorabilia Hall",
+    "name:ja": "UN平和祈念館",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 476626934,
+  "center": {
+    "lat": 35.1281109,
+    "lon": 129.0964719
+  },
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "캐나다 기념 동상",
+    "name:en": "Canadian Memorial Statue",
+    "name:ko": "캐나다 기념 동상",
+    "start_date": "2001",
+    "tower:type": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 476626936,
+  "center": {
+    "lat": 35.1283113,
+    "lon": 129.0966965
+  },
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "영연방 위령탑",
+    "name:en": "Commonwealth Memorial",
+    "name:ko": "영연방 위령탑",
+    "start_date": "1965",
+    "tower:type": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 476668909,
+  "center": {
+    "lat": 35.1566551,
+    "lon": 129.0522698
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:housenumber": "734",
+    "addr:postcode": "47281",
+    "addr:street": "가야대로",
+    "addr:subdistrict": "부전동",
+    "amenity": "library",
+    "building": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "internet_access:ssid": "Busan_Lib",
+    "name": "부산영어도서관",
+    "name:ja": "釜山英語図書館",
+    "opening_hours": "09:00~17:00(일)18:00(월,토)21:00(평일)",
+    "operator": "부산광역시립중앙도서관",
+    "phone": "+82 51 818 2800",
+    "website": "http://www.bel.go.kr"
+  }
+},
+{
+  "type": "way",
+  "id": 477117205,
+  "center": {
+    "lat": 35.3270852,
+    "lon": 129.1834179
+  },
+  "tags": {
+    "name": "정관박물관",
+    "name:ko": "정관박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 477293023,
+  "center": {
+    "lat": 35.1296159,
+    "lon": 129.0947729
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:subdistrict": "대연동",
+    "building": "yes",
+    "name": "부산관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 477293035,
+  "center": {
+    "lat": 35.1293905,
+    "lon": 129.0943420
+  },
+  "tags": {
+    "addr:housenumber": "63",
+    "addr:postcode": "48529",
+    "addr:street": "유엔평화로",
+    "name": "부산박물관",
+    "name:en": "Busan Museum",
+    "name:ja": "釜山博物館",
+    "name:ko": "부산박물관",
+    "name:zh": "釜山博物馆",
+    "official_name:ko": "부산광역시립박물관",
+    "phone": "+82-51-610-7111",
+    "short_name:ko": "부산시립박물관",
+    "tourism": "museum",
+    "website": "https://museum.busan.go.kr/busan",
+    "wikidata": "Q16689597",
+    "wikipedia": "ko:부산박물관"
+  }
+},
+{
+  "type": "way",
+  "id": 479234847,
+  "center": {
+    "lat": 35.2008421,
+    "lon": 129.1065483
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "동래구",
+    "addr:housenumber": "35",
+    "addr:street": "명안로46번길",
+    "addr:subdistrict": "명장동",
+    "amenity": "library",
+    "building": "yes",
+    "name": "명장도서관",
+    "operator": "부산시청"
+  }
+},
+{
+  "type": "way",
+  "id": 491241251,
+  "center": {
+    "lat": 35.1200904,
+    "lon": 129.0420677
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "정발장군동상"
+  }
+},
+{
+  "type": "way",
+  "id": 494102327,
+  "center": {
+    "lat": 35.1276099,
+    "lon": 129.0938479
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:postcode": "48534",
+    "addr:street": "유엔평화로76번길",
+    "addr:subdistrict": "대연동",
+    "amenity": "theatre",
+    "name": "부산문화회관",
+    "name:en": "Busan Cultural Center",
+    "website": "https://www.bscc.or.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 498993949,
+  "center": {
+    "lat": 35.1389147,
+    "lon": 129.0652314
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "동구",
+    "amenity": "arts_centre",
+    "building": "yes",
+    "building:levels": "4",
+    "name": "부산시민회관",
+    "name:en": "Busan Citizen Hall",
+    "name:ja": "釜山 市民 会館",
+    "name:ko": "부산시민회관",
+    "name:ko-Latn": "Busansiminhoegwan",
+    "website": "http://citizenhall.bisco.or.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 499206252,
+  "center": {
+    "lat": 35.1711419,
+    "lon": 129.1739809
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:subdistrict": "중동",
+    "amenity": "arts_centre",
+    "building": "yes",
+    "check_date": "2023-07-31",
+    "name": "해운대문화회관"
+  }
+},
+{
+  "type": "way",
+  "id": 504628610,
+  "center": {
+    "lat": 35.1648935,
+    "lon": 129.1552279
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:subdistrict": "우동",
+    "amenity": "library",
+    "building": "yes",
+    "name": "도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 521948673,
+  "center": {
+    "lat": 35.1559114,
+    "lon": 129.0619229
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:housenumber": "79",
+    "addr:postcode": "47292",
+    "addr:street": "동천로",
+    "addr:subdistrict": "부전동",
+    "amenity": "library",
+    "building": "yes",
+    "name": "부산광역시립 부전도서관",
+    "name:en": "Busan Bujeon Library",
+    "name:ja": "釜山広域市立 釜田図書館",
+    "opening_hours": "Mo-Su 07:00-23:00",
+    "phone": "+82 51 802 5901"
+  }
+},
+{
+  "type": "way",
+  "id": 554488408,
+  "center": {
+    "lat": 35.1093482,
+    "lon": 128.9427319
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "사하구",
+    "addr:housenumber": "1191",
+    "addr:postcode": "49300",
+    "addr:street": "낙동남로",
+    "addr:subdistrict": "하단동",
+    "building": "yes",
+    "name": "부산 현대미술관",
+    "name:en": "Museum of Contemporary Art Busan",
+    "name:ko": "부산 현대미술관",
+    "opening_hours": "Tu-Su 10:00-18:00; Mo off",
+    "tourism": "gallery"
+  }
+},
+{
+  "type": "way",
+  "id": 554844137,
+  "center": {
+    "lat": 35.1094842,
+    "lon": 128.9443529
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "사하구",
+    "addr:subdistrict": "하단동",
+    "amenity": "theatre",
+    "building": "yes",
+    "name": "소공연장"
+  }
+},
+{
+  "type": "way",
+  "id": 554844140,
+  "center": {
+    "lat": 35.1092563,
+    "lon": 128.9454925
+  },
+  "tags": {
+    "amenity": "theatre",
+    "area": "yes",
+    "name": "야외공연장",
+    "place": "square"
+  }
+},
+{
+  "type": "way",
+  "id": 554851825,
+  "center": {
+    "lat": 35.1089887,
+    "lon": 128.9476234
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "낙동강 하구둑 탑"
+  }
+},
+{
+  "type": "way",
+  "id": 569026310,
+  "center": {
+    "lat": 35.1280670,
+    "lon": 129.0936942
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:subdistrict": "대연동",
+    "amenity": "theatre",
+    "building": "yes",
+    "name": "영빈관"
+  }
+},
+{
+  "type": "way",
+  "id": 569026312,
+  "center": {
+    "lat": 35.1270321,
+    "lon": 129.0943706
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:subdistrict": "대연동",
+    "amenity": "theatre",
+    "building": "yes",
+    "name": "중극장"
+  }
+},
+{
+  "type": "way",
+  "id": 569026314,
+  "center": {
+    "lat": 35.1273047,
+    "lon": 129.0934831
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:subdistrict": "대연동",
+    "amenity": "theatre",
+    "building": "yes",
+    "name": "문화회관 대극장",
+    "name:ja": "文化会館"
+  }
+},
+{
+  "type": "way",
+  "id": 569248662,
+  "center": {
+    "lat": 35.1729720,
+    "lon": 129.1271163
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:subdistrict": "우동",
+    "amenity": "theatre",
+    "building": "yes",
+    "level": "6",
+    "name": "소향시어터",
+    "name:en": "Sohyang Theater",
+    "name:ja": "ソヒャンシアター"
+  }
+},
+{
+  "type": "way",
+  "id": 569351913,
+  "center": {
+    "lat": 35.2009430,
+    "lon": 129.0963883
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "송상현명언비"
+  }
+},
+{
+  "type": "way",
+  "id": 569351914,
+  "center": {
+    "lat": 35.2016924,
+    "lon": 129.0962064
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "정화기념비"
+  }
+},
+{
+  "type": "way",
+  "id": 569696778,
+  "center": {
+    "lat": 35.1716666,
+    "lon": 129.1271385
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:subdistrict": "우동",
+    "amenity": "theatre",
+    "building": "yes",
+    "layer": "-1",
+    "level": "9",
+    "name": "시네마운틴",
+    "name:en": "Cinemountain",
+    "name:ja": "シネマウンテン"
+  }
+},
+{
+  "type": "way",
+  "id": 569696779,
+  "center": {
+    "lat": 35.1707333,
+    "lon": 129.1277602
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:subdistrict": "우동",
+    "amenity": "cinema",
+    "building": "yes",
+    "layer": "-1",
+    "level": "4",
+    "location": "surface",
+    "name": "비프힐",
+    "name:en": "BIFF Hall",
+    "name:ja": "BIFFホール"
+  }
+},
+{
+  "type": "way",
+  "id": 569857148,
+  "center": {
+    "lat": 35.1991890,
+    "lon": 129.0969427
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "충렬탑"
+  }
+},
+{
+  "type": "way",
+  "id": 570168436,
+  "center": {
+    "lat": 35.0884396,
+    "lon": 128.9437216
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "사하구",
+    "addr:subdistrict": "하단동",
+    "amenity": "library",
+    "building": "yes",
+    "name": "낙동강 하구 에코 작은도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 594859996,
+  "center": {
+    "lat": 35.1038700,
+    "lon": 128.9685716
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "사하구",
+    "addr:subdistrict": "하단동",
+    "building": "yes",
+    "name": "원불교 부산역사기념관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 594884338,
+  "center": {
+    "lat": 35.1025251,
+    "lon": 128.9653218
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "사하구",
+    "addr:subdistrict": "하단동",
+    "amenity": "library",
+    "building": "yes",
+    "name": "하단꿈길 작은도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 595497727,
+  "center": {
+    "lat": 35.0504493,
+    "lon": 128.9645935
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "사하구",
+    "amenity": "library",
+    "building": "yes",
+    "name": "다대 도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 596017209,
+  "center": {
+    "lat": 35.1031515,
+    "lon": 128.9910881
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "사하구",
+    "amenity": "library",
+    "building": "yes",
+    "name": "부산광역시립 사하도서관",
+    "name:en": "Busan Saha Library"
+  }
+},
+{
+  "type": "way",
+  "id": 610811112,
+  "center": {
+    "lat": 35.1229563,
+    "lon": 129.1012895
+  },
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 620056522,
+  "center": {
+    "lat": 35.1320969,
+    "lon": 129.1152212
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:housenumber": "97",
+    "addr:postcode": "48523",
+    "addr:street": "분포로",
+    "addr:subdistrict": "용호동",
+    "amenity": "library",
+    "building": "yes",
+    "building:levels": "5",
+    "name": "분포도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 629570881,
+  "center": {
+    "lat": 35.2496830,
+    "lon": 129.2173019
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "기장군",
+    "addr:town": "기장읍",
+    "amenity": "library",
+    "building": "yes",
+    "name": "기장도서관",
+    "name:en": "Gijang Library"
+  }
+},
+{
+  "type": "way",
+  "id": 633873059,
+  "center": {
+    "lat": 35.0869949,
+    "lon": 128.9052854
+  },
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 633873060,
+  "center": {
+    "lat": 35.0869385,
+    "lon": 128.9052865
+  },
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 633873061,
+  "center": {
+    "lat": 35.0868774,
+    "lon": 128.9052865
+  },
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 633873062,
+  "center": {
+    "lat": 35.0869971,
+    "lon": 128.9054698
+  },
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 633873063,
+  "center": {
+    "lat": 35.0869405,
+    "lon": 128.9054693
+  },
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 633873064,
+  "center": {
+    "lat": 35.0868805,
+    "lon": 128.9054680
+  },
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 635234529,
+  "center": {
+    "lat": 35.0869209,
+    "lon": 128.9039185
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "삼각조형물"
+  }
+},
+{
+  "type": "way",
+  "id": 640843230,
+  "center": {
+    "lat": 35.0862431,
+    "lon": 128.9047026
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "강서구",
+    "addr:housenumber": "80",
+    "addr:postcode": "48763",
+    "addr:street": "명지오션시티10로",
+    "addr:subdistrict": "명지동",
+    "air_conditioning": "yes",
+    "amenity": "library",
+    "building": "yes",
+    "fax": "051-293-2316",
+    "name": "강서기적의도서관",
+    "opening_hours": "월~금 : 09:00~18:00, 토~일 : 09:00~17:00",
+    "operator": "부산광역시 강서구청",
+    "operator:type": "government",
+    "phone": "051-970-2317",
+    "start_date": "20181023",
+    "website": "https://library.bsgangseo.go.kr/gmlib/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 656241657,
+  "center": {
+    "lat": 35.1376896,
+    "lon": 129.0945727
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:housenumber": "61",
+    "addr:postcode": "48442",
+    "addr:street": "수영로267번길",
+    "addr:subdistrict": "대연동",
+    "amenity": "library",
+    "building": "yes",
+    "level": "4",
+    "name": "부산광역시 남구도서관",
+    "name:en": "Busannamgu Library",
+    "name:ko": "부산광역시 남구도서관",
+    "name:ko-Latn": "Busangwangyeoksi namgu doseogwan",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "operator": "부산광역시",
+    "website": "http://library.bsnamgu.go.kr/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 659216828,
+  "center": {
+    "lat": 35.0809362,
+    "lon": 128.9060482
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "Star Tree"
+  }
+},
+{
+  "type": "way",
+  "id": 665108277,
+  "center": {
+    "lat": 35.3252657,
+    "lon": 129.1814232
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "기장군",
+    "addr:town": "정관읍",
+    "amenity": "library",
+    "building": "yes",
+    "name": "정관도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 665108281,
+  "center": {
+    "lat": 35.3271035,
+    "lon": 129.1830029
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "기장군",
+    "addr:town": "정관읍",
+    "building": "yes",
+    "name": "정관박물관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 674297570,
+  "center": {
+    "lat": 35.1194396,
+    "lon": 128.8987929
+  },
+  "tags": {
+    "historic": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 718126616,
+  "center": {
+    "lat": 35.2020240,
+    "lon": 129.1338613
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:subdistrict": "반여동",
+    "amenity": "library",
+    "building": "yes",
+    "name": "반여도서관",
+    "operator": "부산광역시",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 739750563,
+  "center": {
+    "lat": 35.1027003,
+    "lon": 129.0311791
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "중구",
+    "building": "yes",
+    "name": "Busan Modern History Museum",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 742661086,
+  "center": {
+    "lat": 35.1441255,
+    "lon": 129.0125412
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "사상구",
+    "addr:subdistrict": "주례동",
+    "amenity": "library",
+    "building": "yes",
+    "name": "민석도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 756641671,
+  "center": {
+    "lat": 35.1527678,
+    "lon": 129.1077413
+  },
+  "tags": {
+    "amenity": "library",
+    "name": "수영구국민체육센터"
+  }
+},
+{
+  "type": "way",
+  "id": 782033994,
+  "center": {
+    "lat": 35.1741260,
+    "lon": 129.0829933
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "연제구",
+    "addr:housenumber": "612",
+    "addr:street": "황령산로",
+    "addr:subdistrict": "연산동",
+    "amenity": "library",
+    "building": "yes",
+    "check_date": "2024-08-06",
+    "name": "연제도서관",
+    "name:ko": "연제도서관",
+    "opening_hours": "Tu-Fr 09:00-22:00; Sa 09:00-18:00; Su 09:00-17:00; PH,Mo off",
+    "wheelchair": "yes",
+    "wikidata": "Q21824974"
+  }
+},
+{
+  "type": "way",
+  "id": 782034001,
+  "center": {
+    "lat": 35.1684072,
+    "lon": 129.0723502
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:subdistrict": "양정동",
+    "amenity": "library",
+    "building": "yes",
+    "name": "중앙도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 783335406,
+  "center": {
+    "lat": 35.1444202,
+    "lon": 129.1052674
+  },
+  "tags": {
+    "amenity": "library",
+    "name": "수영구 도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 784727418,
+  "center": {
+    "lat": 35.1834061,
+    "lon": 129.0501837
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:subdistrict": "초읍동",
+    "amenity": "library",
+    "building": "yes",
+    "name": "부산광역시립시민도서관",
+    "name:en": "Busan Simin Library",
+    "name:ko": "부산광역시립시민도서관",
+    "name:ko-Latn": "Busangwangyeoksirip Simindoseogwan"
+  }
+},
+{
+  "type": "way",
+  "id": 785264513,
+  "center": {
+    "lat": 35.2091987,
+    "lon": 129.0893504
+  },
+  "tags": {
+    "museum": "history",
+    "name": "동래읍성역사관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 785349809,
+  "center": {
+    "lat": 35.2727053,
+    "lon": 129.0961516
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "amenity": "library",
+    "building": "yes",
+    "name": "금정도서관",
+    "name:en": "Geumjeong Library",
+    "name:ko": "금정도서관",
+    "name:ko-Latn": "Geumjeongdoseogwan"
+  }
+},
+{
+  "type": "way",
+  "id": 785901236,
+  "center": {
+    "lat": 35.1715942,
+    "lon": 129.1136358
+  },
+  "tags": {
+    "historic": "memorial",
+    "name": "25의용단"
+  }
+},
+{
+  "type": "way",
+  "id": 786097800,
+  "center": {
+    "lat": 35.2754733,
+    "lon": 129.0575187
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "북문",
+    "name:en": "North gate"
+  }
+},
+{
+  "type": "way",
+  "id": 799585658,
+  "center": {
+    "lat": 35.2463944,
+    "lon": 129.0945529
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "amenity": "arts_centre",
+    "building": "yes",
+    "name": "대공연장"
+  }
+},
+{
+  "type": "way",
+  "id": 799585659,
+  "center": {
+    "lat": 35.2460560,
+    "lon": 129.0938941
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "amenity": "arts_centre",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 799585660,
+  "center": {
+    "lat": 35.2459221,
+    "lon": 129.0944520
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "amenity": "arts_centre",
+    "building": "yes",
+    "name": "금정문화회관"
+  }
+},
+{
+  "type": "way",
+  "id": 804136221,
+  "center": {
+    "lat": 35.1050474,
+    "lon": 128.9964107
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "사하구",
+    "amenity": "library",
+    "building": "university",
+    "name": "동주대학도서관",
+    "name:en": "Dongju University Library",
+    "name:ko": "동주대학도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 947992552,
+  "center": {
+    "lat": 35.1780663,
+    "lon": 129.1688865
+  },
+  "tags": {
+    "amenity": "library",
+    "name": "해운대도서관",
+    "name:ja": "海雲台図書館",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 948382774,
+  "center": {
+    "lat": 35.2453295,
+    "lon": 129.0938305
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "amenity": "theatre",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 953233190,
+  "center": {
+    "lat": 35.1969702,
+    "lon": 129.1077242
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "동래구",
+    "amenity": "library",
+    "building": "yes",
+    "name": "안락누리도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 1009412192,
+  "center": {
+    "lat": 35.1780773,
+    "lon": 129.1136283
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "수영구",
+    "addr:subdistrict": "망미동",
+    "amenity": "theatre",
+    "building": "yes",
+    "theatre:type": "amphi"
+  }
+},
+{
+  "type": "way",
+  "id": 1049518249,
+  "center": {
+    "lat": 35.1703567,
+    "lon": 129.1141545
+  },
+  "tags": {
+    "historic": "memorial",
+    "name": "안용복장군 사당",
+    "name:en": "Suyeong Historical Park Shrine for General An Yong-bok",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 1049538858,
+  "center": {
+    "lat": 35.2097113,
+    "lon": 129.0900324
+  },
+  "tags": {
+    "historic": "city_gate",
+    "name": "복문",
+    "name:en": "North Gate"
+  }
+},
+{
+  "type": "way",
+  "id": 1049540959,
+  "center": {
+    "lat": 35.2071631,
+    "lon": 129.0952066
+  },
+  "tags": {
+    "historic": "city_gate",
+    "name": "인생문",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 1051469092,
+  "center": {
+    "lat": 35.1632012,
+    "lon": 129.1411328
+  },
+  "tags": {
+    "addr:housenumber": "16",
+    "addr:street": "해운대로452번길",
+    "name": "그은사진미술관",
+    "name:en": "GoEun Museum of Photography",
+    "opening_hours": "Tu-Su 10:00-19:00",
+    "source": "survey",
+    "tourism": "museum",
+    "website": "https://goeunmuseum.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 1052169463,
+  "center": {
+    "lat": 35.1246522,
+    "lon": 129.0933066
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:postcode": "48532",
+    "addr:street": "홍곡로320번길",
+    "addr:subdistrict": "대연동",
+    "museum": "history",
+    "name": "유엔평화기념관",
+    "name:en": "United Nations Peace Memorial Hall",
+    "opening_hours": "Tu-Su 10:00-18:00",
+    "toilets": "yes",
+    "tourism": "museum",
+    "website": "http://www.unpm.or.kr",
+    "website:en": "https://www.unpm.or.kr/newhome_eng/",
+    "wikidata": "Q56290187",
+    "wikipedia": "en:United Nations Peace Memorial Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 1075537492,
+  "center": {
+    "lat": 35.2496328,
+    "lon": 129.2173841
+  },
+  "tags": {
+    "amenity": "library",
+    "name": "기장도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 1192047477,
+  "center": {
+    "lat": 35.0944674,
+    "lon": 128.9034638
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "강서구",
+    "addr:subdistrict": "명지동",
+    "amenity": "cinema",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1192054104,
+  "center": {
+    "lat": 35.1036060,
+    "lon": 128.9043947
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "강서구",
+    "addr:housenumber": "161",
+    "addr:postcode": "46726",
+    "addr:street": "명지국제1로",
+    "addr:subdistrict": "명지동",
+    "amenity": "library",
+    "building": "yes",
+    "name": "국회부산도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 1223155574,
+  "center": {
+    "lat": 35.1357843,
+    "lon": 129.0620485
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "동구",
+    "building": "yes",
+    "museum": "history",
+    "name": "조선통신사역사관",
+    "name:en": "Joseon Tongsinsa History Museum",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1225560222,
+  "center": {
+    "lat": 35.2514859,
+    "lon": 129.0454232
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "-1",
+    "name": "금정산서문",
+    "name:en": "West Gate of Geumjeongsanseong"
+  }
+},
+{
+  "type": "way",
+  "id": 1229940546,
+  "center": {
+    "lat": 35.1307581,
+    "lon": 129.1026289
+  },
+  "tags": {
+    "amenity": "theatre",
+    "name": "부산예술회관",
+    "name:en": "Busan Art Center",
+    "name:ko": "부산예술회관",
+    "theatre:type": "concert_hall"
+  }
+},
+{
+  "type": "way",
+  "id": 1235839784,
+  "center": {
+    "lat": 35.1283934,
+    "lon": 129.0958776
+  },
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "튀르키예 기념비 Ⅲ",
+    "name:en": "Turkish Memorial Ⅲ",
+    "name:ko": "튀르키예 기념비 Ⅲ",
+    "start_date": "2014",
+    "tower:type": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 1235839785,
+  "center": {
+    "lat": 35.1278975,
+    "lon": 129.0962478
+  },
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "호주 기념비",
+    "name:en": "Australian Memorial",
+    "name:ko": "호주 기념비",
+    "start_date": "2010",
+    "tower:type": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 1235839786,
+  "center": {
+    "lat": 35.1279837,
+    "lon": 129.0963974
+  },
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "미국 기념비",
+    "name:en": "U.S.A Memorial",
+    "name:ko": "미국 기념비",
+    "start_date": "2013",
+    "tower:type": "monument"
+  }
+},
+{
+  "type": "way",
+  "id": 1235956188,
+  "center": {
+    "lat": 35.1501357,
+    "lon": 129.1148680
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "수영구",
+    "addr:subdistrict": "광안동",
+    "amenity": "arts_centre",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1239485538,
+  "center": {
+    "lat": 35.1262357,
+    "lon": 129.1004868
+  },
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "6.25참전UN군활동기념조형물",
+    "source": "http://m.localsegye.co.kr/news/view/1065596607785184",
+    "start_date": "2014-12-26"
+  }
+},
+{
+  "type": "way",
+  "id": 1249470710,
+  "center": {
+    "lat": 35.2390060,
+    "lon": 129.0941035
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "amenity": "library",
+    "building": "yes",
+    "name": "금샘도서관",
+    "name:ko": "금샘도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 1281764127,
+  "center": {
+    "lat": 35.1718469,
+    "lon": 129.1622038
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:subdistrict": "우동",
+    "amenity": "library",
+    "building": "yes",
+    "operator": "해운대고등학교"
+  }
+},
+{
+  "type": "way",
+  "id": 1292553991,
+  "center": {
+    "lat": 35.1553350,
+    "lon": 129.1000236
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "수영구",
+    "addr:subdistrict": "광안동",
+    "amenity": "planetarium",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480789,
+  "center": {
+    "lat": 35.1157480,
+    "lon": 129.0281417
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "동구",
+    "building": "yes",
+    "historic": "memorial",
+    "name": "민주공원 충혼탑",
+    "name:en": "Memorial To Fallen Heroes",
+    "name:ja": "民主公園 忠魂塔",
+    "name:ko": "민주공원 충혼탑"
+  }
+},
+{
+  "type": "way",
+  "id": 1344761652,
+  "center": {
+    "lat": 35.2171572,
+    "lon": 129.0401766
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "북구",
+    "addr:housenumber": "215",
+    "addr:street": "상학산복길",
+    "addr:subdistrict": "만덕동",
+    "alt_name": "상학도서관",
+    "amenity": "library",
+    "building": "yes",
+    "capacity": "36",
+    "name": "상학작은도서관",
+    "opening_hours": "Tu-Sa 09:00-18:00; Mo, PH off",
+    "operator": "부산광역시 북구청",
+    "phone": "+82 51 309 6177",
+    "ref:isil": "KR-726246",
+    "source": "공공데이터포털",
+    "source:date": "2021-02-16",
+    "website": "https://www.bsbukgu.go.kr/shlib"
+  }
+},
+{
+  "type": "way",
+  "id": 1376404762,
+  "center": {
+    "lat": 35.2616354,
+    "lon": 129.2306492
+  },
+  "tags": {
+    "amenity": "library",
+    "building": "yes",
+    "name": "일광도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 1377201015,
+  "center": {
+    "lat": 35.0670372,
+    "lon": 129.0660222
+  },
+  "tags": {
+    "building": "yes",
+    "museum": "local",
+    "name": "영도해녀문화전시관",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1390607861,
+  "center": {
+    "lat": 35.1672561,
+    "lon": 129.0557551
+  },
+  "tags": {
+    "amenity": "library",
+    "building": "yes",
+    "name": "뽀로로도서관"
+  }
+},
+{
+  "type": "way",
+  "id": 1414079552,
+  "center": {
+    "lat": 35.2784174,
+    "lon": 129.0743865
+  },
+  "tags": {
+    "building": "yes",
+    "name": "성보박물관",
+    "name:en": "Seongbo Museum",
+    "name:ko": "성보박물관",
+    "tourism": "museum",
+    "website": "https://www.beomeomuseum.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 1449393934,
+  "center": {
+    "lat": 35.1034401,
+    "lon": 129.0197541
+  },
+  "tags": {
+    "building": "yes",
+    "name": "부산전차",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 1453511999,
+  "center": {
+    "lat": 35.2652323,
+    "lon": 129.2286904
+  },
+  "tags": {
+    "amenity": "library",
+    "building": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 7105313,
+  "center": {
+    "lat": 35.1295475,
+    "lon": 129.0940874
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "name": "동래관",
+    "tourism": "museum",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 13906099,
+  "center": {
+    "lat": 35.1443473,
+    "lon": 129.1052231
+  },
+  "tags": {
+    "amenity": "library",
+    "building": "yes",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 17011433,
+  "center": {
+    "lat": 35.1324092,
+    "lon": 129.1037526
+  },
+  "tags": {
+    "amenity": "library",
+    "name": "학술정보관",
+    "name:en": "Academic Information Hall",
+    "name:ko": "학술정보관 (E14)",
+    "type": "building"
+  }
+}
+
+  ]
+}

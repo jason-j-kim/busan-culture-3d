@@ -1,0 +1,6566 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-16T11:49:00Z",
+    "timestamp_areas_base": "2026-07-16T09:48:58Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 368882352,
+  "lat": 35.1465973,
+  "lon": 129.1133335,
+  "tags": {
+    "amenity": "cafe",
+    "name": "유람선",
+    "name:en": "Cruise Ship",
+    "name:ko": "유람선",
+    "name:ko-Latn": "Yuramseon"
+  }
+},
+{
+  "type": "node",
+  "id": 368957529,
+  "lat": 35.2973420,
+  "lon": 129.2598840,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "카페 바람종",
+    "name:en": "Cafe BaramJong",
+    "name:ko": "카페 바람종"
+  }
+},
+{
+  "type": "node",
+  "id": 941041857,
+  "lat": 35.1050224,
+  "lon": 129.0203891,
+  "tags": {
+    "amenity": "cafe",
+    "name": "paris"
+  }
+},
+{
+  "type": "node",
+  "id": 1114336657,
+  "lat": 35.0985538,
+  "lon": 129.0346374,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Caffè Pascucci",
+    "brand:wikidata": "Q5017191",
+    "cuisine": "coffee_shop",
+    "name": "Caffè Pascucci",
+    "source": "position estimated while staring out of the window of Caffé Pascucci.",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2516172249,
+  "lat": 35.1542925,
+  "lon": 129.0579859,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "엔제리너스",
+    "brand:en": "Angel-in-us Coffee",
+    "brand:ko": "엔제리너스",
+    "brand:wikidata": "Q12606781",
+    "cuisine": "coffee_shop",
+    "name": "엔제리너스",
+    "name:en": "Angel-in-us Coffee",
+    "name:ko": "엔제리너스",
+    "source": "image,2013-09;Bing",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2516760531,
+  "lat": 35.1514941,
+  "lon": 129.0581031,
+  "tags": {
+    "amenity": "cafe",
+    "name": "BEANSBINS CAFFE",
+    "source": "image,2013-09;Bing"
+  }
+},
+{
+  "type": "node",
+  "id": 3779539504,
+  "lat": 35.1380805,
+  "lon": 129.1132268,
+  "tags": {
+    "amenity": "cafe",
+    "name": "엔제리너스커피 남천비치점 (Angel-in-us-Coffee)",
+    "name:en": "Angel-in-us-Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 3785217646,
+  "lat": 35.1568586,
+  "lon": 129.0580024,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:en": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "en:Starbucks",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "official_name": "Starbucks Coffee",
+    "payment:american_express": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3785217647,
+  "lat": 35.1544315,
+  "lon": 129.0573674,
+  "tags": {
+    "amenity": "cafe",
+    "name": "TomnToms Coffee",
+    "name:en": "Tout les jours"
+  }
+},
+{
+  "type": "node",
+  "id": 3785255102,
+  "lat": 35.0633634,
+  "lon": 129.0809631,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "엔제리너스",
+    "brand:en": "Angel-in-us Coffee",
+    "brand:ko": "엔제리너스",
+    "brand:wikidata": "Q12606781",
+    "cuisine": "coffee_shop",
+    "name": "엔제리너스",
+    "name:en": "Angel-in-us Coffee",
+    "name:ko": "엔제리너스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3785255106,
+  "lat": 35.1607512,
+  "lon": 129.1612262,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Cafe Creamà"
+  }
+},
+{
+  "type": "node",
+  "id": 3785255107,
+  "lat": 35.1619375,
+  "lon": 129.1604139,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Caffé Pascucci"
+  }
+},
+{
+  "type": "node",
+  "id": 3785255110,
+  "lat": 35.1614953,
+  "lon": 129.1644635,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Homestead Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 3785255115,
+  "lat": 35.0630370,
+  "lon": 129.0813273,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Tom N Toms",
+    "brand:en": "Tom N Toms",
+    "brand:ko": "탐앤탐스",
+    "brand:wikidata": "Q18142418",
+    "cuisine": "coffee_shop;pretzel;smoothie;tea;bread",
+    "name": "Tom N Toms",
+    "name:en": "Tom N Toms",
+    "name:ko": "탐앤탐스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3785295535,
+  "lat": 35.2740056,
+  "lon": 129.0919847,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Welkin Espresso"
+  }
+},
+{
+  "type": "node",
+  "id": 3785356880,
+  "lat": 35.1064731,
+  "lon": 128.9659644,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:en": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "en:Starbucks",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "official_name": "Starbucks Coffee",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3945866375,
+  "lat": 35.1609223,
+  "lon": 129.1609291,
+  "tags": {
+    "amenity": "cafe",
+    "name": "오설록",
+    "name:en": "Osulloc",
+    "name:ko": "오설록",
+    "opening_hours": "Mo-Su 11:00-22:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4208682373,
+  "lat": 35.1597456,
+  "lon": 129.1598534,
+  "tags": {
+    "name": "Tom N Toms Coffee",
+    "shop": "coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 4208764035,
+  "lat": 35.1667738,
+  "lon": 129.1324843,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "카페베네",
+    "brand:en": "Caffe Bene",
+    "brand:wikidata": "Q5017149",
+    "cuisine": "coffee_shop",
+    "name": "카페베네",
+    "name:en": "Caffe Bene",
+    "name:ja": "カフェベネ",
+    "name:ko": "카페베네",
+    "operator": "Caffe Bene",
+    "payment:american_express": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "website": "http://www.caffebene.co.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 4215262936,
+  "lat": 35.1481036,
+  "lon": 129.0581071,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Coffee Congssine",
+    "opening_hours": "09:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4238855499,
+  "lat": 35.1639397,
+  "lon": 128.9834826,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "int_name": "Starbucks",
+    "internet_access": "wlan",
+    "name": "스타벅스 사상역점",
+    "name:de": "Starbucks",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "name:ru": "Старбакс",
+    "name:zh": "星巴克",
+    "operator": "(주)스타벅스커피 코리아",
+    "payment:american_express": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "phone": "+82 51 315 8410",
+    "smoking": "no",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 4388626289,
+  "lat": 35.1450625,
+  "lon": 129.0627600,
+  "tags": {
+    "amenity": "cafe",
+    "branch": "부산문현금융단지점",
+    "brand": "투썸플레이스",
+    "brand:en": "A Twosome Place",
+    "brand:ko": "투썸플레이스",
+    "brand:wikidata": "Q12621301",
+    "cuisine": "coffee_shop",
+    "name": "투썸플레이스",
+    "name:en": "A Twosome Place",
+    "name:ko": "투썸플레이스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4426268903,
+  "lat": 35.1596313,
+  "lon": 129.1598622,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "ko:스타벅스",
+    "cuisine": "coffee_shop",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "payment:american_express": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "takeaway": "yes",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 4438709389,
+  "lat": 35.0980389,
+  "lon": 129.0334459,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "이디야커피",
+    "brand:en": "Ediya Coffee",
+    "brand:ko": "이디야커피",
+    "brand:wikidata": "Q12611298",
+    "cuisine": "coffee_shop",
+    "name": "이디야커피",
+    "name:en": "Ediya Coffee",
+    "name:ko": "이디야커피",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4444865890,
+  "lat": 35.1535440,
+  "lon": 129.0582800,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "korean",
+    "level": "4",
+    "name": "다전",
+    "name:en": "Dajeon",
+    "name:ko": "다전"
+  }
+},
+{
+  "type": "node",
+  "id": 4467657936,
+  "lat": 35.0989092,
+  "lon": 129.0348246,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Ground27",
+    "website": "https://baunova.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4470911893,
+  "lat": 35.1010138,
+  "lon": 129.0347134,
+  "tags": {
+    "amenity": "cafe",
+    "name": "탐앤탐스",
+    "name:en": "Tom N Toms Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 4526416792,
+  "lat": 35.1721816,
+  "lon": 129.1280765,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "띵크커피부산센텀점",
+    "name:en": "Think Coffee",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 4526476190,
+  "lat": 35.1717074,
+  "lon": 129.1284077,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "en:Starbucks",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "official_name": "Starbucks Coffee",
+    "payment:american_express": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "takeaway": "yes",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 4529669889,
+  "lat": 35.0994433,
+  "lon": 129.0262615,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "이디야커피",
+    "brand:en": "Ediya Coffee",
+    "brand:ko": "이디야커피",
+    "brand:wikidata": "Q12611298",
+    "cuisine": "coffee_shop",
+    "name": "이디야커피",
+    "name:en": "Ediya Coffee",
+    "name:ko": "이디야커피",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4529815798,
+  "lat": 35.0989805,
+  "lon": 129.0285272,
+  "tags": {
+    "amenity": "cafe",
+    "name": "클라우드밤",
+    "name:en": "cafe cloud bam",
+    "name:ko": "클라우드밤"
+  }
+},
+{
+  "type": "node",
+  "id": 4529825990,
+  "lat": 35.0985872,
+  "lon": 129.0334278,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "공차",
+    "brand:en": "Gong Cha",
+    "brand:ko": "공차",
+    "brand:wikidata": "Q5581670",
+    "brand:zh": "貢茶",
+    "cuisine": "bubble_tea",
+    "name": "공차",
+    "name:en": "Gong Cha",
+    "name:ja": "貢茶",
+    "name:ko": "공차",
+    "name:zh": "貢茶",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4530197391,
+  "lat": 35.1160092,
+  "lon": 129.0413367,
+  "tags": {
+    "amenity": "cafe",
+    "name": "커피스미스",
+    "name:en": "coffee smith",
+    "name:ko": "커피스미스"
+  }
+},
+{
+  "type": "node",
+  "id": 4530218989,
+  "lat": 35.1162729,
+  "lon": 129.0405348,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "takeaway": "yes",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 4537711648,
+  "lat": 35.1600869,
+  "lon": 129.1621610,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "opening_hours": "Mo-Su,PH 07:00-22:00",
+    "payment:american_express": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 4539659287,
+  "lat": 35.1349810,
+  "lon": 129.0930447,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:en": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "takeaway": "yes",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 4539659288,
+  "lat": 35.1352280,
+  "lon": 129.0919920,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Compose Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 4539754487,
+  "lat": 35.0756830,
+  "lon": 129.0726468,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "영도구",
+    "addr:housenumber": "554",
+    "addr:postcode": "49109",
+    "addr:street": "절영로",
+    "addr:subdistrict": "동삼동",
+    "amenity": "cafe",
+    "branch": "영도동삼점",
+    "brand": "엔제리너스",
+    "brand:en": "Angel-in-us Coffee",
+    "brand:ko": "엔제리너스",
+    "brand:wikidata": "Q12606781",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "엔제리너스",
+    "name:en": "Angel-in-us Coffee",
+    "name:ko": "엔제리너스",
+    "opening_hours": "Mo-Su 09:00-24:00",
+    "outdoor_seating": "no",
+    "smoking": "no",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4541392474,
+  "lat": 35.0654464,
+  "lon": 129.0810320,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Pascucci"
+  }
+},
+{
+  "type": "node",
+  "id": 4627677433,
+  "lat": 35.2201845,
+  "lon": 128.9328010,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Cafeteria"
+  }
+},
+{
+  "type": "node",
+  "id": 4629759176,
+  "lat": 35.1957264,
+  "lon": 129.0827394,
+  "tags": {
+    "amenity": "cafe",
+    "name": "카페 원플러스원"
+  }
+},
+{
+  "type": "node",
+  "id": 4629759177,
+  "lat": 35.1940121,
+  "lon": 129.0850818,
+  "tags": {
+    "amenity": "cafe",
+    "name": "루이스 로스터리"
+  }
+},
+{
+  "type": "node",
+  "id": 4629891158,
+  "lat": 35.1938063,
+  "lon": 129.0831993,
+  "tags": {
+    "amenity": "cafe",
+    "name": "베이글 카페"
+  }
+},
+{
+  "type": "node",
+  "id": 4629891168,
+  "lat": 35.1948285,
+  "lon": 129.0803774,
+  "tags": {
+    "amenity": "cafe",
+    "name": "데일리빈 카페"
+  }
+},
+{
+  "type": "node",
+  "id": 4629891178,
+  "lat": 35.1963242,
+  "lon": 129.0809743,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "int_name": "Starbucks",
+    "name": "스타벅스 부산교대역점",
+    "name:de": "Starbucks",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "name:ru": "Старбакс",
+    "name:zh": "星巴克",
+    "operator": "(주)스타벅스커피 코리아",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 4629891303,
+  "lat": 35.1958340,
+  "lon": 129.0769791,
+  "tags": {
+    "amenity": "cafe",
+    "name": "커피긱스"
+  }
+},
+{
+  "type": "node",
+  "id": 4629989128,
+  "lat": 35.1971094,
+  "lon": 129.0835118,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "카페베네",
+    "brand:en": "Caffe Bene",
+    "brand:wikidata": "Q5017149",
+    "cuisine": "coffee_shop",
+    "name": "카페베네",
+    "name:en": "Caffe Bene",
+    "name:ja": "カフェベネ",
+    "name:ko": "카페베네",
+    "operator": "Caffe Bene",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "website": "http://www.caffebene.co.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 4631022209,
+  "lat": 35.2719718,
+  "lon": 129.0929157,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "addr:housenumber": "2102",
+    "addr:postcode": "462214",
+    "addr:street": "중앙대로",
+    "addr:subdistrict": "남산동",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "자스민커피(Jasmin)",
+    "outdoor_seating": "no",
+    "smoking": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4631200261,
+  "lat": 35.0998951,
+  "lon": 128.9929871,
+  "tags": {
+    "amenity": "cafe",
+    "name": "투썸 플레이스 괴정점"
+  }
+},
+{
+  "type": "node",
+  "id": 4631268537,
+  "lat": 35.0888881,
+  "lon": 129.0392355,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "영도구",
+    "addr:housenumber": "26-10",
+    "addr:postcode": "49055",
+    "addr:street": "남항로",
+    "amenity": "cafe",
+    "name": "커피미미",
+    "name:en": "coffeemimi",
+    "name:ko": "커피미미"
+  }
+},
+{
+  "type": "node",
+  "id": 4631580949,
+  "lat": 35.2328097,
+  "lon": 129.0872080,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "addr:housenumber": "94",
+    "addr:street": "금정로",
+    "addr:subdistrict": "장전동",
+    "amenity": "cafe",
+    "cuisine": "Coffee_&_Bread",
+    "name": "제이스퀘어",
+    "opening_hours": "12:00-22:30",
+    "smoking": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4632756316,
+  "lat": 35.2321109,
+  "lon": 129.0845161,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "int_name": "Starbucks",
+    "internet_access": "wlan",
+    "name": "스타벅스 부산대정문점",
+    "name:de": "Starbucks",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "name:ru": "Старбакс",
+    "name:zh": "星巴克",
+    "opening_hours": "07:00-23:00",
+    "operator": "(주)스타벅스커피 코리아",
+    "payment:american_express": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 4633756748,
+  "lat": 35.2709935,
+  "lon": 129.0924667,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "bakery",
+    "name": "파리바케트카페"
+  }
+},
+{
+  "type": "node",
+  "id": 4633837619,
+  "lat": 35.1978134,
+  "lon": 129.0005407,
+  "tags": {
+    "amenity": "cafe",
+    "name": "파스쿠치"
+  }
+},
+{
+  "type": "node",
+  "id": 4633838126,
+  "lat": 35.2146959,
+  "lon": 128.9765990,
+  "tags": {
+    "amenity": "cafe",
+    "name": "헤리스커피"
+  }
+},
+{
+  "type": "node",
+  "id": 4634307287,
+  "lat": 35.1368122,
+  "lon": 128.9777630,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "사상구",
+    "addr:housenumber": "84",
+    "addr:postcode": "84",
+    "addr:street": "대동로",
+    "addr:subdistrict": "학장동",
+    "amenity": "cafe",
+    "cuisine": "asian",
+    "internet_access": "yes",
+    "name": "무학 아파트",
+    "opening_hours": "24/7",
+    "outdoor_seating": "no",
+    "smoking": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4634326716,
+  "lat": 35.1375689,
+  "lon": 128.9771054,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "사상구",
+    "addr:housenumber": "84",
+    "addr:postcode": "84",
+    "addr:street": "대동로",
+    "addr:subdistrict": "학장동",
+    "amenity": "cafe",
+    "brand": "카페베네",
+    "brand:en": "Caffe Bene",
+    "brand:wikidata": "Q5017149",
+    "check_date": "2023-06-10",
+    "cuisine": "coffee_shop",
+    "internet_access": "yes",
+    "internet_access:fee": "yes",
+    "internet_access:ssid": "2215",
+    "name": "카페베네",
+    "name:en": "Caffe Bene",
+    "name:ja": "カフェベネ",
+    "name:ko": "카페베네",
+    "opening_hours": "24/7",
+    "operator": "Caffe Bene",
+    "outdoor_seating": "yes",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "website": "http://www.caffebene.co.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 4636753952,
+  "lat": 35.2103425,
+  "lon": 129.0836946,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "bread",
+    "name": "씨트론"
+  }
+},
+{
+  "type": "node",
+  "id": 4636762292,
+  "lat": 35.1897113,
+  "lon": 129.1265327,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:housenumber": "2",
+    "addr:postcode": "48054",
+    "addr:street": "재반로125번길",
+    "addr:subdistrict": "재송동",
+    "amenity": "cafe",
+    "brand": "뚜레쥬르",
+    "brand:en": "Tous les Jours",
+    "brand:ko": "뚜레쥬르",
+    "cuisine": "빵",
+    "name": "뚜레쥬르",
+    "name:en": "Tous les Jours",
+    "name:fr": "Tous Les Jours",
+    "name:ja": "トゥレジュール",
+    "name:ko": "뚜레쥬르",
+    "opening_hours": "Mo-Su 07:30-22:30",
+    "payment:american_express": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "phone": "+820517844545",
+    "shop": "bakery",
+    "smoking": "no",
+    "website": "https://www.tlj.co.kr:7008/index.asp"
+  }
+},
+{
+  "type": "node",
+  "id": 4636807156,
+  "lat": 35.1885858,
+  "lon": 129.1268233,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "엔제리너스"
+  }
+},
+{
+  "type": "node",
+  "id": 4636807166,
+  "lat": 35.1891873,
+  "lon": 129.1267679,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "ice_cream",
+    "name": "베스킨라빈스"
+  }
+},
+{
+  "type": "node",
+  "id": 4651797907,
+  "lat": 35.2097035,
+  "lon": 129.0761821,
+  "tags": {
+    "amenity": "cafe",
+    "name": "카페 티아모",
+    "name:en": "Cafe Tiamo"
+  }
+},
+{
+  "type": "node",
+  "id": 4653810345,
+  "lat": 35.1568982,
+  "lon": 129.1433168,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "int_name": "Starbucks",
+    "name": "스타벅스 신세계마린시티점",
+    "name:de": "Starbucks",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "name:ru": "Старбакс",
+    "name:zh": "星巴克",
+    "operator": "(주)스타벅스커피 코리아",
+    "payment:american_express": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 4653810346,
+  "lat": 35.1550385,
+  "lon": 129.1422653,
+  "tags": {
+    "amenity": "cafe",
+    "name": "하겐다즈 마린시티점"
+  }
+},
+{
+  "type": "node",
+  "id": 4655133846,
+  "lat": 35.2285727,
+  "lon": 129.0861782,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "yes",
+    "internet_access:fee": "yes",
+    "name": "Nohs Coffee",
+    "opening_hours": "평일 08:00 AM - 11:00 PM / 주말 12:00 PM - 10 : 00 PM",
+    "outdoor_seating": "yes",
+    "smoking": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4655811195,
+  "lat": 35.1484678,
+  "lon": 129.0621653,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "internet_access:fee": "yes",
+    "name": "mega coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 4658618998,
+  "lat": 35.1669998,
+  "lon": 128.9549522,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "이디야커피",
+    "brand:en": "Ediya Coffee",
+    "brand:ko": "이디야커피",
+    "brand:wikidata": "Q12611298",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "name": "이디야커피",
+    "name:en": "Ediya Coffee",
+    "name:ko": "이디야커피",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4665186718,
+  "lat": 35.1268668,
+  "lon": 129.1096194,
+  "tags": {
+    "amenity": "cafe",
+    "name": "겐츠과자점"
+  }
+},
+{
+  "type": "node",
+  "id": 4673859846,
+  "lat": 35.2344787,
+  "lon": 129.0816566,
+  "tags": {
+    "amenity": "cafe",
+    "name": "커피빌리지"
+  }
+},
+{
+  "type": "node",
+  "id": 4673972346,
+  "lat": 35.2370152,
+  "lon": 129.0829337,
+  "tags": {
+    "amenity": "cafe",
+    "name": "카페 두"
+  }
+},
+{
+  "type": "node",
+  "id": 4673972355,
+  "lat": 35.2373939,
+  "lon": 129.0829531,
+  "tags": {
+    "amenity": "cafe",
+    "name": "노스커피 부산대북문점"
+  }
+},
+{
+  "type": "node",
+  "id": 4673992297,
+  "lat": 35.2369986,
+  "lon": 129.0831273,
+  "tags": {
+    "amenity": "cafe",
+    "name": "후르츠바스켓"
+  }
+},
+{
+  "type": "node",
+  "id": 4673992303,
+  "lat": 35.2371812,
+  "lon": 129.0829715,
+  "tags": {
+    "amenity": "cafe",
+    "name": "커피몬스터 부산대북문점"
+  }
+},
+{
+  "type": "node",
+  "id": 4673992306,
+  "lat": 35.2377656,
+  "lon": 129.0828953,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "ice_cream",
+    "name": "카메말리",
+    "opening_hours": "23:00 까지"
+  }
+},
+{
+  "type": "node",
+  "id": 4673992354,
+  "lat": 35.2368480,
+  "lon": 129.0837818,
+  "tags": {
+    "amenity": "cafe",
+    "name": "카페 105"
+  }
+},
+{
+  "type": "node",
+  "id": 4681140489,
+  "lat": 35.2193407,
+  "lon": 129.0863849,
+  "tags": {
+    "amenity": "cafe",
+    "internet_access": "wlan",
+    "name": "모모스",
+    "name:en": "Momos Coffee",
+    "name:ko": "모모스",
+    "website": "https://momos.co.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 4698053066,
+  "lat": 35.1395089,
+  "lon": 129.1053402,
+  "tags": {
+    "amenity": "cafe",
+    "name": "파비안느플라워앤그린카페"
+  }
+},
+{
+  "type": "node",
+  "id": 4699832102,
+  "lat": 35.1388547,
+  "lon": 129.1047906,
+  "tags": {
+    "amenity": "cafe",
+    "name": "이디야커피 부산부경대후문점"
+  }
+},
+{
+  "type": "node",
+  "id": 4701805322,
+  "lat": 35.1374890,
+  "lon": 129.1053095,
+  "tags": {
+    "amenity": "cafe",
+    "name": "코끼리카페"
+  }
+},
+{
+  "type": "node",
+  "id": 4702205554,
+  "lat": 35.1382588,
+  "lon": 129.1023992,
+  "tags": {
+    "amenity": "cafe",
+    "name": "타르타르 경성대점"
+  }
+},
+{
+  "type": "node",
+  "id": 4702205585,
+  "lat": 35.1379024,
+  "lon": 129.1028313,
+  "tags": {
+    "amenity": "cafe",
+    "name": "커피식스 대연점"
+  }
+},
+{
+  "type": "node",
+  "id": 4702205715,
+  "lat": 35.1382387,
+  "lon": 129.1033943,
+  "tags": {
+    "amenity": "cafe",
+    "name": "라떼킹 경성대점"
+  }
+},
+{
+  "type": "node",
+  "id": 4702445599,
+  "lat": 35.1364411,
+  "lon": 129.1036787,
+  "tags": {
+    "amenity": "cafe",
+    "name": "카페미마"
+  }
+},
+{
+  "type": "node",
+  "id": 4702445628,
+  "lat": 35.1363664,
+  "lon": 129.1041596,
+  "tags": {
+    "amenity": "cafe",
+    "name": "설화원"
+  }
+},
+{
+  "type": "node",
+  "id": 4721486679,
+  "lat": 35.1932630,
+  "lon": 129.0672883,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "연제구",
+    "addr:postcode": "47501",
+    "addr:street": "아시아드대로 (Asiad-daero) 96",
+    "addr:subdistrict": "거제동",
+    "amenity": "cafe",
+    "cuisine": "ice_cream",
+    "internet_access": "no",
+    "name": "베스킨라빈스",
+    "opening_hours": "10:00 - 23:00",
+    "outdoor_seating": "no",
+    "smoking": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4724283670,
+  "lat": 35.1578828,
+  "lon": 129.0619637,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "int_name": "Starbucks",
+    "name": "스타벅스",
+    "name:de": "Starbucks",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "name:ru": "Старбакс",
+    "name:zh": "星巴克",
+    "operator": "(주)스타벅스커피 코리아",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 4724283671,
+  "lat": 35.1578521,
+  "lon": 129.0612878,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee",
+    "name": "이디야 커피",
+    "name:en": "EDIYA Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 4724283674,
+  "lat": 35.1578367,
+  "lon": 129.0601290,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "int_name": "Starbucks",
+    "name": "스타벅스",
+    "name:de": "Starbucks",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "name:ru": "Старбакс",
+    "name:zh": "星巴克",
+    "operator": "(주)스타벅스커피 코리아",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "takeaway": "yes",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 4757757643,
+  "lat": 35.2577258,
+  "lon": 129.0916169,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "addr:housenumber": "1942",
+    "addr:postcode": "46249",
+    "addr:street": "중앙대로",
+    "addr:subdistrict": "구서동",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "name": "엔제리너스 부산두실역",
+    "name:ko": "엔제리너스 부산두실역",
+    "opening_hours": "09:00-24:00",
+    "phone": "+82-51-583-5449",
+    "smoking": "isolated",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4807649121,
+  "lat": 35.1547054,
+  "lon": 129.0663522,
+  "tags": {
+    "amenity": "cafe",
+    "name": "명가떡집",
+    "name:ko": "명가떡집"
+  }
+},
+{
+  "type": "node",
+  "id": 4810846721,
+  "lat": 35.1666245,
+  "lon": 129.1341225,
+  "tags": {
+    "amenity": "cafe",
+    "name": "투썸플레이스",
+    "name:en": "A TWOSOME PLACE",
+    "name:ko": "투썸플레이스"
+  }
+},
+{
+  "type": "node",
+  "id": 4904130151,
+  "lat": 35.1617096,
+  "lon": 129.1833079,
+  "tags": {
+    "amenity": "cafe",
+    "name": "추리문학관"
+  }
+},
+{
+  "type": "node",
+  "id": 4956979446,
+  "lat": 35.1960796,
+  "lon": 129.0616341,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "int_name": "Starbucks",
+    "name": "스타벅스 사직구장점",
+    "name:de": "Starbucks",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "name:ru": "Старбакс",
+    "name:zh": "星巴克",
+    "operator": "(주)스타벅스커피 코리아",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 5035997121,
+  "lat": 35.1695254,
+  "lon": 129.1754053,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Tom N Toms",
+    "brand:en": "Tom N Toms",
+    "brand:ko": "탐앤탐스",
+    "brand:wikidata": "Q18142418",
+    "brand:wikipedia": "en:Tom N Toms",
+    "cuisine": "coffee_shop;tea",
+    "internet_access": "wlan",
+    "name": "Café Pascucci",
+    "name:en": "Café Pascucci",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5068419221,
+  "lat": 35.1553106,
+  "lon": 129.0630959,
+  "tags": {
+    "amenity": "cafe",
+    "internet_access": "wlan",
+    "name": "고유커피",
+    "name:en": "Goyu Coffee",
+    "opening_hours": "Tu-Su 13:00-23:00"
+  }
+},
+{
+  "type": "node",
+  "id": 5069584621,
+  "lat": 35.1693303,
+  "lon": 129.1762096,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "ko:스타벅스",
+    "cuisine": "coffee_shop",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "payment:american_express": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "takeaway": "yes",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 5085592164,
+  "lat": 35.1540973,
+  "lon": 129.0615567,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:housenumber": "46-10",
+    "addr:street": "중앙대로692번길",
+    "addr:subdistrict": "부전동",
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "check_date": "2024-11-07",
+    "cuisine": "coffee_shop",
+    "int_name": "Starbucks",
+    "internet_access": "wlan",
+    "name": "스타벅스 부산서면점",
+    "name:de": "Starbucks",
+    "name:en": "Starbucks Busanseomyeon",
+    "name:ja": "スターバックス 釜山西面店",
+    "name:ko": "스타벅스",
+    "name:ru": "Старбакс",
+    "name:zh": "星巴克",
+    "opening_hours": "09:00-21:30",
+    "operator": "(주)스타벅스커피 코리아",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 5104410833,
+  "lat": 35.1543204,
+  "lon": 129.0619365,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:housenumber": "50",
+    "addr:street": "중앙대로692번길",
+    "addr:subdistrict": "부전동",
+    "amenity": "cafe",
+    "check_date": "2024-11-06",
+    "cuisine": "coffee_shop",
+    "name": "투썸플레이스 서면중앙점",
+    "name:en": "A Twosome Place",
+    "opening_hours": "24/7",
+    "phone": "+82 51 803 3690"
+  }
+},
+{
+  "type": "node",
+  "id": 5275188714,
+  "lat": 35.2635147,
+  "lon": 129.2340913,
+  "tags": {
+    "amenity": "cafe",
+    "name": "토스트"
+  }
+},
+{
+  "type": "node",
+  "id": 5283198880,
+  "lat": 35.1642233,
+  "lon": 129.0532659,
+  "tags": {
+    "amenity": "cafe",
+    "name": "이디야커피",
+    "name:en": "EDIYA COFFEE"
+  }
+},
+{
+  "type": "node",
+  "id": 5292823207,
+  "lat": 35.1644153,
+  "lon": 129.0514700,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "카페베네",
+    "brand:en": "Caffe Bene",
+    "brand:wikidata": "Q5017149",
+    "cuisine": "coffee_shop",
+    "name": "카페베네",
+    "name:en": "Caffe Bene",
+    "name:ja": "カフェベネ",
+    "name:ko": "카페베네",
+    "operator": "Caffe Bene",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "website": "http://www.caffebene.co.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 5296767126,
+  "lat": 35.1671768,
+  "lon": 129.0510153,
+  "tags": {
+    "amenity": "cafe",
+    "name": "탐앤탐스",
+    "name:en": "TOM N TOMS COFFEE"
+  }
+},
+{
+  "type": "node",
+  "id": 5321433126,
+  "lat": 35.1549884,
+  "lon": 129.0655673,
+  "tags": {
+    "amenity": "cafe",
+    "name": "쇼코디저트"
+  }
+},
+{
+  "type": "node",
+  "id": 5321811121,
+  "lat": 35.1592201,
+  "lon": 129.0646143,
+  "tags": {
+    "amenity": "cafe",
+    "name": "카페숨은"
+  }
+},
+{
+  "type": "node",
+  "id": 5588606263,
+  "lat": 35.0986596,
+  "lon": 129.0276141,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "중구",
+    "addr:housenumber": "20",
+    "addr:postcode": "48981",
+    "addr:street": "비프광장로",
+    "addr:subdistrict": "남포동6가",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "name": "티앤북스 남포점",
+    "opening_hours": "Mo-Th 10:00-24:00, Fr-Sa 10:00-01:00",
+    "smoking": "isolated"
+  }
+},
+{
+  "type": "node",
+  "id": 5596676625,
+  "lat": 35.1527471,
+  "lon": 129.0667158,
+  "tags": {
+    "amenity": "cafe",
+    "name": "패럿",
+    "name:en": "parrot",
+    "name:ja": "パロット"
+  }
+},
+{
+  "type": "node",
+  "id": 5596703223,
+  "lat": 35.1533984,
+  "lon": 129.0612762,
+  "tags": {
+    "amenity": "cafe",
+    "name": "몰레",
+    "name:en": "MOLLE",
+    "name:ja": "モルレ",
+    "opening_hours": "Mo-Su 11:30-22:30"
+  }
+},
+{
+  "type": "node",
+  "id": 5611902921,
+  "lat": 35.1360691,
+  "lon": 129.1001035,
+  "tags": {
+    "amenity": "cafe",
+    "level": "1",
+    "name": "라쿠나마타타",
+    "name:en": "raccoonmatata café",
+    "name:ja": "ラクナマタタ",
+    "opening_hours": "Mo-Su 12:00-22:30"
+  }
+},
+{
+  "type": "node",
+  "id": 5618752623,
+  "lat": 35.1535698,
+  "lon": 129.0616521,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "cake;coffee_shop",
+    "name": "타르타르 부산서면점",
+    "name:ja": "TARR TARR 釜山西面店",
+    "opening_hours": "Mo-Su 11:00-23:00"
+  }
+},
+{
+  "type": "node",
+  "id": 5618752624,
+  "lat": 35.1543449,
+  "lon": 129.0606880,
+  "tags": {
+    "amenity": "cafe",
+    "name": "설빙 서면점",
+    "name:ja": "ソルビン 西面店",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "phone": "051-809-3300"
+  }
+},
+{
+  "type": "node",
+  "id": 5618752626,
+  "lat": 35.1545785,
+  "lon": 129.0630819,
+  "tags": {
+    "addr:housenumber": "38",
+    "addr:street": "전포대로199번길",
+    "amenity": "cafe",
+    "cuisine": "ice_cream;cake;coffee_shop;tea",
+    "name": "빈티지38",
+    "name:en": "VINTAGE38",
+    "name:ja": "VINTAGE38",
+    "opening_hours": "24/7",
+    "phone": "051-807-5555"
+  }
+},
+{
+  "type": "node",
+  "id": 5618754629,
+  "lat": 35.1554723,
+  "lon": 129.0639468,
+  "tags": {
+    "addr:housenumber": "22",
+    "addr:street": "전포대로209번길",
+    "amenity": "cafe",
+    "cuisine": "ice_cream;cake;pancake",
+    "name": "유달리 서면점",
+    "name:en": "U:DALLY",
+    "name:ja": "U:DALLY 西面店",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "phone": "051-804-2470"
+  }
+},
+{
+  "type": "node",
+  "id": 5620034421,
+  "lat": 35.1552631,
+  "lon": 129.0608945,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "cake;coffee_shop;tea;breakfast",
+    "name": "파스쿠찌",
+    "name:en": "CAFFE PASCUCCI",
+    "name:ja": "CAFFE PASCUCCI",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 5620142823,
+  "lat": 35.1543885,
+  "lon": 129.0602565,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop;sandwich;cake;tea;ice_cream",
+    "name": "엔제리너스커피",
+    "name:en": "Angel-in-us Coffee",
+    "name:ja": "Angel-in-us Coffee",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "website": "http://angelinus.com"
+  }
+},
+{
+  "type": "node",
+  "id": 5621537621,
+  "lat": 35.1558129,
+  "lon": 129.0639069,
+  "tags": {
+    "addr:housenumber": "41",
+    "addr:street": "서전로 38번길",
+    "amenity": "cafe",
+    "cuisine": "cake;coffee_shop;tea",
+    "name": "아뜰리에마카롱",
+    "name:en": "Atelier Macaron'",
+    "name:ja": "アトリエ・マカロン",
+    "opening_hours": "Tu-Su 10:30-22:00",
+    "operator": "マカロン",
+    "phone": "051-818-2908"
+  }
+},
+{
+  "type": "node",
+  "id": 5623362521,
+  "lat": 35.1550504,
+  "lon": 129.0644869,
+  "tags": {
+    "addr:housenumber": "62-8",
+    "addr:street": "서전로46번길",
+    "amenity": "cafe",
+    "cuisine": "ice_cream;coffee_shop;tea",
+    "name": "연운당 전포카페거리점",
+    "name:ja": "軟雲堂 田浦カフェ通り店",
+    "opening_hours": "Mo-Su 11:30-22:00",
+    "operator": "パッピンス",
+    "phone": "051-804-2026"
+  }
+},
+{
+  "type": "node",
+  "id": 5804463117,
+  "lat": 35.2240095,
+  "lon": 129.0865059,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "int_name": "Starbucks",
+    "name": "스타벅스",
+    "name:de": "Starbucks",
+    "name:en": "STARBUCKS",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "name:ru": "Старбакс",
+    "name:zh": "星巴克",
+    "opening_hours": "11:00-23:00",
+    "operator": "(주)스타벅스커피 코리아",
+    "payment:american_express": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 5863654785,
+  "lat": 35.0987865,
+  "lon": 129.0324777,
+  "tags": {
+    "addr:street": "36-1 Nampodong 2(i)-ga, Jung-gu, Busan",
+    "amenity": "cafe",
+    "cuisine": "tea",
+    "internet_access": "wlan",
+    "name": "오설록티하우스 광복점",
+    "name:en": "Osirictok Tea House",
+    "opening_hours": "Su-Th 10:00-20:00; Fr-Sa 10:00-23:00",
+    "phone": "0512465285",
+    "website": "https://www.osulloc.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5875258685,
+  "lat": 35.1484799,
+  "lon": 129.1076096,
+  "tags": {
+    "amenity": "cafe",
+    "name": "프리젠트 카페",
+    "name:en": "Present Coffee & Book Store",
+    "name:ko": "프리젠트 카페"
+  }
+},
+{
+  "type": "node",
+  "id": 5877548085,
+  "lat": 35.1552364,
+  "lon": 129.1213852,
+  "tags": {
+    "amenity": "cafe",
+    "name": "한리스 관안 해변점",
+    "name:en": "Hollys Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 5877548385,
+  "lat": 35.1550296,
+  "lon": 129.1208566,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "payment:american_express": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 5877548585,
+  "lat": 35.1548211,
+  "lon": 129.1202821,
+  "tags": {
+    "amenity": "cafe",
+    "name": "파스쿠치 광안리점",
+    "name:en": "Caffe Pascucci",
+    "name:ko": "파스쿠치 광안리점"
+  }
+},
+{
+  "type": "node",
+  "id": 5886996685,
+  "lat": 35.1560263,
+  "lon": 129.0599332,
+  "tags": {
+    "amenity": "cafe",
+    "contact:instagram": "blackup_coffee",
+    "diet:vegan": "yes",
+    "diet:vegetarian": "yes",
+    "indoor_seating": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "internet_access:ssid": "BlackupCoffee 2F",
+    "level": "0;1;2",
+    "level:ref": "1F;2F;3F",
+    "name": "Blackup Coffee",
+    "opening_hours": "Mo-Fr 10:00-19:00",
+    "outdoor_seating": "no",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "power_supply": "yes",
+    "smoking": "no",
+    "website": "https://blackupcoffee.com"
+  }
+},
+{
+  "type": "node",
+  "id": 5893744485,
+  "lat": 35.0982638,
+  "lon": 129.0354760,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "ko:스타벅스",
+    "cuisine": "coffee_shop",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "takeaway": "yes",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 5893923487,
+  "lat": 35.0991894,
+  "lon": 129.0355100,
+  "tags": {
+    "amenity": "cafe",
+    "changing_table": "no",
+    "indoor_seating": "yes",
+    "name": "바우노바 카페",
+    "name:en": "baunova coffee",
+    "note": "should expand linktree from website property",
+    "outdoor_seating": "street",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "smoking": "no",
+    "toilets": "yes",
+    "toilets:wheelchair": "no",
+    "website": "https://linktr.ee/baunova",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 5895892789,
+  "lat": 35.1010766,
+  "lon": 129.0345819,
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "check_date": "2026-04-04",
+    "cuisine": "coffee_shop;breakfast",
+    "diet:vegan": "yes",
+    "diet:vegetarian": "yes",
+    "drive_through": "no",
+    "indoor_seating": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "level": "0",
+    "name": "Caffeinated",
+    "name:en": "Caffeinated",
+    "opening_hours": "Mo-Su 07:30-18:00",
+    "outdoor_seating": "patio",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "smoking": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5895910187,
+  "lat": 35.1000744,
+  "lon": 129.0359363,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "이디야커피",
+    "brand:en": "Ediya Coffee",
+    "brand:ko": "이디야커피",
+    "brand:wikidata": "Q12611298",
+    "cuisine": "coffee_shop",
+    "name": "이디야커피",
+    "name:en": "Ediya Coffee",
+    "name:ko": "이디야커피",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5903253288,
+  "lat": 35.1841641,
+  "lon": 129.2107770,
+  "tags": {
+    "amenity": "cafe",
+    "branch": "동부산DT점",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "int_name": "Starbucks",
+    "name": "스타벅스",
+    "name:de": "Starbucks",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "name:ru": "Старбакс",
+    "name:zh": "星巴克",
+    "operator": "(주)스타벅스커피 코리아",
+    "payment:american_express": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "takeaway": "yes",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 5994298888,
+  "lat": 35.1017045,
+  "lon": 129.0313676,
+  "tags": {
+    "amenity": "cafe",
+    "name": "NICE CREAM CITY"
+  }
+},
+{
+  "type": "node",
+  "id": 5994313785,
+  "lat": 35.1582043,
+  "lon": 129.0536983,
+  "tags": {
+    "amenity": "cafe",
+    "name": "eobeullim"
+  }
+},
+{
+  "type": "node",
+  "id": 6045526009,
+  "lat": 35.2242423,
+  "lon": 129.0853912,
+  "tags": {
+    "amenity": "cafe",
+    "name": "꼬마대통령"
+  }
+},
+{
+  "type": "node",
+  "id": 6122180521,
+  "lat": 35.0841043,
+  "lon": 128.9032950,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 6124444785,
+  "lat": 35.1359175,
+  "lon": 129.1012139,
+  "tags": {
+    "addr:street": "대연동 58-10",
+    "amenity": "cafe",
+    "name": "롤뺑드빠리",
+    "name:en": "Rollpain de Paris"
+  }
+},
+{
+  "type": "node",
+  "id": 6127299463,
+  "lat": 35.1554609,
+  "lon": 129.0589374,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:housenumber": "701",
+    "addr:street": "중앙대로",
+    "addr:subdistrict": "부전동",
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "int_name": "Starbucks",
+    "internet_access": "wlan",
+    "name": "스타벅스",
+    "name:de": "Starbucks",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "name:ru": "Старбакс",
+    "name:zh": "星巴克",
+    "operator": "(주)스타벅스커피 코리아",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 6130595118,
+  "lat": 35.1072414,
+  "lon": 128.9220838,
+  "tags": {
+    "name": "딥포인트 커피(Deep point Coffee)",
+    "shop": "coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 6223125754,
+  "lat": 35.3247171,
+  "lon": 129.1881644,
+  "tags": {
+    "name": "master coffee",
+    "shop": "coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 6253532388,
+  "lat": 35.1501049,
+  "lon": 129.0628147,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Tom N Tom"
+  }
+},
+{
+  "type": "node",
+  "id": 6269571992,
+  "lat": 35.0987695,
+  "lon": 129.0330599,
+  "tags": {
+    "amenity": "cafe",
+    "name": "쁘띠갸또",
+    "name:en": "Le Petit Gateau"
+  }
+},
+{
+  "type": "node",
+  "id": 6321677487,
+  "lat": 35.1626222,
+  "lon": 129.1595239,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:housenumber": "20",
+    "addr:postcode": "48094",
+    "addr:street": "구남로",
+    "addr:subdistrict": "우동",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "cuisine": "ice_cream",
+    "name": "설빙",
+    "name:en": "Sulbing",
+    "name:ko": "설빙",
+    "opening_hours": "Mo-Su 10:30-22:30",
+    "phone": "+82 51-746-6411",
+    "website": "https://sulbing.com/main.php"
+  }
+},
+{
+  "type": "node",
+  "id": 6354241386,
+  "lat": 35.0800981,
+  "lon": 129.0436690,
+  "tags": {
+    "addr:housenumber": "193 1층",
+    "addr:postcode": "49078",
+    "addr:street": "절영로",
+    "amenity": "cafe",
+    "name": "타르틀레트",
+    "opening_hours": "Mo-Su 11:00-20:00",
+    "phone": "01032060426"
+  }
+},
+{
+  "type": "node",
+  "id": 6367408888,
+  "lat": 35.1927552,
+  "lon": 129.0998319,
+  "tags": {
+    "addr:housenumber": "19",
+    "addr:postcode": "47901",
+    "addr:street": "온천천로431번길",
+    "amenity": "cafe",
+    "name": "윤카롱",
+    "name:en": "YOONCARON",
+    "opening_hours": "Mo-Su 00:00-20:00",
+    "phone": "051-525-9434"
+  }
+},
+{
+  "type": "node",
+  "id": 6367420689,
+  "lat": 35.1923083,
+  "lon": 129.1009569,
+  "tags": {
+    "addr:housenumber": "12-15",
+    "addr:postcode": "47901",
+    "addr:street": "온천천로431번길",
+    "amenity": "cafe",
+    "name": "코모도테이블",
+    "name:en": "Comodotable",
+    "opening_hours": "We-Mo 10:30-22:00",
+    "phone": "01075335478"
+  }
+},
+{
+  "type": "node",
+  "id": 6405375988,
+  "lat": 35.1462176,
+  "lon": 129.0658785,
+  "tags": {
+    "amenity": "cafe",
+    "name": "스타벅스 BIFC몰점",
+    "name:ja": "スターバックス"
+  }
+},
+{
+  "type": "node",
+  "id": 6413815777,
+  "lat": 35.1636912,
+  "lon": 129.1286992,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Grotto Caffé",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 6433181962,
+  "lat": 35.1727164,
+  "lon": 128.9468738,
+  "tags": {
+    "amenity": "cafe",
+    "level": "1",
+    "name": "Hollys Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 6466237796,
+  "lat": 35.3174286,
+  "lon": 129.2632737,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "기장군",
+    "addr:housenumber": "31",
+    "addr:street": "임랑해안길",
+    "addr:town": "장안읍",
+    "amenity": "cafe",
+    "cuisine": "coffee;korean;juice",
+    "name": "태양을가득히",
+    "outdoor_seating": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6466237829,
+  "lat": 35.3201350,
+  "lon": 129.2653072,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "기장군",
+    "addr:housenumber": "238",
+    "addr:street": "해맞이로",
+    "addr:town": "장안읍",
+    "amenity": "cafe",
+    "name": "정훈희와 김태화의 꽃밭에서"
+  }
+},
+{
+  "type": "node",
+  "id": 6466237833,
+  "lat": 35.3207238,
+  "lon": 129.2661774,
+  "tags": {
+    "amenity": "cafe",
+    "name": "경성코페",
+    "name:en": "Gyeongseong Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 6469441420,
+  "lat": 35.0983220,
+  "lon": 128.9941100,
+  "tags": {
+    "amenity": "cafe",
+    "name": "스타벅스 부산괴정역점"
+  }
+},
+{
+  "type": "node",
+  "id": 6471582486,
+  "lat": 35.1537535,
+  "lon": 128.9904782,
+  "tags": {
+    "amenity": "cafe",
+    "name": "이화수육개장"
+  }
+},
+{
+  "type": "node",
+  "id": 6475270085,
+  "lat": 35.1027863,
+  "lon": 129.0365030,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Raum"
+  }
+},
+{
+  "type": "node",
+  "id": 6476885385,
+  "lat": 35.1027381,
+  "lon": 129.0360631,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Hollys",
+    "brand:en": "Hollys",
+    "brand:ko": "할리스",
+    "brand:wikidata": "Q12624386",
+    "cuisine": "coffee_shop",
+    "name": "Hollys",
+    "name:en": "Hollys",
+    "name:ko": "할리스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6477757385,
+  "lat": 35.1597402,
+  "lon": 129.1590530,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2022-12-01",
+    "name": "Starbucks"
+  }
+},
+{
+  "type": "node",
+  "id": 6479716285,
+  "lat": 35.1605407,
+  "lon": 129.1564158,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Coffee Smith",
+    "name:fr": "Coffee smith",
+    "opening_hours": "Mo-Su 09:00-02:00"
+  }
+},
+{
+  "type": "node",
+  "id": 6479716485,
+  "lat": 35.1599511,
+  "lon": 129.1588606,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2022-12-01",
+    "name": "Baekmidang"
+  }
+},
+{
+  "type": "node",
+  "id": 6649694211,
+  "lat": 35.1752006,
+  "lon": 129.0740034,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:housenumber": "46",
+    "addr:postcode": "47216",
+    "addr:street": "연수로11번길",
+    "addr:subdistrict": "양정동",
+    "amenity": "cafe",
+    "cuisine": "에그타르트;커피",
+    "internet_access": "wlan",
+    "name": "계란조심"
+  }
+},
+{
+  "type": "node",
+  "id": 6831876185,
+  "lat": 35.0958203,
+  "lon": 129.0088626,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Green House"
+  }
+},
+{
+  "type": "node",
+  "id": 6950245985,
+  "lat": 35.0987459,
+  "lon": 129.0097831,
+  "tags": {
+    "amenity": "cafe",
+    "name": "우인",
+    "name:en": "Café Wooin",
+    "name:fr": "Café Wooin",
+    "name:ko": "우인"
+  }
+},
+{
+  "type": "node",
+  "id": 7139024885,
+  "lat": 35.2320285,
+  "lon": 129.0852263,
+  "tags": {
+    "amenity": "cafe",
+    "name": "C&F Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 7241587386,
+  "lat": 35.1792024,
+  "lon": 129.0758807,
+  "tags": {
+    "amenity": "cafe",
+    "name": "coffee it house"
+  }
+},
+{
+  "type": "node",
+  "id": 7437090185,
+  "lat": 35.1862977,
+  "lon": 128.9871981,
+  "tags": {
+    "addr:street": "모라동 702-1",
+    "amenity": "cafe",
+    "name": "모라동 702-1",
+    "name:en": "468-1, Sasang-ro, Sasang-gu, Busan"
+  }
+},
+{
+  "type": "node",
+  "id": 7437246286,
+  "lat": 35.1992493,
+  "lon": 128.9966658,
+  "tags": {
+    "addr:housenumber": "935-11",
+    "addr:postcode": "46649",
+    "addr:street": "부산 북구 구포동",
+    "amenity": "cafe",
+    "name": "초",
+    "name:en": "Jowon siktan",
+    "name:ko": "초원식당",
+    "name:ru": "ХЕМИ АГУЧИП"
+  }
+},
+{
+  "type": "node",
+  "id": 7819623610,
+  "lat": 35.2150765,
+  "lon": 129.0837079,
+  "tags": {
+    "amenity": "cafe",
+    "name": "모레아"
+  }
+},
+{
+  "type": "node",
+  "id": 7961780785,
+  "lat": 35.1545855,
+  "lon": 129.0637718,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:housenumber": "26",
+    "addr:street": "전포대로199번길",
+    "addr:subdistrict": "전포동",
+    "amenity": "cafe",
+    "internet_access": "wlan",
+    "name": "FM커피하우스 1호점",
+    "name:en": "fm coffee",
+    "opening_hours": "Mo-Su 10:00-22:00"
+  }
+},
+{
+  "type": "node",
+  "id": 7975511185,
+  "lat": 35.1357462,
+  "lon": 129.0860631,
+  "tags": {
+    "amenity": "cafe",
+    "brand:wikidata": "Q124309804",
+    "name": "텐퍼센트커피",
+    "name:en": "Tenpercent Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 8155874920,
+  "lat": 35.1019203,
+  "lon": 129.0259219,
+  "tags": {
+    "amenity": "cafe",
+    "name": "콩밭"
+  }
+},
+{
+  "type": "node",
+  "id": 8162817783,
+  "lat": 35.2077772,
+  "lon": 129.0048295,
+  "tags": {
+    "amenity": "cafe",
+    "name": "메가커피"
+  }
+},
+{
+  "type": "node",
+  "id": 8321759795,
+  "lat": 35.0983505,
+  "lon": 129.0298547,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "ko:스타벅스",
+    "cuisine": "coffee_shop",
+    "int_name": "Starbucks",
+    "level": "1",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "name:ru": "Старбакс",
+    "name:zh": "星巴克",
+    "operator": "(주)스타벅스커피 코리아",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:maestro": "no",
+    "payment:mastercard": "yes",
+    "payment:telephone_cards": "no",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "takeaway": "yes",
+    "website": "http://www.istarbucks.co.kr"
+  }
+},
+{
+  "type": "node",
+  "id": 8364187346,
+  "lat": 35.3214480,
+  "lon": 129.1766394,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "ko:스타벅스",
+    "cuisine": "coffee_shop",
+    "int_name": "Starbucks",
+    "level": "1",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "name:ru": "Старбакс",
+    "name:zh": "星巴克",
+    "operator": "(주)스타벅스커피 코리아",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:maestro": "no",
+    "payment:mastercard": "yes",
+    "payment:telephone_cards": "no",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "website": "http://www.istarbucks.co.kr"
+  }
+},
+{
+  "type": "node",
+  "id": 8379789209,
+  "lat": 35.2590257,
+  "lon": 129.0838748,
+  "tags": {
+    "amenity": "cafe",
+    "name": "커피맘스",
+    "name:ko": "커피맘스"
+  }
+},
+{
+  "type": "node",
+  "id": 8396109060,
+  "lat": 35.1567250,
+  "lon": 129.0646165,
+  "tags": {
+    "amenity": "cafe",
+    "name": "라운지커피",
+    "name:ko": "라운지커피"
+  }
+},
+{
+  "type": "node",
+  "id": 8821158656,
+  "lat": 35.1672598,
+  "lon": 129.1156814,
+  "tags": {
+    "amenity": "cafe",
+    "name": "원모어타임"
+  }
+},
+{
+  "type": "node",
+  "id": 8821158660,
+  "lat": 35.1676244,
+  "lon": 129.1165918,
+  "tags": {
+    "amenity": "cafe",
+    "name": "이디야커피"
+  }
+},
+{
+  "type": "node",
+  "id": 8821158665,
+  "lat": 35.1677170,
+  "lon": 129.1167705,
+  "tags": {
+    "amenity": "cafe",
+    "name": "컴포즈커피"
+  }
+},
+{
+  "type": "node",
+  "id": 8821158675,
+  "lat": 35.1677108,
+  "lon": 129.1176399,
+  "tags": {
+    "amenity": "cafe",
+    "name": "감성커피"
+  }
+},
+{
+  "type": "node",
+  "id": 8821158751,
+  "lat": 35.1652463,
+  "lon": 129.1183441,
+  "tags": {
+    "amenity": "cafe",
+    "name": "분홍"
+  }
+},
+{
+  "type": "node",
+  "id": 8825212084,
+  "lat": 35.1355001,
+  "lon": 129.1044187,
+  "tags": {
+    "amenity": "cafe",
+    "name": "파라다이스"
+  }
+},
+{
+  "type": "node",
+  "id": 8825212085,
+  "lat": 35.1354319,
+  "lon": 129.1043994,
+  "tags": {
+    "amenity": "cafe",
+    "name": "파라다이스"
+  }
+},
+{
+  "type": "node",
+  "id": 9006015382,
+  "lat": 35.1700037,
+  "lon": 129.1279740,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "ko:스타벅스",
+    "cuisine": "coffee_shop",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "official_name": "Starbucks Coffee",
+    "source": "survey",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9006547175,
+  "lat": 35.1652766,
+  "lon": 129.1145122,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "The Coffee Bean & Tea Leaf",
+    "cuisine": "coffee_shop",
+    "name": "The Coffee Bean & Tea Leaf",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 9161024405,
+  "lat": 35.1554847,
+  "lon": 129.0644027,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Escape Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 9161039123,
+  "lat": 35.1553273,
+  "lon": 129.0639367,
+  "tags": {
+    "amenity": "cafe",
+    "name": "CoffeeSmith"
+  }
+},
+{
+  "type": "node",
+  "id": 9191964363,
+  "lat": 35.3244669,
+  "lon": 129.1875511,
+  "tags": {
+    "amenity": "cafe",
+    "name": "슈가몽카페",
+    "name:ko": "슈가몽카페"
+  }
+},
+{
+  "type": "node",
+  "id": 9252430865,
+  "lat": 35.1854000,
+  "lon": 129.1119200,
+  "tags": {
+    "amenity": "cafe",
+    "name": "스타벅스 연산트레이더스점",
+    "name:ko": "스타벅스 연산트레이더스점"
+  }
+},
+{
+  "type": "node",
+  "id": 9267565016,
+  "lat": 35.1435756,
+  "lon": 129.0590592,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:housenumber": "151-1",
+    "addr:postcode": "47360",
+    "addr:street": "범일로",
+    "addr:subdistrict": "범천동",
+    "amenity": "cafe",
+    "name": "카페판다"
+  }
+},
+{
+  "type": "node",
+  "id": 9267588931,
+  "lat": 35.1453779,
+  "lon": 129.0589405,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:housenumber": "171",
+    "addr:postcode": "47358",
+    "addr:street": "범일로",
+    "addr:subdistrict": "범천동",
+    "amenity": "cafe",
+    "name": "모로코페스"
+  }
+},
+{
+  "type": "node",
+  "id": 9267588939,
+  "lat": 35.1480773,
+  "lon": 129.0594809,
+  "tags": {
+    "amenity": "cafe",
+    "name": "범내골커피"
+  }
+},
+{
+  "type": "node",
+  "id": 9267588944,
+  "lat": 35.1467994,
+  "lon": 129.0618152,
+  "tags": {
+    "amenity": "cafe",
+    "name": "카페반디트리 서면점"
+  }
+},
+{
+  "type": "node",
+  "id": 9267588955,
+  "lat": 35.1463981,
+  "lon": 129.0656393,
+  "tags": {
+    "amenity": "cafe",
+    "name": "텐퍼센트커피 문현금융단지점"
+  }
+},
+{
+  "type": "node",
+  "id": 9267588956,
+  "lat": 35.1462175,
+  "lon": 129.0661341,
+  "tags": {
+    "amenity": "cafe",
+    "name": "이디야커피 부산국제금융센터점"
+  }
+},
+{
+  "type": "node",
+  "id": 9277863042,
+  "lat": 35.1761617,
+  "lon": 129.1261185,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "bubble_tea",
+    "name": "팔공티 부산센텀점"
+  }
+},
+{
+  "type": "node",
+  "id": 9277863043,
+  "lat": 35.1746921,
+  "lon": 129.1266023,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:housenumber": "78",
+    "addr:postcode": "1462",
+    "addr:street": "센텀중앙로",
+    "addr:subdistrict": "우동",
+    "amenity": "cafe",
+    "branch": "센텀그린타워점",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "opening_hours": "07:00 ~ 22:00",
+    "outdoor_seating": "no",
+    "phone": "1522-3232",
+    "takeaway": "yes",
+    "website": "https://www.starbucks.co.kr/store/store_map.do"
+  }
+},
+{
+  "type": "node",
+  "id": 9277863047,
+  "lat": 35.1750915,
+  "lon": 129.1262366,
+  "tags": {
+    "amenity": "cafe",
+    "name": "블루샥 센텀점",
+    "name:en": "blushaak"
+  }
+},
+{
+  "type": "node",
+  "id": 9277863066,
+  "lat": 35.1737094,
+  "lon": 129.1287366,
+  "tags": {
+    "amenity": "cafe",
+    "name": "이디야커피 부산센텀퍼스트점"
+  }
+},
+{
+  "type": "node",
+  "id": 9323276130,
+  "lat": 35.0597281,
+  "lon": 129.0799164,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "씨엘카페",
+    "name:en": "CL COFFEE"
+  }
+},
+{
+  "type": "node",
+  "id": 9345525895,
+  "lat": 35.1729327,
+  "lon": 129.1278872,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "커피스미스 부산센텀시티점"
+  }
+},
+{
+  "type": "node",
+  "id": 9523055873,
+  "lat": 35.1600424,
+  "lon": 129.1630692,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:housenumber": "1410-26",
+    "addr:postcode": "48099",
+    "addr:street": "해운대해변로",
+    "addr:subdistrict": "중동",
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "internet_access": "yes",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "opening_hours": "Tu-Su 08:00-22:00",
+    "outdoor_seating": "yes",
+    "phone": "1522 3232",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9634738616,
+  "lat": 35.1639144,
+  "lon": 129.1154220,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Go the coffee",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 9634744317,
+  "lat": 35.1639508,
+  "lon": 129.1150389,
+  "tags": {
+    "amenity": "cafe",
+    "name": "상현달 커피",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 9635074563,
+  "lat": 35.1442071,
+  "lon": 129.0351990,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Cafe Spazio"
+  }
+},
+{
+  "type": "node",
+  "id": 9635464584,
+  "lat": 35.1617129,
+  "lon": 129.1199998,
+  "tags": {
+    "name": "Gil",
+    "shop": "coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 9647842708,
+  "lat": 35.0961916,
+  "lon": 129.0423465,
+  "tags": {
+    "name": "모모스 로스터리 & 커피바",
+    "shop": "coffee",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 9648029494,
+  "lat": 35.0928880,
+  "lon": 129.0327147,
+  "tags": {
+    "amenity": "cafe",
+    "description": "Historical cafe that used to have fishermen as guests",
+    "name": "양다방",
+    "name:en": "Yang Tabang",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 9657690683,
+  "lat": 35.0973052,
+  "lon": 129.0164135,
+  "tags": {
+    "amenity": "cafe",
+    "description": "Cafe with a stunning view on Busan",
+    "name": "풍천",
+    "name:en": "Pung Chun Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 9669702539,
+  "lat": 35.1769949,
+  "lon": 129.1147585,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Terarosa",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 9673593871,
+  "lat": 35.1233339,
+  "lon": 129.0359191,
+  "tags": {
+    "amenity": "cafe",
+    "name": "까꼬막카페",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 9676341614,
+  "lat": 35.1597195,
+  "lon": 129.1696978,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "level": "99",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "official_name": "Starbucks Coffee",
+    "source": "survey",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9714008770,
+  "lat": 35.1506049,
+  "lon": 128.8353223,
+  "tags": {
+    "amenity": "cafe",
+    "name": "하삼동커피 지사점",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 9830371622,
+  "lat": 35.1499451,
+  "lon": 128.8359019,
+  "tags": {
+    "amenity": "cafe",
+    "name": "컴포즈커피 지사점"
+  }
+},
+{
+  "type": "node",
+  "id": 9859610717,
+  "lat": 35.2995101,
+  "lon": 129.2592361,
+  "tags": {
+    "addr:housenumber": "7-10",
+    "addr:street": "칠암1길",
+    "amenity": "cafe",
+    "name": "칠암사계",
+    "phone": "0507-1318-4900"
+  }
+},
+{
+  "type": "node",
+  "id": 9864834917,
+  "lat": 35.1491484,
+  "lon": 129.0595029,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2024-09-25",
+    "name": "Tous les jours",
+    "name:en": "Bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 9882600200,
+  "lat": 35.2108515,
+  "lon": 129.0105624,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "북구",
+    "addr:housenumber": "93",
+    "addr:postcode": "46577",
+    "addr:street": "덕천1길",
+    "addr:subdistrict": "덕천동",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "yes",
+    "name": "히더",
+    "name:en": "hither",
+    "name:ko": "히더",
+    "opening_hours": "Mo-Su 12:00-22:00",
+    "website": "https://www.instagram.com/cafe_hither"
+  }
+},
+{
+  "type": "node",
+  "id": 10033007903,
+  "lat": 35.1508683,
+  "lon": 128.8317075,
+  "tags": {
+    "amenity": "cafe",
+    "branch": "지사점",
+    "brand": "이디야커피",
+    "brand:en": "Ediya Coffee",
+    "brand:ko": "이디야커피",
+    "brand:wikidata": "Q12611298",
+    "cuisine": "coffee_shop",
+    "name": "이디야커피",
+    "name:en": "Ediya Coffee",
+    "name:ko": "이디야커피",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10122931425,
+  "lat": 35.1509147,
+  "lon": 128.8378459,
+  "tags": {
+    "addr:housenumber": "69",
+    "addr:street": "과학산단2로20번길",
+    "amenity": "cafe",
+    "cuisine": "coffee",
+    "name": "다이츠 로스터스",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10122931427,
+  "lat": 35.1502808,
+  "lon": 128.8359996,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee",
+    "name": "텐퍼센트커피 강서지사점"
+  }
+},
+{
+  "type": "node",
+  "id": 10156149419,
+  "lat": 35.1989106,
+  "lon": 129.1115481,
+  "tags": {
+    "amenity": "cafe",
+    "name": "메가커피"
+  }
+},
+{
+  "type": "node",
+  "id": 10171753316,
+  "lat": 35.1341773,
+  "lon": 129.1075958,
+  "tags": {
+    "amenity": "cafe",
+    "name": "이오까페"
+  }
+},
+{
+  "type": "node",
+  "id": 10171755717,
+  "lat": 35.1310375,
+  "lon": 129.1048843,
+  "tags": {
+    "amenity": "cafe",
+    "name": "감성커피"
+  }
+},
+{
+  "type": "node",
+  "id": 10171755719,
+  "lat": 35.1338882,
+  "lon": 129.1016257,
+  "tags": {
+    "amenity": "cafe",
+    "name": "스터디카페"
+  }
+},
+{
+  "type": "node",
+  "id": 10208846926,
+  "lat": 35.1442089,
+  "lon": 129.0347438,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Tom N Toms",
+    "brand:en": "Tom N Toms",
+    "brand:ko": "탐앤탐스",
+    "brand:wikidata": "Q18142418",
+    "cuisine": "coffee_shop;pretzel;smoothie;tea;bread",
+    "name": "Tom N Toms",
+    "outdoor_seating": "no",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10277643594,
+  "lat": 35.2572162,
+  "lon": 129.2253551,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "drive_through": "yes",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "opening_hours": "개업예정",
+    "takeaway": "yes",
+    "website": "https://www.starbucks.co.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 10279747100,
+  "lat": 35.0977365,
+  "lon": 129.0289731,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "중구",
+    "addr:housenumber": "63",
+    "addr:postcode": "48983",
+    "addr:street": "구덕로",
+    "addr:subdistrict": "남포동5가",
+    "amenity": "cafe",
+    "name": "서정다방"
+  }
+},
+{
+  "type": "node",
+  "id": 10286943809,
+  "lat": 35.1550669,
+  "lon": 129.0599289,
+  "tags": {
+    "amenity": "cafe",
+    "name": "RENDE JA-VOUS ﾗﾝﾃﾞｼﾞｬﾋﾞｭ"
+  }
+},
+{
+  "type": "node",
+  "id": 10290950219,
+  "lat": 35.0865144,
+  "lon": 129.0768738,
+  "tags": {
+    "amenity": "cafe",
+    "name": "피아크",
+    "name:ko": "피아크"
+  }
+},
+{
+  "type": "node",
+  "id": 10294281369,
+  "lat": 35.1626973,
+  "lon": 129.0396401,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:housenumber": "11",
+    "addr:postcode": "47190",
+    "addr:street": "당감로",
+    "addr:subdistrict": "당감동",
+    "amenity": "cafe",
+    "cuisine": "tea;salad",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "그린테이블",
+    "name:en": "Green Table",
+    "name:ko": "그린테이블",
+    "opening_hours": "Mo-Sa 11:00-19:00"
+  }
+},
+{
+  "type": "node",
+  "id": 10302392621,
+  "lat": 35.1653656,
+  "lon": 129.1576231,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:housenumber": "44",
+    "addr:postcode": "48087",
+    "addr:street": "우동1로",
+    "addr:subdistrict": "우동",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop;dessert",
+    "name": "모루씨 해리단길",
+    "phone": "+8270-4354-5313",
+    "website": "https://www.instagram.com/moruc_haeridan_/?igshid=ZmVmZTY5ZGE%3D"
+  }
+},
+{
+  "type": "node",
+  "id": 10563214571,
+  "lat": 35.1550707,
+  "lon": 129.0627787,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:housenumber": "39-8",
+    "addr:postcode": "47294",
+    "addr:street": "전포대로209번길",
+    "addr:subdistrict": "전포동",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "온나드로잉카페",
+    "outdoor_seating": "no",
+    "phone": "+82507-1394-7410",
+    "website": "https://z-p15.www.instagram.com/onna_drawing/"
+  }
+},
+{
+  "type": "node",
+  "id": 10599379433,
+  "lat": 35.1642193,
+  "lon": 129.1177397,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "수영구",
+    "addr:housenumber": "43",
+    "addr:postcode": "48268",
+    "addr:street": "수영로660번길",
+    "addr:subdistrict": "광안동",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Owooker",
+    "phone": "+82507-1352-6983",
+    "website": "https://www.instagram.com/owooker.coffeebar/"
+  }
+},
+{
+  "type": "node",
+  "id": 10651115197,
+  "lat": 35.1558735,
+  "lon": 129.0663345,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:housenumber": "13",
+    "addr:postcode": "47303",
+    "addr:street": "전포대로216번길",
+    "addr:subdistrict": "전포동",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "카페드에떼",
+    "phone": "+82507-1345-6114",
+    "website": "https://www.instagram.com/_cafe_de_ete_/"
+  }
+},
+{
+  "type": "node",
+  "id": 10784576831,
+  "lat": 35.1834396,
+  "lon": 129.2119148,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "기장군",
+    "addr:housenumber": "19",
+    "addr:postcode": "46084",
+    "addr:street": "공수1길",
+    "addr:town": "기장읍",
+    "amenity": "cafe",
+    "cuisine": "coffee",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "시랑이랑",
+    "outdoor_seating": "yes",
+    "phone": "+8251-723-6229",
+    "website": "https://www.instagram.com/sr2r_cafe/"
+  }
+},
+{
+  "type": "node",
+  "id": 10818843135,
+  "lat": 35.1633718,
+  "lon": 129.1177963,
+  "tags": {
+    "amenity": "cafe",
+    "level": "1",
+    "name": "Augusta",
+    "source": "survey 2024-04-17"
+  }
+},
+{
+  "type": "node",
+  "id": 10820588872,
+  "lat": 35.1693517,
+  "lon": 129.1336792,
+  "tags": {
+    "amenity": "cafe",
+    "level": "0",
+    "name": "Doppio Coffee",
+    "source": "survey 2024-04-18"
+  }
+},
+{
+  "type": "node",
+  "id": 10821295499,
+  "lat": 35.1477444,
+  "lon": 129.0345907,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Ediya",
+    "source": "survey 2023-04-18"
+  }
+},
+{
+  "type": "node",
+  "id": 10821295501,
+  "lat": 35.1475688,
+  "lon": 129.0335165,
+  "tags": {
+    "amenity": "cafe",
+    "name": "더벤티",
+    "source": "survey 2023-04-18"
+  }
+},
+{
+  "type": "node",
+  "id": 10821295502,
+  "lat": 35.1473270,
+  "lon": 129.0335726,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Poco a poco",
+    "source": "survey 2023-04-18"
+  }
+},
+{
+  "type": "node",
+  "id": 10823750447,
+  "lat": 35.1573129,
+  "lon": 129.1258691,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Tenebre",
+    "outdoor_seating": "yes",
+    "source": "survey 2023-04-19"
+  }
+},
+{
+  "type": "node",
+  "id": 10840557379,
+  "lat": 35.1501549,
+  "lon": 129.1156153,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2023-04-26",
+    "name": "Mega Coffee",
+    "outdoor_seating": "no",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10841330772,
+  "lat": 35.1040100,
+  "lon": 129.0267753,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2023-04-26",
+    "name": "Bosudongga",
+    "name:ko": "정원이 있는 카페",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+82 10-4116-9237",
+    "website": "https://instagram.com/bosudongga",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10841346005,
+  "lat": 35.1718069,
+  "lon": 129.1103933,
+  "tags": {
+    "amenity": "cafe",
+    "name": "헤이채즈",
+    "name:en": "Hej.chez",
+    "source": "survey 2023-04-26"
+  }
+},
+{
+  "type": "node",
+  "id": 10855453919,
+  "lat": 35.2125195,
+  "lon": 129.0807174,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "동래구",
+    "addr:housenumber": "42",
+    "addr:postcode": "47741",
+    "addr:street": "명륜로207번길",
+    "amenity": "cafe",
+    "name": "리즈커피클럽",
+    "phone": "+82507-1353-3914",
+    "website": "https://www.instagram.com/lz_coffee_club/"
+  }
+},
+{
+  "type": "node",
+  "id": 11066782962,
+  "lat": 35.1027279,
+  "lon": 128.9295168,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "강서구",
+    "addr:housenumber": "620",
+    "addr:postcode": "46773",
+    "addr:street": "르노삼성대로",
+    "addr:subdistrict": "명지동",
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11074765920,
+  "lat": 35.1938131,
+  "lon": 129.2143642,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11089033058,
+  "lat": 35.2845554,
+  "lon": 129.2056014,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "기장군",
+    "addr:housenumber": "352",
+    "addr:postcode": "46046",
+    "addr:street": "곡천길",
+    "addr:town": "일광읍",
+    "amenity": "cafe",
+    "name": "칼리빌라"
+  }
+},
+{
+  "type": "node",
+  "id": 11119063589,
+  "lat": 35.1578753,
+  "lon": 129.1227558,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "수영구",
+    "addr:housenumber": "19",
+    "addr:postcode": "48286",
+    "addr:street": "민락로28번길",
+    "addr:subdistrict": "민락동",
+    "amenity": "cafe",
+    "name": "라프광안리점",
+    "phone": "+82507-1342-9845"
+  }
+},
+{
+  "type": "node",
+  "id": 11299048687,
+  "lat": 35.2509236,
+  "lon": 129.0544821,
+  "tags": {
+    "amenity": "cafe",
+    "name": "션앤"
+  }
+},
+{
+  "type": "node",
+  "id": 11301216820,
+  "lat": 35.1542857,
+  "lon": 129.0165096,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "컴포즈커피",
+    "brand:en": "Compose Coffee",
+    "brand:ko": "컴포즈커피",
+    "brand:wikidata": "Q120997937",
+    "cuisine": "coffee_shop",
+    "name": "컴포즈커피",
+    "name:en": "Compose Coffee",
+    "name:ko": "컴포즈커피",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11301575593,
+  "lat": 35.2120004,
+  "lon": 129.0478171,
+  "tags": {
+    "amenity": "cafe",
+    "name": "카페준"
+  }
+},
+{
+  "type": "node",
+  "id": 11303549051,
+  "lat": 35.1683668,
+  "lon": 129.1208386,
+  "tags": {
+    "amenity": "cafe",
+    "name": "티쉑"
+  }
+},
+{
+  "type": "node",
+  "id": 11337025241,
+  "lat": 35.2824303,
+  "lon": 129.0729468,
+  "tags": {
+    "amenity": "cafe",
+    "name": "숲카페"
+  }
+},
+{
+  "type": "node",
+  "id": 11353290525,
+  "lat": 35.2122691,
+  "lon": 129.0594614,
+  "tags": {
+    "amenity": "cafe",
+    "name": "앤트"
+  }
+},
+{
+  "type": "node",
+  "id": 11363170854,
+  "lat": 35.2039236,
+  "lon": 129.0330157,
+  "tags": {
+    "amenity": "cafe",
+    "name": "아띠"
+  }
+},
+{
+  "type": "node",
+  "id": 11363170856,
+  "lat": 35.2038343,
+  "lon": 129.0335292,
+  "tags": {
+    "amenity": "cafe",
+    "name": "컴포즈드커피"
+  }
+},
+{
+  "type": "node",
+  "id": 11378893069,
+  "lat": 35.1646450,
+  "lon": 128.9814050,
+  "tags": {
+    "addr:housenumber": "23, 103동 103호",
+    "addr:postcode": "46963",
+    "addr:street": "사상로223번길",
+    "amenity": "cafe",
+    "name": "메리 탕후루",
+    "phone": "0507-1446-8102",
+    "website": "https://naver.me/F6btm6Nk"
+  }
+},
+{
+  "type": "node",
+  "id": 11434128519,
+  "lat": 35.1161902,
+  "lon": 129.0416803,
+  "tags": {
+    "addr:housenumber": "7-8",
+    "addr:street": "중앙대로214번길",
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "check_date": "2023-12-20",
+    "cuisine": "coffee_shop",
+    "level": "0",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11491768053,
+  "lat": 35.1549101,
+  "lon": 129.1206158,
+  "tags": {
+    "amenity": "cafe",
+    "indoor_seating": "yes",
+    "level": "0",
+    "name": "La feuille",
+    "opening_hours": "Mo-Su 09:00-23:30",
+    "outdoor_seating": "no",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "bakery",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11513468454,
+  "lat": 35.0992263,
+  "lon": 129.0284646,
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "contact:instagram": "goniscoffee",
+    "indoor_seating": "yes",
+    "name": "Goni's Coffee",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "outdoor_seating": "no",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "smoking": "isolated",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11527190897,
+  "lat": 35.1576789,
+  "lon": 129.1727529,
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "diet:vegan": "yes",
+    "indoor_seating": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "internet_access:password": "0517153884",
+    "internet_access:ssid": "cafetide",
+    "name": "Tide Coffee Roasters",
+    "note": "code \"2580*\" needed to enter toilet",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "outdoor_seating": "no",
+    "payment:cash": "no",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+82 0507-1385-3884",
+    "smoking": "no",
+    "toilets": "yes",
+    "website": "https://tideshop.co.kr/",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11527549984,
+  "lat": 35.1384665,
+  "lon": 129.0820095,
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "brand:wikidata": "Q124309804",
+    "indoor_seating": "yes",
+    "name": "텐퍼센트커피",
+    "name:en": "Tenpercent Coffee",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa,Su 09:00-22:00",
+    "outdoor_seating": "no",
+    "smoking": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11530067839,
+  "lat": 35.1039511,
+  "lon": 129.0346403,
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "contact:instagram": "wakey_wakey_coffee",
+    "diet:vegan": "no",
+    "diet:vegetarian": "yes",
+    "indoor_seating": "yes",
+    "name": "와키와키커피",
+    "name:en": "Wakey Wakey Coffee",
+    "opening_hours": "Mo-Fr 11:00-22:00; Sa,Su 11:00-17:00",
+    "outdoor_seating": "no",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+82 070-4150-3904",
+    "smoking": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11530112290,
+  "lat": 35.1038397,
+  "lon": 129.0347897,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Step Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 11530115785,
+  "lat": 35.1038359,
+  "lon": 129.0348830,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Cafe B4"
+  }
+},
+{
+  "type": "node",
+  "id": 11530115928,
+  "lat": 35.1038367,
+  "lon": 129.0350444,
+  "tags": {
+    "amenity": "cafe",
+    "name": "T Flag Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 11530116416,
+  "lat": 35.1040074,
+  "lon": 129.0348458,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Small, Good Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 11530117229,
+  "lat": 35.1040251,
+  "lon": 129.0352933,
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "name": "De Mer",
+    "opening_hours": "Mo-Su 08:00-18:00",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "smoking": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11530460643,
+  "lat": 35.1020279,
+  "lon": 129.0351461,
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "name": "Jungunanbang",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "power_supply": "yes",
+    "smoking": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11530469549,
+  "lat": 35.1011468,
+  "lon": 129.0358306,
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "contact:instagram": "goodoldays_cafe",
+    "diet:vegan": "yes",
+    "diet:vegetarian": "yes",
+    "indoor_seating": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "internet_access:password": "good2021*",
+    "internet_access:ssid": "goodoldays2F",
+    "level": "0;1",
+    "level:ref": "1F;2F",
+    "name": "Good ol' days",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "outdoor_seating": "no",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "smoking": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11530474164,
+  "lat": 35.1008285,
+  "lon": 129.0357025,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "컴포즈커피",
+    "brand:en": "Compose Coffee",
+    "brand:ko": "컴포즈커피",
+    "brand:wikidata": "Q120997937",
+    "check_date": "2025-04-26",
+    "cuisine": "coffee_shop",
+    "level": "0",
+    "name": "컴포즈커피",
+    "name:en": "Compose Coffee",
+    "name:ko": "컴포즈커피",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11530482226,
+  "lat": 35.1002071,
+  "lon": 129.0357362,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "텐퍼센트커피",
+    "brand:en": "Tenpercent Coffee",
+    "brand:ko": "텐퍼센트커피",
+    "brand:wikidata": "Q124309804",
+    "cuisine": "coffee_shop",
+    "name": "텐퍼센트커피",
+    "name:en": "Tenpercent Coffee",
+    "name:ko": "텐퍼센트커피",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11658553231,
+  "lat": 35.1657871,
+  "lon": 128.9853216,
+  "tags": {
+    "addr:housenumber": "39",
+    "addr:postcode": "46965",
+    "addr:street": "사상로224번길",
+    "amenity": "cafe",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "level": "1",
+    "name": "다희카페",
+    "name:en": "Dahee Cafe",
+    "name:ko": "다희카페",
+    "phone": "+82 70 8611 5253"
+  }
+},
+{
+  "type": "node",
+  "id": 11817571290,
+  "lat": 35.1539239,
+  "lon": 129.1112003,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2024-04-15",
+    "cuisine": "breakfast",
+    "level": "0",
+    "name": "mochi plaisir",
+    "outdoor_seating": "yes",
+    "payment:cash": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11875546169,
+  "lat": 35.1011921,
+  "lon": 129.0340791,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Bears"
+  }
+},
+{
+  "type": "node",
+  "id": 11924025504,
+  "lat": 35.1578996,
+  "lon": 129.0677352,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:housenumber": "9",
+    "addr:postcode": "47301",
+    "addr:street": "동성로87번길",
+    "addr:subdistrict": "전포동",
+    "amenity": "cafe",
+    "name": "14wagon",
+    "phone": "+82507-1327-5504"
+  }
+},
+{
+  "type": "node",
+  "id": 11985230895,
+  "lat": 35.2469203,
+  "lon": 129.2136437,
+  "tags": {
+    "amenity": "cafe",
+    "level": "1",
+    "name": "퓨리티카페",
+    "name:ko": "퓨리티카페"
+  }
+},
+{
+  "type": "node",
+  "id": 11990501013,
+  "lat": 35.1592581,
+  "lon": 129.0958496,
+  "tags": {
+    "amenity": "cafe",
+    "name": "구름고개카페"
+  }
+},
+{
+  "type": "node",
+  "id": 12026314296,
+  "lat": 35.1965244,
+  "lon": 129.1104120,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2024-07-01",
+    "check_date:currency:XBT": "2024-01-01",
+    "cuisine": "dessert;coffee_shop",
+    "currency:XBT": "yes",
+    "name": "더스윗베어",
+    "opening_hours": "Tu-Su 12:00-21:30",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12070874176,
+  "lat": 35.1321161,
+  "lon": 129.1010336,
+  "tags": {
+    "amenity": "coffee",
+    "level": "0",
+    "level:ref": "1층",
+    "name": "홀릭",
+    "name:en": "Holic",
+    "name:ko": "홀릭",
+    "outdoor_seating": "no",
+    "shop": "coffee",
+    "smoking": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12089888669,
+  "lat": 35.1231626,
+  "lon": 129.0989436,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "cake;coffee_shop",
+    "name": "Starbucks"
+  }
+},
+{
+  "type": "node",
+  "id": 12094665401,
+  "lat": 35.1596274,
+  "lon": 129.1596814,
+  "tags": {
+    "amenity": "cafe",
+    "name": "MIX"
+  }
+},
+{
+  "type": "node",
+  "id": 12107411624,
+  "lat": 35.1559054,
+  "lon": 129.1168830,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "수영구",
+    "addr:floor": "1",
+    "addr:housenumber": "12",
+    "addr:postcode": "48296",
+    "addr:street": "광안로41번길",
+    "addr:subdistrict": "광안동",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "고래당"
+  }
+},
+{
+  "type": "node",
+  "id": 12107519462,
+  "lat": 35.1775862,
+  "lon": 129.1754682,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su,PH 08:00-21:30",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12166873091,
+  "lat": 35.1632672,
+  "lon": 129.1700155,
+  "tags": {
+    "addr:floor": "1",
+    "amenity": "cafe",
+    "brand": "컴포즈커피",
+    "brand:en": "Compose Coffee",
+    "brand:ko": "컴포즈커피",
+    "brand:wikidata": "Q120997937",
+    "check_date": "2024-09-09",
+    "cuisine": "coffee_shop",
+    "level": "0",
+    "name": "컴포즈커피",
+    "name:en": "Compose Coffee",
+    "name:ko": "컴포즈커피",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12166892825,
+  "lat": 35.0971035,
+  "lon": 129.0309786,
+  "tags": {
+    "addr:floor": "1",
+    "amenity": "cafe",
+    "check_date": "2024-09-10",
+    "cuisine": "coffee_shop",
+    "level": "0",
+    "name": "Coffee",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "takeaway": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 12198292651,
+  "lat": 35.1140142,
+  "lon": 129.0238480,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2024-09-25",
+    "name": "Dakbatgol Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 12198579616,
+  "lat": 35.1483250,
+  "lon": 129.0591247,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2024-09-25",
+    "name": "Cafe de Boston"
+  }
+},
+{
+  "type": "node",
+  "id": 12198593455,
+  "lat": 35.1118865,
+  "lon": 129.0390302,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2024-09-25",
+    "name": "Cafe Ritto"
+  }
+},
+{
+  "type": "node",
+  "id": 12200914902,
+  "lat": 35.1583182,
+  "lon": 129.1725595,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2024-09-26",
+    "name": "Cafe Mignon"
+  }
+},
+{
+  "type": "node",
+  "id": 12201250915,
+  "lat": 35.1409325,
+  "lon": 129.1074148,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2024-09-26",
+    "name": "Modeca",
+    "opening_hours": "07:00-19:00"
+  }
+},
+{
+  "type": "node",
+  "id": 12307543952,
+  "lat": 35.1922465,
+  "lon": 129.1006560,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2024-11-02",
+    "check_date:currency:XBT": "2024-01-01",
+    "currency:XBT": "yes",
+    "name": "더스윗베어",
+    "opening_hours": "Tu-Su 12:00-21:30",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "no",
+    "phone": "+82  0507 1341 0443"
+  }
+},
+{
+  "type": "node",
+  "id": 12319218183,
+  "lat": 35.0234630,
+  "lon": 128.8072966,
+  "tags": {
+    "amenity": "cafe",
+    "name": "딜라이트"
+  }
+},
+{
+  "type": "node",
+  "id": 12319218184,
+  "lat": 35.0234079,
+  "lon": 128.8073497,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Hollys",
+    "brand:wikidata": "Q12624386",
+    "cuisine": "coffee_shop",
+    "name": "Hollys",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12319218204,
+  "lat": 35.0292501,
+  "lon": 128.8218170,
+  "tags": {
+    "amenity": "cafe",
+    "name": "라오스커피"
+  }
+},
+{
+  "type": "node",
+  "id": 12319779395,
+  "lat": 35.1540471,
+  "lon": 129.0616050,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "check_date": "2024-11-07",
+    "cuisine": "coffee_shop",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12321399423,
+  "lat": 35.1546221,
+  "lon": 129.0617781,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Cộng Cà Phê",
+    "brand:wikidata": "Q63864181",
+    "check_date": "2024-11-07",
+    "cuisine": "coffee_shop;vietnamese",
+    "name": "Cộng Cà Phê",
+    "name:vi": "Cộng Cà Phê",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12322534362,
+  "lat": 35.1549295,
+  "lon": 129.0359752,
+  "tags": {
+    "addr:postcode": "47271",
+    "addr:street": "부산 부산진구 가야대로 587",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop;sandwich",
+    "name": "텐퍼센트커피 가야우체국점",
+    "opening_hours": "08:00-22:00",
+    "phone": "0507-0289-4477",
+    "website": "http://tenpercentcoffee.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12322539408,
+  "lat": 35.1549548,
+  "lon": 129.0361485,
+  "tags": {
+    "addr:postcode": "47271",
+    "addr:street": "가야대로589번길",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "스타벅스 동의대역점",
+    "opening_hours": "Mo-Su 07:30-22:00",
+    "phone": "1522-3232",
+    "website": "http://www.starbucks.co.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 12325409728,
+  "lat": 35.1016354,
+  "lon": 129.1230497,
+  "tags": {
+    "addr:floor": "2",
+    "amenity": "cafe",
+    "check_date": "2024-11-09",
+    "contact:instagram": "haeparang_cafe",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "level": "1",
+    "name": "Haeparang Cafe",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:qr_code": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12325422521,
+  "lat": 35.1013294,
+  "lon": 129.1232995,
+  "tags": {
+    "addr:floor": "2",
+    "amenity": "cafe",
+    "check_date": "2024-11-09",
+    "contact:instagram": "haeparang_cafe",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "level": "1",
+    "name": "Haeparang Cafe",
+    "opening_hours": "09:00-21:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:qr_code": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12470459032,
+  "lat": 35.1883183,
+  "lon": 129.0813832,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "연제구",
+    "addr:door": "105",
+    "addr:floor": "1",
+    "addr:housename": "연산SK뷰 2단지 상가",
+    "addr:housenumber": "1130",
+    "addr:postcode": "47520",
+    "addr:street": "중앙대로",
+    "addr:subdistrict": "연산동",
+    "amenity": "cafe",
+    "name": "텐퍼센트커피",
+    "opening_hours": "Mo-Su 07:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 12475228601,
+  "lat": 35.1979000,
+  "lon": 129.0623435,
+  "tags": {
+    "amenity": "cafe",
+    "name": "멜리"
+  }
+},
+{
+  "type": "node",
+  "id": 12475228602,
+  "lat": 35.1531671,
+  "lon": 129.0668418,
+  "tags": {
+    "amenity": "cafe",
+    "name": "꼬까자"
+  }
+},
+{
+  "type": "node",
+  "id": 12475255401,
+  "lat": 35.1641992,
+  "lon": 129.1281796,
+  "tags": {
+    "amenity": "cafe",
+    "name": "블루보틀"
+  }
+},
+{
+  "type": "node",
+  "id": 12491745322,
+  "lat": 35.2157874,
+  "lon": 129.0372026,
+  "tags": {
+    "amenity": "cafe",
+    "name": "만득이무인카페",
+    "self_service": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12669830105,
+  "lat": 35.1166115,
+  "lon": 129.0485465,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2025-03-16",
+    "indoor": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "level": "0",
+    "name": "DROPTOP",
+    "opening_hours": "Mo-Fr 08:30-18:00; Sa 09:00-17:00; Su 10:00-17:00",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12686395392,
+  "lat": 35.1716980,
+  "lon": 129.0876996,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "텐퍼센트커피",
+    "brand:en": "Tenpercent Coffee",
+    "brand:ko": "텐퍼센트커피",
+    "brand:wikidata": "Q124309804",
+    "cuisine": "coffee_shop",
+    "name": "텐퍼센트커피",
+    "name:en": "Tenpercent Coffee",
+    "name:ko": "텐퍼센트커피",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12686444305,
+  "lat": 35.1749743,
+  "lon": 129.0824452,
+  "tags": {
+    "amenity": "cafe",
+    "name": "에르고"
+  }
+},
+{
+  "type": "node",
+  "id": 12686444306,
+  "lat": 35.1718448,
+  "lon": 129.0870345,
+  "tags": {
+    "amenity": "cafe",
+    "name": "갓따옴"
+  }
+},
+{
+  "type": "node",
+  "id": 12686934282,
+  "lat": 35.1717257,
+  "lon": 129.0875612,
+  "tags": {
+    "amenity": "cafe",
+    "name": "컴포즈커피 연산힐스테이트점",
+    "not:brand:wikidata": "Q120997937"
+  }
+},
+{
+  "type": "node",
+  "id": 12686934290,
+  "lat": 35.1759992,
+  "lon": 129.0812947,
+  "tags": {
+    "amenity": "cafe",
+    "branch": "연제이마트점",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12765822502,
+  "lat": 35.1809118,
+  "lon": 129.2045896,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Moon Toast"
+  }
+},
+{
+  "type": "node",
+  "id": 12765832701,
+  "lat": 35.1701128,
+  "lon": 129.1970542,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Oldmug"
+  }
+},
+{
+  "type": "node",
+  "id": 12770613928,
+  "lat": 35.0936332,
+  "lon": 129.0433068,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "영도구",
+    "amenity": "cafe",
+    "branch": "영도부산대교점",
+    "brand": "투썸플레이스",
+    "brand:en": "A Twosome Place",
+    "brand:ko": "투썸플레이스",
+    "brand:wikidata": "Q12621301",
+    "cuisine": "coffee_shop",
+    "name": "투썸플레이스",
+    "name:en": "A Twosome Place",
+    "name:ko": "투썸플레이스",
+    "outdoor_seating": "no",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12772617523,
+  "lat": 35.0927912,
+  "lon": 129.0385116,
+  "tags": {
+    "amenity": "cafe",
+    "branch": "영도대교점",
+    "brand": "텐퍼센트커피",
+    "brand:en": "Tenpercent Coffee",
+    "brand:ko": "텐퍼센트커피",
+    "brand:wikidata": "Q124309804",
+    "cuisine": "coffee_shop",
+    "name": "텐퍼센트커피",
+    "name:en": "Tenpercent Coffee",
+    "name:ko": "텐퍼센트커피",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12772617525,
+  "lat": 35.0946951,
+  "lon": 129.0371401,
+  "tags": {
+    "amenity": "cafe",
+    "branch": "영도대교점",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "drive_through": "no",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12777790412,
+  "lat": 35.1607163,
+  "lon": 129.1919802,
+  "tags": {
+    "amenity": "cafe",
+    "name": "디아트커피",
+    "name:en": "Diart Coffee",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 12785537221,
+  "lat": 35.0982683,
+  "lon": 129.0351832,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "중구",
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12796857843,
+  "lat": 35.1159074,
+  "lon": 129.0427355,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2025-04-29",
+    "cuisine": "coffee_shop",
+    "name": "Hawaiin Paradise Coffee",
+    "name:en": "Hawaiin Paradise Coffee",
+    "outdoor_seating": "no",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12878636801,
+  "lat": 35.0989405,
+  "lon": 129.0287389,
+  "tags": {
+    "name": "Starbucks",
+    "shop": "coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 12898499266,
+  "lat": 35.3164567,
+  "lon": 129.2609122,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12925582306,
+  "lat": 35.1972681,
+  "lon": 129.0614440,
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "changing_table": "no",
+    "diet:vegan": "no",
+    "diet:vegetarian": "yes",
+    "name": "그레인커피",
+    "name:ko": "그레인커피",
+    "name:ko-Latn": "Grein",
+    "opening_hours": "Mo-Su 09:00-20:00",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12955474649,
+  "lat": 35.1306905,
+  "lon": 128.9139915,
+  "tags": {
+    "amenity": "cafe",
+    "name": "오아이이",
+    "name:en": "OIE"
+  }
+},
+{
+  "type": "node",
+  "id": 12955474651,
+  "lat": 35.1304559,
+  "lon": 128.9139763,
+  "tags": {
+    "amenity": "cafe",
+    "name": "그리움"
+  }
+},
+{
+  "type": "node",
+  "id": 12955474683,
+  "lat": 35.1302080,
+  "lon": 128.9131249,
+  "tags": {
+    "amenity": "cafe",
+    "name": "에코첫집"
+  }
+},
+{
+  "type": "node",
+  "id": 12963492053,
+  "lat": 35.2580044,
+  "lon": 129.2222115,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "이디야커피",
+    "brand:en": "Ediya Coffee",
+    "brand:ko": "이디야커피",
+    "brand:wikidata": "Q12611298",
+    "cuisine": "coffee_shop",
+    "name": "이디야커피",
+    "name:en": "Ediya Coffee",
+    "name:ko": "이디야커피",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12963629524,
+  "lat": 35.2645640,
+  "lon": 129.2256164,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Hollys",
+    "brand:en": "Hollys",
+    "brand:ko": "할리스",
+    "brand:wikidata": "Q12624386",
+    "cuisine": "coffee_shop",
+    "name": "Hollys",
+    "name:en": "Hollys",
+    "name:ko": "할리스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12963629533,
+  "lat": 35.2660240,
+  "lon": 129.2258759,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "투썸플레이스",
+    "brand:en": "A Twosome Place",
+    "brand:ko": "투썸플레이스",
+    "brand:wikidata": "Q12621301",
+    "cuisine": "coffee_shop",
+    "name": "투썸플레이스",
+    "name:en": "A Twosome Place",
+    "name:ko": "투썸플레이스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12963636428,
+  "lat": 35.1774700,
+  "lon": 129.1760342,
+  "tags": {
+    "amenity": "cafe",
+    "name": "하삼동커피"
+  }
+},
+{
+  "type": "node",
+  "id": 12963678051,
+  "lat": 35.1733009,
+  "lon": 129.1816425,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "엔제리너스",
+    "brand:en": "Angel-in-us Coffee",
+    "brand:ko": "엔제리너스",
+    "brand:wikidata": "Q12606781",
+    "cuisine": "coffee_shop",
+    "name": "엔제리너스",
+    "name:en": "Angel-in-us Coffee",
+    "name:ko": "엔제리너스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12963678816,
+  "lat": 35.1762060,
+  "lon": 129.1794488,
+  "tags": {
+    "amenity": "cafe",
+    "name": "데이롱카페"
+  }
+},
+{
+  "type": "node",
+  "id": 12963678835,
+  "lat": 35.1751773,
+  "lon": 129.1818221,
+  "tags": {
+    "amenity": "cafe",
+    "name": "카페아셀라"
+  }
+},
+{
+  "type": "node",
+  "id": 12963701276,
+  "lat": 35.2667830,
+  "lon": 129.2235635,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "텐퍼센트커피",
+    "brand:en": "Tenpercent Coffee",
+    "brand:ko": "텐퍼센트커피",
+    "brand:wikidata": "Q124309804",
+    "cuisine": "coffee_shop",
+    "name": "텐퍼센트커피",
+    "name:en": "Tenpercent Coffee",
+    "name:ko": "텐퍼센트커피",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12964003156,
+  "lat": 35.1586253,
+  "lon": 129.0659916,
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "diet:vegan": "only",
+    "diet:vegetarian": "yes",
+    "name": "OHH! Good Thing",
+    "opening_hours": "Th-Mo 12:30-21:00; Tu,We off"
+  }
+},
+{
+  "type": "node",
+  "id": 12964466506,
+  "lat": 35.1566795,
+  "lon": 129.1187493,
+  "tags": {
+    "amenity": "cafe",
+    "name": "러브얼스",
+    "name:ko": "러브얼스",
+    "name:ko-Latn": "Love Urth"
+  }
+},
+{
+  "type": "node",
+  "id": 12965288939,
+  "lat": 35.2321202,
+  "lon": 129.1526201,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "암튼커피스탠드 반송점"
+  }
+},
+{
+  "type": "node",
+  "id": 12965395788,
+  "lat": 35.2326809,
+  "lon": 129.1515707,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "카페행복나무"
+  }
+},
+{
+  "type": "node",
+  "id": 13018535354,
+  "lat": 35.1623335,
+  "lon": 129.1554287,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:housenumber": "40",
+    "addr:postcode": "48088",
+    "addr:street": "해운대로573번길",
+    "addr:subdistrict": "우동",
+    "addr:unit": "102호",
+    "amenity": "cafe",
+    "contact:instagram": "hourscoffeebusan",
+    "cuisine": "coffee_shop;dessert",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Hours coffee",
+    "name:ko": "아월스커피",
+    "opening_hours": "Mo-Su 08:30-18:30",
+    "phone": "+82 70 4647 4046"
+  }
+},
+{
+  "type": "node",
+  "id": 13061219080,
+  "lat": 35.2011583,
+  "lon": 129.1154515,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "아덴블랑제리 시그니처",
+    "opening_hours": "Mo-Fr 08:00-22:00; Sa,Su 09:00-22:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13086288574,
+  "lat": 35.1690230,
+  "lon": 129.0578076,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Hollys"
+  }
+},
+{
+  "type": "node",
+  "id": 13185678102,
+  "lat": 35.1523360,
+  "lon": 129.0660780,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Chai coffee",
+    "opening_hours": "Mo-Su 08:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13185678401,
+  "lat": 35.1524522,
+  "lon": 129.0662489,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "cake;coffee_shop",
+    "name": "달달한놀이터",
+    "name:en": "Dessert shop"
+  }
+},
+{
+  "type": "node",
+  "id": 13188138201,
+  "lat": 35.1482731,
+  "lon": 129.0614601,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "cake;coffee_shop",
+    "name": "Horeng coffee",
+    "opening_hours": "Mo-Sa 07:00-22:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13235892501,
+  "lat": 35.1549970,
+  "lon": 129.0640806,
+  "tags": {
+    "amenity": "cafe",
+    "name": "UPPER YEAST"
+  }
+},
+{
+  "type": "node",
+  "id": 13238299601,
+  "lat": 35.1697271,
+  "lon": 129.1971861,
+  "tags": {
+    "amenity": "cafe",
+    "contact:instagram": "woomoo.cafe.busan",
+    "name": "Cafe Woomoo"
+  }
+},
+{
+  "type": "node",
+  "id": 13238395001,
+  "lat": 35.1629740,
+  "lon": 129.1702467,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Cafe Milo",
+    "opening_hours": "Mo-Su 08:00-22:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13384613802,
+  "lat": 35.1849762,
+  "lon": 129.2129057,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Morning Blue"
+  }
+},
+{
+  "type": "node",
+  "id": 13384617801,
+  "lat": 35.1822724,
+  "lon": 129.2090469,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Coralani",
+    "name:ko": "코랄라니"
+  }
+},
+{
+  "type": "node",
+  "id": 13429372518,
+  "lat": 35.1735885,
+  "lon": 129.1670734,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:housenumber": "79",
+    "addr:postcode": "48084",
+    "addr:street": "좌동순환로",
+    "addr:subdistrict": "좌동",
+    "amenity": "cafe",
+    "brand": "이디야커피",
+    "brand:en": "Ediya Coffee",
+    "brand:ko": "이디야커피",
+    "brand:wikidata": "Q12611298",
+    "cuisine": "coffee_shop",
+    "internet_access": "yes",
+    "name": "이디야커피",
+    "name:en": "Ediya Coffee",
+    "name:ko": "이디야커피",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13431667784,
+  "lat": 35.1921657,
+  "lon": 129.2173650,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "컴포즈커피",
+    "brand:en": "Compose Coffee",
+    "brand:ko": "컴포즈커피",
+    "brand:wikidata": "Q120997937",
+    "cuisine": "coffee_shop",
+    "name": "컴포즈커피",
+    "name:en": "Compose Coffee",
+    "name:ko": "컴포즈커피",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13440816191,
+  "lat": 35.1611822,
+  "lon": 129.1711236,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "텐퍼센트커피",
+    "brand:en": "Tenpercent Coffee",
+    "brand:ko": "텐퍼센트커피",
+    "brand:wikidata": "Q124309804",
+    "check_date": "2026-01-09",
+    "cuisine": "coffee_shop",
+    "name": "텐퍼센트커피",
+    "name:en": "Tenpercent Coffee",
+    "name:ko": "텐퍼센트커피",
+    "takeaway": "yes",
+    "website": "https://tenpercentcoffee.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13451648747,
+  "lat": 35.1655197,
+  "lon": 129.1605701,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2026-01-13",
+    "name": "Coffee 1001"
+  }
+},
+{
+  "type": "node",
+  "id": 13451737274,
+  "lat": 35.1653769,
+  "lon": 129.1602921,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2026-01-13",
+    "name": "EZ Coffee",
+    "opening_hours": "09:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13454379874,
+  "lat": 35.1643135,
+  "lon": 129.1576022,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2026-01-14",
+    "name": "Duplit"
+  }
+},
+{
+  "type": "node",
+  "id": 13455840062,
+  "lat": 35.1624762,
+  "lon": 129.1632482,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2026-01-14",
+    "name": "Café Bom Bom"
+  }
+},
+{
+  "type": "node",
+  "id": 13455849677,
+  "lat": 35.1624207,
+  "lon": 129.1633466,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "메가MGC커피",
+    "brand:en": "Mega Coffee",
+    "brand:ko": "메가MGC커피",
+    "brand:wikidata": "Q120998343",
+    "check_date": "2026-01-14",
+    "cuisine": "coffee_shop",
+    "name": "메가MGC커피",
+    "name:en": "Mega Coffee",
+    "name:ko": "메가MGC커피",
+    "short_name": "MGC",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13456191863,
+  "lat": 35.1272161,
+  "lon": 129.1088773,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2026-01-14",
+    "name": "Cafe 051"
+  }
+},
+{
+  "type": "node",
+  "id": 13457414601,
+  "lat": 35.1505787,
+  "lon": 129.1159554,
+  "tags": {
+    "addr:street": "광안해변로",
+    "amenity": "cafe",
+    "cuisine": "cake;coffee_shop",
+    "internet_access": "wlan",
+    "name": "까사 부사노",
+    "name:en": "Casa Busano",
+    "name:ko": "까사 부사노",
+    "opening_hours": "Mo-Su 08:30-02:00",
+    "phone": "+820507-1324-6349",
+    "website": "http://www.casabusano.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13613677458,
+  "lat": 35.0485856,
+  "lon": 128.9703887,
+  "tags": {
+    "amenity": "cafe",
+    "name": "맏물소담"
+  }
+},
+{
+  "type": "node",
+  "id": 13694887347,
+  "lat": 35.1779868,
+  "lon": 129.1757073,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "투썸플레이스",
+    "brand:en": "A Twosome Place",
+    "brand:ko": "투썸플레이스",
+    "brand:wikidata": "Q12621301",
+    "cuisine": "coffee_shop",
+    "name": "투썸플레이스",
+    "name:en": "A Twosome Place",
+    "name:ko": "투썸플레이스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13708102780,
+  "lat": 35.1567749,
+  "lon": 129.1791662,
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "drive_through": "no",
+    "highchair": "no",
+    "level": "5",
+    "name": "The Barn",
+    "outdoor_seating": "yes",
+    "toilets": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13714484605,
+  "lat": 35.1152132,
+  "lon": 129.0427228,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Caffee Pascucci"
+  }
+},
+{
+  "type": "node",
+  "id": 13748532905,
+  "lat": 35.1018851,
+  "lon": 129.0259094,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "korean",
+    "name": "반달 고기",
+    "name:en": "Half Moon Meat"
+  }
+},
+{
+  "type": "node",
+  "id": 13760264664,
+  "lat": 35.1703053,
+  "lon": 128.9493918,
+  "tags": {
+    "amenity": "cafe",
+    "description": "엔제리너스 카페(3층 일반구역)\nANGELINUS COFFEE(3F Landside)",
+    "level": "3",
+    "name": "엔제리너스",
+    "operator": "롯데 LOTTE"
+  }
+},
+{
+  "type": "node",
+  "id": 13760264665,
+  "lat": 35.1702036,
+  "lon": 128.9489788,
+  "tags": {
+    "amenity": "cafe",
+    "description": "엔제리너스 카페(2층 탑승구역)\nANGELINUS COFFEE(2F Gate Zone)",
+    "level": "2",
+    "name": "엔제리너스",
+    "operator": "롯데 LOTTE",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13760264666,
+  "lat": 35.1703333,
+  "lon": 128.9486091,
+  "tags": {
+    "amenity": "cafe",
+    "description": "공차(2층 탑승구역)\nGong cha(2F Gate Zone)",
+    "level": "2",
+    "name": "공차",
+    "operator": "롯데 LOTTE",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13760264671,
+  "lat": 35.1708115,
+  "lon": 128.9484333,
+  "tags": {
+    "amenity": "cafe",
+    "description": "메가커피",
+    "level": "2",
+    "name": "MEGA MGC COFFEE",
+    "operator": "롯데 LOTTE",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13760264672,
+  "lat": 35.1705568,
+  "lon": 128.9489259,
+  "tags": {
+    "amenity": "cafe",
+    "description": "이디야커피",
+    "level": "2",
+    "name": "EDIYA COFFEE",
+    "operator": "롯데 LOTTE",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13760264675,
+  "lat": 35.1707503,
+  "lon": 128.9484061,
+  "tags": {
+    "amenity": "cafe",
+    "description": "파스쿠찌\nPASCUCCI",
+    "level": "1",
+    "name": "파스쿠찌",
+    "operator": "롯데 LOTTE",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13886624450,
+  "lat": 35.1557168,
+  "lon": 129.1188759,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Kim Mochi"
+  }
+},
+{
+  "type": "node",
+  "id": 13886762559,
+  "lat": 35.1373132,
+  "lon": 129.0593253,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Café Tiara"
+  }
+},
+{
+  "type": "node",
+  "id": 13886795632,
+  "lat": 35.1306492,
+  "lon": 129.0505100,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Broadway Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 13886870215,
+  "lat": 35.1147405,
+  "lon": 129.0391956,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Starbucks"
+  }
+},
+{
+  "type": "node",
+  "id": 13886886277,
+  "lat": 35.0982205,
+  "lon": 129.0352380,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Starbucks"
+  }
+},
+{
+  "type": "node",
+  "id": 13886904205,
+  "lat": 35.0989388,
+  "lon": 129.0357194,
+  "tags": {
+    "amenity": "cafe",
+    "name": "The Coffee Bean"
+  }
+},
+{
+  "type": "node",
+  "id": 13887433212,
+  "lat": 35.0982236,
+  "lon": 129.0097726,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Blue house on the stairs"
+  }
+},
+{
+  "type": "node",
+  "id": 13888201414,
+  "lat": 35.1256867,
+  "lon": 129.0452682,
+  "tags": {
+    "amenity": "cafe",
+    "name": "A Twosome Place"
+  }
+},
+{
+  "type": "node",
+  "id": 13888250627,
+  "lat": 35.1412449,
+  "lon": 129.1067292,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Starbucks"
+  }
+},
+{
+  "type": "node",
+  "id": 13900343001,
+  "lat": 35.1606676,
+  "lon": 129.1714486,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Who's who Mumu"
+  }
+},
+{
+  "type": "node",
+  "id": 13926533571,
+  "lat": 35.3260827,
+  "lon": 129.2756527,
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "기장군",
+    "addr:postcode": "46037",
+    "addr:street": "월내길 8",
+    "addr:town": "장안읍",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "비와이",
+    "outdoor_seating": "no",
+    "website": "https://www.instagram.com/by_cafe_official"
+  }
+},
+{
+  "type": "way",
+  "id": 419723094,
+  "center": {
+    "lat": 35.1687657,
+    "lon": 129.1206406
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "수영구",
+    "addr:subdistrict": "수영동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "051"
+  }
+},
+{
+  "type": "way",
+  "id": 419730150,
+  "center": {
+    "lat": 35.1690213,
+    "lon": 129.1209511
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "수영구",
+    "addr:subdistrict": "수영동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "이디야커피"
+  }
+},
+{
+  "type": "way",
+  "id": 419886987,
+  "center": {
+    "lat": 35.1634386,
+    "lon": 129.1287538
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "수영구",
+    "addr:subdistrict": "민락동",
+    "amenity": "cafe",
+    "building": "yes",
+    "level": "3",
+    "name": "도도 앤 갤러리"
+  }
+},
+{
+  "type": "way",
+  "id": 419995214,
+  "center": {
+    "lat": 35.1408938,
+    "lon": 129.1018012
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:subdistrict": "대연동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "커뮤니티 카페"
+  }
+},
+{
+  "type": "way",
+  "id": 468793925,
+  "center": {
+    "lat": 35.2328884,
+    "lon": 129.0872296
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "addr:housenumber": "94",
+    "addr:street": "금정로",
+    "amenity": "cafe",
+    "building": "yes",
+    "cuisine": "Coffee_&_Bread",
+    "name": "제이스퀘어",
+    "opening_hours": "12:00-22:30",
+    "smoking": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 468797716,
+  "center": {
+    "lat": 35.2334530,
+    "lon": 129.0847649
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "addr:housenumber": "43",
+    "addr:street": "부산대학로64번길",
+    "addr:subdistrict": "장전동",
+    "amenity": "cafe",
+    "building": "yes",
+    "cuisine": "coffee",
+    "name": "자스민커피",
+    "opening_hours": "08:00-24:00",
+    "outdoor_seating": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 474009174,
+  "center": {
+    "lat": 35.2094787,
+    "lon": 129.0383132
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "북구",
+    "addr:subdistrict": "만덕동",
+    "amenity": "cafe",
+    "building": "commercial",
+    "name": "부바스 만덕점"
+  }
+},
+{
+  "type": "way",
+  "id": 477271859,
+  "center": {
+    "lat": 35.1347950,
+    "lon": 129.1004917
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:housenumber": "3",
+    "addr:street": "용소로28번길",
+    "addr:subdistrict": "대연동",
+    "amenity": "cafe",
+    "building": "yes",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "홈스토리 카푸치노카페",
+    "name:en": "Home Story Cappuccino Cafe",
+    "outdoor_seating": "yes",
+    "smoking": "outside"
+  }
+},
+{
+  "type": "way",
+  "id": 483209618,
+  "center": {
+    "lat": 35.0761145,
+    "lon": 129.0165928
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "서구",
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "building": "yes",
+    "building:levels": "9",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "outdoor_seating": "no",
+    "payment:american_express": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "takeaway": "yes",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "way",
+  "id": 504638566,
+  "center": {
+    "lat": 35.1615893,
+    "lon": 129.1711649
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "해운대구",
+    "addr:subdistrict": "중동",
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "building": "yes",
+    "check_date": "2024-09-09",
+    "cuisine": "coffee_shop",
+    "drive_through": "yes",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ja": "スターバックス",
+    "name:ko": "스타벅스",
+    "payment:american_express": "yes",
+    "payment:coins": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:unionpay": "yes",
+    "payment:visa": "yes",
+    "smoking": "no",
+    "takeaway": "yes",
+    "website": "http://www.istarbucks.co.kr/index.do"
+  }
+},
+{
+  "type": "way",
+  "id": 603653349,
+  "center": {
+    "lat": 35.2139015,
+    "lon": 128.9804589
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "강서구",
+    "addr:subdistrict": "대저1동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "윤카페"
+  }
+},
+{
+  "type": "way",
+  "id": 612514741,
+  "center": {
+    "lat": 35.2268493,
+    "lon": 129.0107325
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "북구",
+    "addr:subdistrict": "화명동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "엔제리너스 부산수정역D/I점"
+  }
+},
+{
+  "type": "way",
+  "id": 612562031,
+  "center": {
+    "lat": 35.1474648,
+    "lon": 129.0200117
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "부산진구",
+    "addr:subdistrict": "개금동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "이디야커피 부산개금백병원점"
+  }
+},
+{
+  "type": "way",
+  "id": 654230206,
+  "center": {
+    "lat": 35.0876239,
+    "lon": 128.9117057
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "강서구",
+    "addr:housenumber": "1층",
+    "addr:postcode": "46763",
+    "addr:street": "명지오션시티87-1",
+    "addr:subdistrict": "명지동",
+    "amenity": "cafe",
+    "building": "yes",
+    "description": "'독서'를 팝니다. 서점 겸 카페 북앤스페이스",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "북앤스페이스",
+    "opening_hours": "10:00-19:00",
+    "outdoor_seating": "yes",
+    "phone": "+82512718004",
+    "website": "http://www.instagram.com/book.and.space"
+  }
+},
+{
+  "type": "way",
+  "id": 677202058,
+  "center": {
+    "lat": 35.0976690,
+    "lon": 128.9202328
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "강서구",
+    "addr:subdistrict": "명지동",
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "en:Starbucks",
+    "building": "yes",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "official_name": "Starbucks Coffee",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 718020260,
+  "center": {
+    "lat": 35.1078777,
+    "lon": 128.9317658
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "강서구",
+    "addr:subdistrict": "명지동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "줄라이커피"
+  }
+},
+{
+  "type": "way",
+  "id": 743774551,
+  "center": {
+    "lat": 35.1454884,
+    "lon": 128.8857196
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "강서구",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "이프리오"
+  }
+},
+{
+  "type": "way",
+  "id": 781778831,
+  "center": {
+    "lat": 35.1121833,
+    "lon": 128.8855773
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "강서구",
+    "amenity": "cafe",
+    "brand:wikidata": "Q124309804",
+    "building": "yes",
+    "name": "텐퍼센트커피",
+    "name:en": "Tenpercent Coffee"
+  }
+},
+{
+  "type": "way",
+  "id": 952699830,
+  "center": {
+    "lat": 35.1683168,
+    "lon": 129.1140887
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "수영구",
+    "addr:subdistrict": "수영동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "051"
+  }
+},
+{
+  "type": "way",
+  "id": 952699842,
+  "center": {
+    "lat": 35.1682569,
+    "lon": 129.1154294
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "수영구",
+    "addr:subdistrict": "수영동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "하삼동커피"
+  }
+},
+{
+  "type": "way",
+  "id": 952716909,
+  "center": {
+    "lat": 35.1681637,
+    "lon": 129.1154185
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "수영구",
+    "addr:subdistrict": "수영동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "수미당"
+  }
+},
+{
+  "type": "way",
+  "id": 952734110,
+  "center": {
+    "lat": 35.1622274,
+    "lon": 129.1129098
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "수영구",
+    "addr:subdistrict": "광안동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "카페051"
+  }
+},
+{
+  "type": "way",
+  "id": 952734116,
+  "center": {
+    "lat": 35.1622668,
+    "lon": 129.1124082
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "수영구",
+    "addr:subdistrict": "광안동",
+    "amenity": "cafe",
+    "brand:wikidata": "Q124309804",
+    "building": "yes",
+    "name": "텐퍼센트커피",
+    "name:en": "Tenpercent Coffee"
+  }
+},
+{
+  "type": "way",
+  "id": 952734189,
+  "center": {
+    "lat": 35.1658552,
+    "lon": 129.1133783
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "수영구",
+    "addr:subdistrict": "광안동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "와이주스"
+  }
+},
+{
+  "type": "way",
+  "id": 952879757,
+  "center": {
+    "lat": 35.1631412,
+    "lon": 129.1145684
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "수영구",
+    "addr:subdistrict": "광안동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "플레이스38"
+  }
+},
+{
+  "type": "way",
+  "id": 953254421,
+  "center": {
+    "lat": 35.1956804,
+    "lon": 129.1076260
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "동래구",
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "ko:스타벅스",
+    "building": "yes",
+    "cuisine": "coffee_shop",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1059145743,
+  "center": {
+    "lat": 35.1364082,
+    "lon": 129.0991561
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "남구",
+    "addr:housenumber": "9",
+    "addr:street": "수영로298번길",
+    "addr:subdistrict": "대연동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "빽다방",
+    "opening_hours": "Mo-Su 10:00-00:00",
+    "phone": "051-622-9073"
+  }
+},
+{
+  "type": "way",
+  "id": 1074427291,
+  "center": {
+    "lat": 35.2422058,
+    "lon": 129.2201842
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "기장군",
+    "addr:housenumber": "527",
+    "addr:street": "기장대로",
+    "amenity": "cafe",
+    "branch": "부산기장DT점",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "building": "yes",
+    "cuisine": "coffee_shop",
+    "drive_through": "yes",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "phone": "82-1522-3232",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1074713654,
+  "center": {
+    "lat": 35.2197667,
+    "lon": 129.2250259
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "기장군",
+    "addr:town": "기장읍",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "공지카페",
+    "outdoor_seating": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1074713684,
+  "center": {
+    "lat": 35.1841278,
+    "lon": 129.2107613
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "기장군",
+    "addr:town": "기장읍",
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "building": "yes",
+    "cuisine": "coffee_shop",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1125324256,
+  "center": {
+    "lat": 35.1983419,
+    "lon": 128.9962855
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "북구",
+    "addr:housenumber": "1040",
+    "addr:street": "백양대로",
+    "addr:subdistrict": "구포동",
+    "amenity": "cafe",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "building": "yes",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1209678948,
+  "center": {
+    "lat": 35.3222643,
+    "lon": 129.2697890
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "기장군",
+    "addr:housenumber": "286",
+    "addr:street": "해맞이로 (Haemajiro)",
+    "addr:town": "장안읍",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "웨이브온 커피",
+    "name:ko": "웨이브온 커피"
+  }
+},
+{
+  "type": "way",
+  "id": 1219684731,
+  "center": {
+    "lat": 35.2153468,
+    "lon": 129.0499352
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "북구",
+    "addr:subdistrict": "만덕동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "쉼터카페"
+  }
+},
+{
+  "type": "way",
+  "id": 1221896844,
+  "center": {
+    "lat": 35.2438370,
+    "lon": 129.0564521
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "하이크커피"
+  }
+},
+{
+  "type": "way",
+  "id": 1225559238,
+  "center": {
+    "lat": 35.2513055,
+    "lon": 129.0534419
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "금정구",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "CGC"
+  }
+},
+{
+  "type": "way",
+  "id": 1344761658,
+  "center": {
+    "lat": 35.2183832,
+    "lon": 129.0385887
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "북구",
+    "addr:subdistrict": "만덕동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "봄날"
+  }
+},
+{
+  "type": "way",
+  "id": 1344790307,
+  "center": {
+    "lat": 35.2166925,
+    "lon": 129.0423821
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "북구",
+    "addr:subdistrict": "만덕동",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "M543 Cafe. Gallery"
+  }
+},
+{
+  "type": "way",
+  "id": 1369815387,
+  "center": {
+    "lat": 35.1112420,
+    "lon": 128.8787180
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "강서구",
+    "addr:housenumber": "5",
+    "addr:postcode": "46735",
+    "addr:street": "화전산단4로",
+    "amenity": "cafe",
+    "building": "yes",
+    "cuisine": "coffee_shop;tea",
+    "name": "하삼동커피 화전공단점",
+    "opening_hours": "금 06:00 - 20:00",
+    "phone": "051-710-8242"
+  }
+},
+{
+  "type": "way",
+  "id": 1377201021,
+  "center": {
+    "lat": 35.0938873,
+    "lon": 129.0651252
+  },
+  "tags": {
+    "addr:city": "부산광역시",
+    "addr:district": "영도구",
+    "addr:street": "태종로",
+    "amenity": "cafe",
+    "branch": "영도청학DT점",
+    "brand": "스타벅스",
+    "brand:en": "Starbucks",
+    "brand:ko": "스타벅스",
+    "brand:wikidata": "Q37158",
+    "building": "yes",
+    "cuisine": "coffee_shop",
+    "name": "스타벅스",
+    "name:en": "Starbucks",
+    "name:ko": "스타벅스",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1468352654,
+  "center": {
+    "lat": 35.0982013,
+    "lon": 129.0096159
+  },
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:postcode": "49364",
+    "addr:street": "감내1로",
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "계단 위 푸른집",
+    "name:en": "Blue House on the Stairs"
+  }
+},
+{
+  "type": "way",
+  "id": 1496516450,
+  "center": {
+    "lat": 35.1598095,
+    "lon": 129.1835656
+  },
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "brand": "Tom N Toms",
+    "brand:en": "Tom N Toms",
+    "brand:ko": "탐앤탐스",
+    "brand:wikidata": "Q18142418",
+    "building": "yes",
+    "cuisine": "coffee_shop;pretzel;smoothie;tea;bread",
+    "drive_through": "no",
+    "name": "Tom N Toms",
+    "name:en": "Tom N Toms",
+    "name:ko": "탐앤탐스",
+    "outdoor_seating": "yes",
+    "takeaway": "yes",
+    "toilets": "yes"
+  }
+}
+
+  ]
+}
